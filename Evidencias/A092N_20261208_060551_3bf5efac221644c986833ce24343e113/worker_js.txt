@@ -1,0 +1,21 @@
+﻿PASS GET /api/health responde estado D1
+PASS GET / entrega panel.html con CSP hash, HSTS y sal unica
+PASS Bootstrap rechaza secreto invalido (403)
+PASS Bootstrap crea credencial ADMIN con PBKDF2 y sal persistente
+PASS Segundo bootstrap rechazado (409 ALREADY_BOOTSTRAPPED)
+PASS Rate limit D1 bloquea 6to fallo con HTTP 429 y Retry-After
+PASS POST /api/locations/register crea local y entrega token unico de dispositivo
+PASS POST /api/event acepta venta debito/credito y reenvio devuelve mismo receipt (idempotente)
+PASS POST /api/event rechaza desglose inconsistente (409 REVIEW_REQUIRED)
+PASS GET /api/report concilia venta, debito/credito y mantiene SII NO DETERMINADO
+PASS GET /api/monthly.csv exporta resumen autenticado con NO DETERMINADO
+PASS Segundo carro (CarroSur) registrado para consolidado multi-carro
+PASS Evento SALE_VOIDED aceptado en D1
+PASS Casos 1, 2, 3 y 8: $1000->160, $2500->399, anulada excluida, 31-ene 23:30 Chile en enero y consolidado 2 carros ($719)
+PASS POST /api/purchases/register registra factura/boleta solo con ADMIN (DEVICE rechazado 401)
+PASS Casos 4 y 6: debito $100.000 - factura $30.000 = $70.000; boleta $10.000 solo costo; vence 20 abril
+PASS Caso 5: IVA negativo ($20k - $50k) => pagar $0 + remanente $30.000 arrastrado automaticamente a mayo ($50k - $30k = $20k)
+PASS POST /api/locations/status inactiva local conservando historia
+PASS Revocacion bloquea token anterior del dispositivo (401)
+PASS TOTAL 19
+

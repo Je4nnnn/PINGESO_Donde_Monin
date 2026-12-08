@@ -1,0 +1,12 @@
+﻿Traceback (most recent call last):
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa082\Integracion\test_sync081.py", line 234, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa082\Integracion\test_sync081.py", line 222, in main
+    check('ALFA 0.8.2' in html and '$SALT$' not in html and "script-src 'sha256-" in csp,'Panel servido con sal publica y CSP de script por hash')
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa082\Integracion\test_sync081.py", line 26, in check
+    if not ok: raise AssertionError(name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Panel servido con sal publica y CSP de script por hash
+

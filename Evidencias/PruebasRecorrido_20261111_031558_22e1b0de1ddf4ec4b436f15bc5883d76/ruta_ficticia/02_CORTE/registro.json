@@ -1,0 +1,16 @@
+{
+    "screen":  "CORTE",
+    "timestamp":  "2026-11-11T03:15:59.0127457-03:00",
+    "targetPid":  123,
+    "handle":  456,
+    "status":  "ERROR",
+    "reason":  "FALLO_TECNICO",
+    "confirmed":  true,
+    "evidence":  null,
+    "native":  null,
+    "hash":  null,
+    "exitCode":  null,
+    "structure":  "NO_VERIFICADO",
+    "functionality":  "NO_PROBADA",
+    "logFolder":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031558_22e1b0de1ddf4ec4b436f15bc5883d76\\ruta_ficticia\\02_CORTE"
+}

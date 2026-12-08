@@ -1,0 +1,7 @@
+﻿{
+    "pid":  19048,
+    "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Alfa03_EstabilidadFinal_20261114_031358_103aec0e291c4e1888a66cd99806fd14\\PrincipalDriver_r4.exe",
+    "normalCloseRequested":  false,
+    "exit":  null,
+    "reason":  "Escenario detenido por fallo del driver al consultar Process.MainModule; solo hijos propios"
+}

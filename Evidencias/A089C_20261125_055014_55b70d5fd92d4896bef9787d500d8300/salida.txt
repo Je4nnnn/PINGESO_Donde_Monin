@@ -1,0 +1,9 @@
+﻿PASS Sincronizacion de ventas debito/credito y compras de laboratorio sin pendientes
+PASS Invariante sum(payments)==total se mantiene sin doble conteo de tarjeta
+PASS Desglose consolidado separa debito (5.500), credito (3.500) y legado sin desglose (1.200)
+PASS Proyeccion por local concilia turnos cerrados, desglose y cero conflictos de entidades
+PASS Central proyecta exactamente conteos de compras activas, validadas, pendientes, rechazadas y anuladas
+PASS Central calcula credito lab con signo (FA +1.900 - NC 380 = 1.520) e IVA pendiente (950)
+PASS Credito compras SII e IVA a pagar permanecen estrictamente NO DETERMINADO (null)
+PASS Filtro individual por local separa correctamente desglose tarjeta y compras
+

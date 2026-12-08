@@ -1,0 +1,38 @@
+﻿PASS Compra nueva entra como REGISTRADO con credito 0 y normalizacion
+PASS Reintento con mismo UUID y contenido es idempotente
+PASS Rechaza mismo UUID con distinto contenido
+PASS Rechaza folio duplicado para mismo emisor y tipo
+PASS Rechaza Neto + IVA distinto de Total
+PASS Rechaza factura exenta con IVA mayor a cero
+PASS Boleta no puede validarse como credito fiscal
+PASS Boleta marcada RECHAZADO sin credito
+PASS Validacion exige referencia de respaldo documental
+PASS Validacion exige motivo o fundamento
+PASS Estado POTENCIAL no acredita credito automaticamente
+PASS Control de concurrencia optimista rechaza revision obsoleta
+PASS Factura validada con respaldo reconoce credito de referencia lab
+PASS Nota de credito validada resta del credito referencial
+PASS Anulacion logica registrada sin borrar fila
+PASS Compra anulada no admite cambios posteriores
+PASS Tras anular permite registrar folio corregido conservando historial
+PASS Trigger impide borrar compras
+PASS Trigger impide alterar montos historicos de compra
+PASS Trigger impide borrar historial de compras
+PASS Trigger impide modificar historial de compras
+PASS Historial inmutable conserva las 3 transiciones de doc1
+PASS Resumen de compras separa validadas, pendientes, rechazadas, anuladas y NC
+PASS SimpleVat marca credito respaldo parcial mientras existan compras pendientes y pago NO DETERMINADO
+PASS Con ventas clasificadas y sin compras pendientes muestra referencia neta lab manteniendo SII NO DETERMINADO
+PASS CSV separa credito respaldo lab de CreditoComprasSII y IVAAproximadoAPagar NO DETERMINADO
+PASS Vista previa CSV valida 2 filas con advertencia de estado REGISTRADO
+PASS Importacion CSV guarda 2 compras atomicamente
+PASS Importacion CSV nunca acredita credito automaticamente (ingresan como REGISTRADO)
+PASS Re-importacion detecta duplicados contra SQLite
+PASS Rechaza commit si el archivo cambio despues de la vista previa
+PASS Importacion controlada XLSX lee y persiste compra en estado REGISTRADO
+PASS RBAC: OPERATOR no puede registrar compras
+PASS RBAC: OPERATOR no puede revisar compras
+PASS RBAC: ADMIN puede registrar compras con auditoria
+PASS Reinicio conserva todas las compras, estados, integridad y credito referencial
+PASS TOTAL 36
+

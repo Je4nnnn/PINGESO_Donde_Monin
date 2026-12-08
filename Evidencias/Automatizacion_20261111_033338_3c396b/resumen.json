@@ -1,0 +1,15 @@
+﻿{
+    "timestamp":  "2026-11-11T03:33:38.5545515-03:00",
+    "screenDeclaredByOperator":  "FACTURAS",
+    "targetPid":  20648,
+    "selectedHandle":  1378186,
+    "results":  [
+                    {
+                        "mode":  "native",
+                        "exitCode":  0,
+                        "timeout":  false,
+                        "elapsedMs":  144,
+                        "jsonPresent":  true
+                    }
+                ]
+}

@@ -1,0 +1,78 @@
+﻿[
+    {
+        "file":  "Version.cs",
+        "equal":  false
+    },
+    {
+        "file":  "Application\\Checkout.cs",
+        "equal":  true
+    },
+    {
+        "file":  "Application\\DraftTicket.cs",
+        "equal":  true
+    },
+    {
+        "file":  "Catalog\\ProductCatalog.cs",
+        "equal":  true
+    },
+    {
+        "file":  "Catalog\\XlsxImport.cs",
+        "equal":  true
+    },
+    {
+        "file":  "Domain\\Sale.cs",
+        "equal":  true
+    },
+    {
+        "file":  "Infrastructure\\Profile.cs",
+        "equal":  true
+    },
+    {
+        "file":  "Persistence\\CatalogSchema.cs",
+        "equal":  true
+    },
+    {
+        "file":  "Persistence\\ProfileData.cs",
+        "equal":  true
+    },
+    {
+        "file":  "Persistence\\SaleStore.cs",
+        "equal":  true
+    },
+    {
+        "file":  "Persistence\\Sqlite.cs",
+        "equal":  true
+    },
+    {
+        "file":  "Recovery\\SqliteBackup.cs",
+        "equal":  true
+    },
+    {
+        "file":  "Reports\\SalesReports.cs",
+        "equal":  true
+    },
+    {
+        "file":  "Reports\\TaxSnapshot.cs",
+        "equal":  true
+    },
+    {
+        "file":  "UI\\ImportPreviewForm.cs",
+        "equal":  false
+    },
+    {
+        "file":  "UI\\ProductSearchForm.cs",
+        "equal":  false
+    },
+    {
+        "file":  "UI\\ProductsForm.cs",
+        "equal":  false
+    },
+    {
+        "file":  "UI\\Program.cs",
+        "equal":  false
+    },
+    {
+        "file":  "UI\\ReportsForm.cs",
+        "equal":  false
+    }
+]

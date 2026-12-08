@@ -1,0 +1,4 @@
+﻿Primer intento del generador detenido antes de crear informes por conversion de lista generica en Windows PowerShell; se corrigio con ToArray. Su carpeta parcial se conserva.
+Generacion completa final: exit code 0.
+Orden de representacion de arboles revisado y corregido a profundidad: el borrador por niveles se conserva como borrador identificado; no es el mapa final.
+Clasificador conservador complementado por nota de TBambuListadoTotales, TAdvGDIPChartView y TdlgConfig; sin inventar etiquetas o datos.

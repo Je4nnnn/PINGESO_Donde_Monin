@@ -1,0 +1,50 @@
+﻿[
+    {
+        "component":  "src\\Application\\Checkout.cs",
+        "same":  true
+    },
+    {
+        "component":  "src\\Domain\\Sale.cs",
+        "same":  true
+    },
+    {
+        "component":  "src\\Infrastructure\\Profile.cs",
+        "same":  true
+    },
+    {
+        "component":  "src\\Persistence\\Sqlite.cs",
+        "same":  true
+    },
+    {
+        "component":  "src\\Persistence\\SaleStore.cs",
+        "same":  true
+    },
+    {
+        "component":  "src\\Persistence\\ProfileData.cs",
+        "same":  true
+    },
+    {
+        "component":  "src\\Recovery\\SqliteBackup.cs",
+        "same":  true
+    },
+    {
+        "component":  "tests\\ReliabilityTests.cs",
+        "same":  true
+    },
+    {
+        "component":  "tests\\AuditRecoveryTests.cs",
+        "same":  true
+    },
+    {
+        "component":  "tools\\Maintenance.cs",
+        "same":  true
+    },
+    {
+        "component":  "App.config",
+        "same":  true
+    },
+    {
+        "component":  "UI anterior -\u003e fixture",
+        "same":  true
+    }
+]

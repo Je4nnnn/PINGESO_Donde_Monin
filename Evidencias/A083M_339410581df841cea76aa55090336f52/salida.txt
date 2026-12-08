@@ -1,0 +1,20 @@
+﻿PASS Fixture C# independiente cuatro tratamientos sin datos reales
+PASS Central vacio no simula consolidado completo
+PASS FoodTruck03 desconectado: consolidado incompleto
+PASS 15000 sin clasificar y 2395 hipoteticos separados en API
+PASS No inventa credito ni pago cero ni reserva completa
+PASS Desgloses por dia mes local y medios concilian sin inventar medio
+PASS Consolidado mixto separa cuatro clasificaciones
+PASS Hipotesis no se suma al IVA conocido
+PASS Exenta/no afecta identificadas sin convertir desconocidas
+PASS Hoy usa fecha comercial Chile
+PASS Periodo vacio separable
+PASS Rango invertido rechazado sin total parcial
+PASS CSV autenticado con alcance fecha y advertencias
+PASS CSV administrativo denegado a DEVICE
+PASS Ultimo estado antiguo no cuenta como completo aunque pendientes cero
+PASS Actualizar tras sincronizacion reconoce estado coherente
+PASS Duplicados y reenvios no inflan resumen mensual
+PASS Reinicio central conserva resultado mensual
+PASS TOTAL 18
+

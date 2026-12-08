@@ -1,0 +1,3 @@
+# DONDE MONIN
+
+Consultar [README_PROYECTO.md](README_PROYECTO.md), [guia para ejecutar](11_GUIA_EJECUCION_VSCODE.md) y [pruebas](10_PRUEBAS_EJECUCION.md).

@@ -1,0 +1,5 @@
+﻿Integridad final: 260 archivos preexistentes conservados por SHA256.
+Nuevos informes, scripts y pruebas dentro de la raiz.
+Recorrido interactivo real no ejecutado.
+Pruebas finales: exit code 0; 43 PASS.
+SoloInformes repetido: exit code 0; revision nueva y cuatro informes iniciales intactos antes de anexo identificado.

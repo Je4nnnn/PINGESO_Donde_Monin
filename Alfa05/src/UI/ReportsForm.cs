@@ -1,0 +1,152 @@
+﻿using System;
+using System.Drawing;
+using System.Globalization;
+using System.IO;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using DondeMonin.Alfa01.Infrastructure;
+using DondeMonin.Alfa04.Reports;
+
+namespace DondeMonin.Alfa03.UI
+{
+    public sealed class ReportsForm : Form
+    {
+        readonly SalesReports service;
+        readonly IErrorLog log;
+        readonly string folder;
+        readonly bool vat;
+        readonly DateTimePicker from=new DateTimePicker(),to=new DateTimePicker();
+        readonly Button query=new Button(),export=new Button(),day=new Button(),month=new Button();
+        readonly Label summary=new Label(),status=new Label();
+        readonly DataGridView operations=new DataGridView(),products=new DataGridView(),lines=new DataGridView();
+        readonly TextBox assumptions=new TextBox();
+        readonly TabControl tabs=new TabControl{Dock=DockStyle.Fill};
+        DondeMonin.Alfa05.Cash.CashService cashService;
+        readonly DataGridView cuts=new DataGridView();
+        public void AttachCash(DondeMonin.Alfa05.Cash.CashService service)
+        {
+            if(cashService!=null)return;cashService=service;
+            var page=new TabPage("Cortes · fecha cierre");var content=new TableLayoutPanel{Dock=DockStyle.Fill,ColumnCount=1,RowCount=2};content.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));content.RowStyles.Add(new RowStyle(SizeType.Absolute,36));content.RowStyles.Add(new RowStyle(SizeType.Percent,100));
+            content.Controls.Add(new Label{Text="Cierres en el período (Chile). Hasta 1000 turnos recientes; CSV exporta ventas, no cortes. Historial completo disponible en la base.",Dock=DockStyle.Fill});
+            Grid(cuts,"ReportCuts",new[]{"Turno","Local","Cierre Chile","Vendido CLP","Operaciones","Esperado CLP","Contado CLP","Diferencia CLP"});ClassicTheme.Grid(cuts);content.Controls.Add(cuts);page.Controls.Add(content);tabs.TabPages.Add(page);
+        }
+        ReportResult result;
+        bool working; public Action ReturnToSales {get;set;} readonly Label[] amounts=new Label[7]; static readonly CultureInfo Chile=CultureInfo.GetCultureInfo("es-CL");
+        public bool IsWorking {get{return working;}}
+        public ReportsForm(SalesReports service,string folder,IErrorLog log,bool vat)
+        {
+            this.service=service;this.folder=folder;this.log=log;this.vat=vat;
+            Text="DONDE MONIN · ALFA 0.5.0 · "+(vat?"IVA ESTIMADO":"REPORTES")+" · LABORATORIO";
+            ClientSize=new Size(1050,650);MinimumSize=new Size(760,560);StartPosition=FormStartPosition.CenterParent;
+            Font=new Font("Segoe UI",10);BackColor=Color.FromArgb(244,247,246);ForeColor=Color.FromArgb(24,51,56);
+            var layout=new TableLayoutPanel{Dock=DockStyle.Fill,Padding=new Padding(6),ColumnCount=1,RowCount=5};Controls.Add(layout);
+            layout.RowStyles.Add(new RowStyle(SizeType.Absolute,28));layout.RowStyles.Add(new RowStyle(SizeType.Absolute,42));
+            layout.RowStyles.Add(new RowStyle(SizeType.Absolute,vat?180:112));layout.RowStyles.Add(new RowStyle(SizeType.Percent,100));
+            layout.RowStyles.Add(new RowStyle(SizeType.Absolute,42));
+            layout.Controls.Add(ClassicTheme.Section(vat?"IVA · ESTIMACIÓN ADMINISTRATIVA":"REPORTES"));var filters=new FlowLayoutPanel{Dock=DockStyle.Fill,WrapContents=true,AutoScroll=false,Margin=Padding.Empty};
+            from.Name="ReportFrom";to.Name="ReportTo";
+            foreach(var picker in new[]{from,to}){picker.Format=DateTimePickerFormat.Custom;picker.CustomFormat="dd-MM-yyyy";picker.Width=110;picker.MinDate=new DateTime(2000,1,1);picker.MaxDate=new DateTime(2099,12,31);picker.Value=SalesReports.Today;}
+            filters.Controls.Add(new Label{Text="Desde",AutoSize=true,Padding=new Padding(0,5,0,0)});filters.Controls.Add(from);filters.Controls.Add(new Label{Text="Hasta",AutoSize=true,Padding=new Padding(0,5,0,0)});filters.Controls.Add(to);
+            day.Name="ReportDay";day.Text="Hoy";day.Click+=async delegate{from.Value=to.Value=SalesReports.Today;await LoadReport();};
+            month.Name="ReportMonth";month.Text="Mes";month.Click+=async delegate{var today=SalesReports.Today;from.Value=new DateTime(today.Year,today.Month,1);to.Value=from.Value.AddMonths(1).AddDays(-1);await LoadReport();};
+            query.Name="ReportQuery";query.Text="Consultar rango";query.Width=140;query.Click+=async delegate{await LoadReport();};
+            export.Name="ReportExport";export.Text="Exportar CSV";export.Width=115;export.Enabled=false;export.Click+=async delegate{await Export();};
+            foreach(var button in new[]{day,month,query,export}){button.Height=30;filters.Controls.Add(button);}layout.Controls.Add(filters);
+            var overview=new TableLayoutPanel{Dock=DockStyle.Fill,ColumnCount=1,RowCount=2,Margin=Padding.Empty};
+            overview.RowStyles.Add(new RowStyle(SizeType.Percent,100));overview.RowStyles.Add(new RowStyle(SizeType.Absolute,vat?34:26));
+            var cards=new TableLayoutPanel{Dock=DockStyle.Fill,ColumnCount=vat?4:2,RowCount=vat?2:1,Margin=Padding.Empty};
+            for(int i=0;i<(vat?4:2);i++)cards.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,vat?25:50));
+            if(vat){cards.RowStyles.Add(new RowStyle(SizeType.Percent,50));cards.RowStyles.Add(new RowStyle(SizeType.Percent,50));}
+            string[] names=vat?new[]{"Total bruto del período","Ventas afectas","Ventas exentas","Sin clasificación","Base neta imponible estimada","IVA contenido estimado","Reserva administrativa estimada"}:new[]{"Total vendido","Operaciones confirmadas"};
+            for(int i=0;i<names.Length;i++){
+                var card=new TableLayoutPanel{Dock=DockStyle.Fill,BackColor=Color.White,ColumnCount=1,RowCount=2,Margin=new Padding(3),Padding=new Padding(6,1,6,1),CellBorderStyle=TableLayoutPanelCellBorderStyle.Single};
+                card.RowStyles.Add(new RowStyle(SizeType.Absolute,30));card.RowStyles.Add(new RowStyle(SizeType.Percent,100));
+                card.Controls.Add(new Label{Text=names[i],Dock=DockStyle.Fill,Font=new Font("Segoe UI",9),AutoEllipsis=false});
+                amounts[i]=new Label{Name="Metric"+i,Text="—",Dock=DockStyle.Fill,Font=new Font("Segoe UI",16,FontStyle.Bold),ForeColor=Color.FromArgb(12,101,99)};card.Controls.Add(amounts[i]);cards.Controls.Add(card,i%(vat?4:2),i/(vat?4:2));
+            }
+            if(vat)cards.Controls.Add(new Label{Text="Impuesto definitivo\r\nNO DETERMINADO",Dock=DockStyle.Fill,Padding=new Padding(8),BackColor=Color.FromArgb(255,238,211),Font=new Font("Segoe UI",11,FontStyle.Bold)},3,1);
+            summary.Name="ReportSummary";summary.Dock=DockStyle.Fill;summary.TextAlign=ContentAlignment.MiddleLeft;
+            overview.Controls.Add(cards);overview.Controls.Add(summary);layout.Controls.Add(overview);
+            Grid(operations,"ReportOperations",new[]{"Fecha y hora Chile","Operación","Monto CLP","Líneas"});
+            Grid(products,"ReportProducts",new[]{"Código","Descripción histórica","Precio histórico","Cantidad","Total CLP"});
+            Grid(lines,"ReportLines",new[]{"UUID","Código","Descripción histórica","Precio","Cantidad","Importe","Tratamiento","Tasa %"});
+            foreach(var pair in new[]{new object[]{"Operaciones",operations},new object[]{"Por producto / precio",products},new object[]{"Detalle histórico",lines}})
+            {var page=new TabPage((string)pair[0]);page.Controls.Add((Control)pair[1]);tabs.TabPages.Add(page);}layout.Controls.Add(tabs);
+            assumptions.Name="ReportAssumptions";assumptions.Multiline=true;assumptions.ReadOnly=true;assumptions.ScrollBars=ScrollBars.Vertical;assumptions.Dock=DockStyle.Fill;
+            var calculation=new TabPage(vat?"Detalles del cálculo":"Detalles del período");calculation.Controls.Add(assumptions);tabs.TabPages.Add(calculation);
+            status.Name="ReportStatus";status.Dock=DockStyle.Fill;status.ForeColor=Color.FromArgb(140,63,13);layout.Controls.Add(status);            Shown+=async delegate{await LoadReport();};
+            Resize+=delegate{layout.RowStyles[1].Height=ClientSize.Width<950?80:42;};
+            ClassicTheme.Apply(this);
+            FormClosing+=delegate(object sender,FormClosingEventArgs e){if(working){e.Cancel=true;status.Text="Espere la consulta/exportación; Ventas permanece disponible.";}};
+        }
+        static void Grid(DataGridView grid,string name,string[] columns)
+        {
+            grid.Name=name;grid.Dock=DockStyle.Fill;grid.ReadOnly=true;grid.AllowUserToAddRows=grid.AllowUserToDeleteRows=false;
+            grid.RowHeadersVisible=false;grid.AutoSizeColumnsMode=DataGridViewAutoSizeColumnsMode.Fill;grid.BackgroundColor=Color.White;
+            grid.BorderStyle=BorderStyle.None;grid.AllowUserToResizeRows=false;grid.RowTemplate.Height=30;grid.ColumnHeadersHeight=34;
+            grid.AlternatingRowsDefaultCellStyle.BackColor=Color.FromArgb(239,246,244);grid.SelectionMode=DataGridViewSelectionMode.FullRowSelect;grid.MultiSelect=false;
+            foreach(string column in columns)grid.Columns.Add(new DataGridViewTextBoxColumn{HeaderText=column,MinimumWidth=85,SortMode=DataGridViewColumnSortMode.NotSortable});
+            for(int i=0;i<columns.Length;i++){
+                string title=columns[i];var col=grid.Columns[i];
+                if(title.Contains("Precio")||title.Contains("Monto")||title.Contains("Total")||title=="Importe") {col.DefaultCellStyle.Format="N0";col.DefaultCellStyle.FormatProvider=Chile;col.DefaultCellStyle.Alignment=DataGridViewContentAlignment.MiddleRight;}
+                if(title.Contains("histórica"))col.FillWeight=200;
+                if(title.Contains("Fecha")){col.MinimumWidth=160;col.FillWeight=180;}
+                if(title=="Líneas"){col.MinimumWidth=55;col.FillWeight=55;}
+            }
+        }
+        void Busy(bool value){working=value;query.Enabled=day.Enabled=month.Enabled=from.Enabled=to.Enabled=!value;export.Enabled=!value&&result!=null;}
+        public async Task LoadReport()
+        {
+            if(working)return;
+            DateTime start=from.Value.Date,end=to.Value.Date;
+            Busy(true);result=null;export.Enabled=false;operations.Rows.Clear();products.Rows.Clear();lines.Rows.Clear();summary.Text="Consultando...";foreach(var amount in amounts)if(amount!=null)amount.Text="—";status.Text="Consulta en segundo plano; puede atender en Ventas.";
+            try
+            {
+                var snapshot=await Task.Run(delegate{return service.Query(start,end);});
+                if(IsDisposed||Disposing)return;
+                result=snapshot;
+                cuts.Rows.Clear();
+                if(cashService!=null){var closed=await Task.Run(delegate{return cashService.History();});foreach(var cut in closed)if(cut.Closed){var local=TimeZoneInfo.ConvertTimeFromUtc(DateTime.Parse(cut.ClosedUtc,CultureInfo.InvariantCulture,DateTimeStyles.RoundtripKind),SalesReports.BusinessZone);if(local.Date>=start&&local.Date<=end)cuts.Rows.Add(cut.Id.Substring(0,8),cut.Truck,local.ToString("dd-MM-yyyy HH:mm:ss"),cut.Gross,cut.Sales,cut.Expected,cut.Counted,cut.Difference);}}
+                foreach(var sale in result.Sales)
+                {
+                    if(operations.Rows.Count<500)operations.Rows.Add(sale.Local.ToString("dd-MM-yyyy HH:mm:ss"),sale.Id.ToString("N").Substring(0,8),sale.Total,sale.Lines.Count);
+                    foreach(var line in sale.Lines)if(lines.Rows.Count<500)lines.Rows.Add(sale.Id,line.Code,line.Description,line.Price,line.Quantity,line.Total,line.Treatment,line.Rate/100m);
+                }
+                foreach(var product in result.Products)if(products.Rows.Count<500)products.Rows.Add(product.Code,product.Description,product.Price,product.Quantity,product.Total);
+                long[] values=vat?new[]{result.Gross,result.Taxable,result.Exempt,result.Unknown,result.Net,result.Tax,result.Reserve}:new[]{result.Gross,(long)result.Sales.Count};
+                for(int i=0;i<values.Length;i++)amounts[i].Text=(!vat&&i==1?"":"$ ")+values[i].ToString("N0",Chile);
+                summary.Text=vat?"Estimación administrativa · No es impuesto a pagar ni documento tributario.":"Período: "+start.ToString("dd-MM-yyyy")+" al "+end.ToString("dd-MM-yyyy")+" · Vuelva a consultar después de vender.";                assumptions.Text="Zona: "+result.Zone+"; días inclusivos; fecha UTC de creación de la solicitud confirmada, no hora de commit. Una pendiente creada antes de medianoche pertenece a ese día al confirmarse. Generado UTC: "+result.GeneratedUtc.ToString("o")+". Vista no se actualiza automáticamente: vuelva a consultar tras vender."+
+                    "\r\nTasa configurada para NUEVAS ventas clasificadas afectas: "+(result.ConfiguredRate/100m).ToString(CultureInfo.InvariantCulture)+"%; históricos usan su snapshot. Redondeo al peso AwayFromZero por venta y grupo de tasa, sumado al período. Neto = bruto afecto - IVA estimado."+
+                    "\r\nReserva = "+(result.ReserveBasisPoints/100m).ToString(CultureInfo.InvariantCulture)+"% del IVA estimado identificado, redondeada al peso por período. Escenario administrativo, NO impuesto a pagar. Sin compras/crédito fiscal/ajustes. Sin clasificar NO equivale a exento: estimación incompleta si hay importes desconocidos."+
+                    "\r\nSolo TEST-A afecto y TEST-B exento del perfil Ficticio NUEVO tienen clasificación demostrativa; TEST-C, creaciones e importados permanecen desconocidos. Validar con Don Marco/contador tasas, afectación, redondeo, reserva, zona y obligaciones."+
+                    "\r\nVentas con líneas afectas: "+result.TaxableSales+"; con exentas: "+result.ExemptSales+"; con desconocidas: "+result.UnknownSales+" (una venta mixta puede pertenecer a varias categorías). Totales por producto separan precio y descripción históricos. Tablas muestran hasta 500 filas cada una; resumen y CSV incluyen TODO el resultado validado (máximo 100000 líneas; reduzca rango si se supera).";
+                status.Text=(result.Sales.Count==0?"Sin ventas confirmadas en el período seleccionado. Pruebe otro rango.":"Consulta completa · "+result.Sales.Count+" operaciones · Tablas: hasta 500 filas; CSV: resultado completo.")+"\r\n"+(result.Unknown>0?"ADVERTENCIA: hay ventas sin clasificación; la estimación tributaria está incompleta.":"Laboratorio · Sin validez tributaria. Validar supuestos con contador.");
+            }
+            catch(Exception error)
+            {
+                if(IsDisposed||Disposing)return;
+                result=null;cuts.Rows.Clear();operations.Rows.Clear();products.Rows.Clear();lines.Rows.Clear();summary.Text="Sin resultado válido; no se muestra un parcial.";
+                log.Record("reportes_consulta",error);status.Text="Error de consulta. No pudimos obtener las ventas. Reintente; si persiste, conserve el perfil y solicite revisión del registro local.";
+            }
+            finally{if(!IsDisposed&&!Disposing)Busy(false);}
+        }
+        async Task Export()
+        {
+            if(working||result==null)return;
+            using(var dialog=new SaveFileDialog{Filter="CSV (*.csv)|*.csv",InitialDirectory=folder,FileName="ventas-"+DateTime.UtcNow.ToString("yyyyMMddHHmmss")+"-"+Guid.NewGuid().ToString("N")+".csv",OverwritePrompt=true})
+            {
+                if(dialog.ShowDialog(this)!=DialogResult.OK)return;
+                string destination=dialog.FileName;var snapshot=result;Busy(true);
+                try{await Task.Run(delegate{SalesReports.Export(snapshot,destination);});if(!IsDisposed)status.Text="CSV exportado localmente: "+Path.GetFileName(destination)+". Códigos protegidos como texto; no es documento tributario.";}
+                catch(Exception error){log.Record("reportes_csv",error);if(!IsDisposed)status.Text="CSV no confirmado ("+error.GetType().Name+"); no se sobrescriben archivos. Revise destino dentro del proyecto.";}
+                finally{if(!IsDisposed&&!Disposing)Busy(false);}
+            }
+        }
+        protected override bool ProcessCmdKey(ref Message msg,Keys keyData)
+        {
+            if(keyData==Keys.Escape||keyData==Keys.F1){if(ReturnToSales!=null)ReturnToSales();else Close();return true;}
+            if(keyData==Keys.F1){if(Owner!=null)Owner.Activate();return true;}
+            return base.ProcessCmdKey(ref msg,keyData);
+        }
+    }
+}

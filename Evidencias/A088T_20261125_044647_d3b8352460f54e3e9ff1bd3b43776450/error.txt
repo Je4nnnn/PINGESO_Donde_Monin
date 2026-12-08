@@ -1,0 +1,13 @@
+﻿Traceback (most recent call last):
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa088\Integracion\test_transversal.py", line 163, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa088\Integracion\test_transversal.py", line 125, in main
+    rows = pdb.execute(
+           ~~~~~~~~~~~^
+        'SELECT event_id,sequence,type,entity_id,occurred_utc,payload_json,payload_hash FROM sync_outbox ORDER BY sequence'
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).fetchall()
+    ^
+sqlite3.OperationalError: no such column: entity_id
+

@@ -1,0 +1,5 @@
+PASS reinicio UI recupera pendiente y bloquea edicion
+PASS inicio no confirma automaticamente la pendiente
+PASS F12 desde proceso nuevo reconcilia UUID sin duplicar
+
+EXIT=0

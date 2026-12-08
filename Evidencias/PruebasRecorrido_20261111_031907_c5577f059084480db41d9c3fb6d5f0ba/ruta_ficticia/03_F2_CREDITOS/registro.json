@@ -1,0 +1,16 @@
+{
+    "screen":  "F2_CREDITOS",
+    "timestamp":  "2026-11-11T03:19:07.8721187-03:00",
+    "targetPid":  123,
+    "handle":  456,
+    "status":  "BLOQUEADO",
+    "reason":  "ACCESO_NO_SEGURO_O_RESTRINGIDO",
+    "confirmed":  false,
+    "evidence":  null,
+    "native":  null,
+    "hash":  null,
+    "exitCode":  null,
+    "structure":  "NO_VERIFICADO",
+    "functionality":  "NO_PROBADA",
+    "logFolder":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031907_c5577f059084480db41d9c3fb6d5f0ba\\ruta_ficticia\\03_F2_CREDITOS"
+}

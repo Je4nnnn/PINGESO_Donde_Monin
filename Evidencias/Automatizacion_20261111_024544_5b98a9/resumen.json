@@ -1,0 +1,15 @@
+﻿{
+    "timestamp":  "2026-11-11T02:45:45.2701157-03:00",
+    "screenDeclaredByOperator":  "F1_VENTAS",
+    "targetPid":  20648,
+    "selectedHandle":  1378186,
+    "results":  [
+                    {
+                        "mode":  "native",
+                        "exitCode":  0,
+                        "timeout":  false,
+                        "elapsedMs":  175,
+                        "jsonPresent":  true
+                    }
+                ]
+}

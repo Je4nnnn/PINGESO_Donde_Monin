@@ -1,0 +1,9 @@
+﻿{
+    "timestamp":  "2026-11-11T00:28:52.9578402-03:00",
+    "requiredDocuments":  15,
+    "buildExecutable":  true,
+    "businessTests":  19,
+    "guiProcessExit":  0,
+    "eleventaUI":  "NO VERIFICADO: Path inaccesible y MainWindowHandle=0",
+    "outsideInstallations":  "Ninguna"
+}

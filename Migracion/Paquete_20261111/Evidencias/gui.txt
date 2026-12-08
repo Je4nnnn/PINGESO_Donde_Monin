@@ -1,0 +1,6 @@
+PASS GUI agregar producto
+PASS GUI quitar linea
+PASS GUI vaciar
+PASS UIA raiz propia: ControlType.Window
+UIA hijos directos: 2
+PASS UIA hijos propios

@@ -1,0 +1,156 @@
+﻿[
+    {
+        "path":  "Documentacion\\ARQUITECTURA_OBJETIVO.md",
+        "bytes":  5089,
+        "wordCount":  651,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\AUDITORIA_PROYECTO_EXISTENTE.md",
+        "bytes":  2419,
+        "wordCount":  315,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\BACKLOG_DESARROLLO.md",
+        "bytes":  2355,
+        "wordCount":  329,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\CASOS_USO_DONDE_MONIN.md",
+        "bytes":  5955,
+        "wordCount":  731,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\CONTEXTO_MAESTRO_DONDE_MONIN.md",
+        "bytes":  3564,
+        "wordCount":  498,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\CONTINUIDAD_CODEX.md",
+        "bytes":  3002,
+        "wordCount":  361,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\DIAGNOSTICO_ELEVENTA.md",
+        "bytes":  3632,
+        "wordCount":  474,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\ESPECIFICACION_UI_DONDE_MONIN.md",
+        "bytes":  7593,
+        "wordCount":  924,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\ESTADO_DESARROLLO.md",
+        "bytes":  1459,
+        "wordCount":  216,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\ESTADO_PROTOTIPO.md",
+        "bytes":  3037,
+        "wordCount":  403,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\FLUJOS_FUNCIONALES.md",
+        "bytes":  2410,
+        "wordCount":  331,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\FUENTES_Y_EVIDENCIAS.md",
+        "bytes":  2007,
+        "wordCount":  258,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\INFORME_FINAL_ANALISIS_ELEVENTA.md",
+        "bytes":  2806,
+        "wordCount":  360,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\MAPA_COMPLETO_ELEVENTA.md",
+        "bytes":  1791,
+        "wordCount":  238,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\MATRIZ_DECISIONES.md",
+        "bytes":  2374,
+        "wordCount":  384,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\MATRIZ_ELEVENTA_DONDE_MONIN.md",
+        "bytes":  2870,
+        "wordCount":  482,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\MODULOS_Y_SUBMODULOS.md",
+        "bytes":  5065,
+        "wordCount":  711,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\REQUERIMIENTOS_FUNCIONALES.md",
+        "bytes":  3661,
+        "wordCount":  534,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Documentacion\\REQUERIMIENTOS_NO_FUNCIONALES.md",
+        "bytes":  2162,
+        "wordCount":  323,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "PruebasEleventa\\CASOS_PRUEBA.md",
+        "bytes":  6714,
+        "wordCount":  835,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "PruebasEleventa\\RESULTADOS.md",
+        "bytes":  1171,
+        "wordCount":  170,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    },
+    {
+        "path":  "Herramientas\\InspectorEleventa\\README.md",
+        "bytes":  2280,
+        "wordCount":  273,
+        "oddCodeFences":  false,
+        "controlChars":  0
+    }
+]

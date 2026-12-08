@@ -1,0 +1,37 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A3BA4254F0A53CDB68E84F9157424858AFEA5D0C330FDE7E27F93C69BAFD3B46",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ALFA02_PLAN_DESARROLLO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5827CC69FC3D0244A0FC522AE2B801DDF238BED49AADDDB58DD29EACFDF195BD",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ALFA02_CAMBIOS.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BBA9C65460680F41EE01F12533B45E33D5BCCFB1FB067093D1FD794A1628A7D2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ALFA02_PRUEBAS.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "D5315A9B097B131A6D68AAF96ABF2F5D9D73884FC2864FBA32111EAB72AFF34A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ALFA02_RETROALIMENTACION_CLIENTE.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C4D5521F673AE22DCD550EF1994FAFEC0FDC1AF9606A9726B60E9D9C8C19C65F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\CONTINUIDAD_CODEX.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F8D3A725F6C00BF89982CEA542BAD81321C11A05EDEE46F801E8F89E73ACCCCA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa02\\README.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8AFC4A656918F3C87DB42E4E12CC7B47854A4FD92F3C5E3D4ABD69B3181F4D03",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa02\\IniciarLaboratorio.cmd"
+    }
+]

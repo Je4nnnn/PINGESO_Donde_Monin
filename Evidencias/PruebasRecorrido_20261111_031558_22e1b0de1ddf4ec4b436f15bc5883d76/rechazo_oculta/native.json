@@ -1,0 +1,42 @@
+﻿{
+    "timestampUtc":  "2026-01-01T12:00:00Z",
+    "mode":  "native",
+    "target":  {
+                   "pid":  123,
+                   "sessionId":  1,
+                   "imagePath":  "C:\\Program Files (x86)\\AbarrotesPDV\\Abarrotes.exe",
+                   "queryLimitedAllowed":  true
+               },
+    "threadDesktop":  "Default",
+    "windowStation":  "WinSta0",
+    "limited":  false,
+    "selectedWindow":  {
+                           "handle":  456,
+                           "parent":  0,
+                           "class":  "TfrmFicticio",
+                           "visible":  false,
+                           "enabled":  true,
+                           "minimized":  false,
+                           "bounds":  [
+                                          0,
+                                          0,
+                                          800,
+                                          600
+                                      ]
+                       },
+    "children":  [
+                     {
+                         "handle":  789,
+                         "parent":  456,
+                         "class":  "TdxButton",
+                         "visible":  true,
+                         "enabled":  true,
+                         "bounds":  [
+                                        0,
+                                        0,
+                                        10,
+                                        10
+                                    ]
+                     }
+                 ]
+}

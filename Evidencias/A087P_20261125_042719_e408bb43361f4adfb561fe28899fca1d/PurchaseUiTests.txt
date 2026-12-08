@@ -1,0 +1,10 @@
+﻿PASS Navegacion principal conserva exactamente 7 modulos (sin pestana principal Compras)
+PASS Subpestana administrativa de compras integrada dentro de IVA (F9)
+PASS Compra registrada desde UI no acredita credito antes de revision documental
+PASS IVA aproximado a pagar permanece NO DETERMINADO
+PASS Tras validar con respaldo muestra credito respaldo lab y mantiene pago SII NO DETERMINADO
+PASS Nota administrativa muestra referencia neta separada sin prometer F29
+PASS Reabrir IVA conserva compra validada y resumen desde SQLite
+PASS Sin accesos cruzados, NullReference u objetos desechados
+PASS TOTAL 8
+

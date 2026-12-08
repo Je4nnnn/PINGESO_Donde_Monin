@@ -1,0 +1,1 @@
+﻿Conservacion SHA256 de 260 archivos previos: PASS PruebasRecorrido: 43 aserciones PASS, exit code 0 ProbarParametros: PASS, exit code 0 Modo SoloInformes: exit code 0; comparaciones historicas 82 y 73 No se invoco el inspector ni se consulto Eleventa; pruebas interactivas simuladas con fixtures ficticios.

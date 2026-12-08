@@ -1,0 +1,132 @@
+﻿[
+    {
+        "formClass":  "TfrmVentas",
+        "handle":  395286,
+        "subtreeIncludingForm":  33,
+        "classes":  [
+                        {
+                            "Name":  "TfrmVentas",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TRzTabControl",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TFlatPanel",
+                            "Count":  7
+                        },
+                        {
+                            "Name":  "TGPanel",
+                            "Count":  4
+                        },
+                        {
+                            "Name":  "TdxButton",
+                            "Count":  17
+                        },
+                        {
+                            "Name":  "TVirtualStringTree",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TBambuCodigoBarras",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TEdit",
+                            "Count":  1
+                        }
+                    ]
+    },
+    {
+        "formClass":  "TfrmProductos",
+        "handle":  657568,
+        "subtreeIncludingForm":  53,
+        "classes":  [
+                        {
+                            "Name":  "TfrmProductos",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TGPanel",
+                            "Count":  3
+                        },
+                        {
+                            "Name":  "TdxButton",
+                            "Count":  10
+                        },
+                        {
+                            "Name":  "TFlatPanel",
+                            "Count":  11
+                        },
+                        {
+                            "Name":  "TPageControl",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TTabSheet",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TcuadProducto",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TRzPageControl",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TRzTabSheet",
+                            "Count":  2
+                        },
+                        {
+                            "Name":  "TScrollBox",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TRzSpinEdit",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TRzSpinButtons",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TFlatSpinEditFloat",
+                            "Count":  6
+                        },
+                        {
+                            "Name":  "TFlatRadioButton",
+                            "Count":  3
+                        },
+                        {
+                            "Name":  "TFlatEdit",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TBambuCodigoBarras",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TEdit",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TFlatComboBox",
+                            "Count":  3
+                        },
+                        {
+                            "Name":  "Edit",
+                            "Count":  2
+                        },
+                        {
+                            "Name":  "TFlatCheckBox",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "TRzCheckList",
+                            "Count":  1
+                        }
+                    ]
+    }
+]

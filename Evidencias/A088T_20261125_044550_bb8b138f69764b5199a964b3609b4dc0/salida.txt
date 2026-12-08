@@ -1,0 +1,6 @@
+﻿PASS POS opera 100% offline con central apagada (ventas, anulacion y outbox durable)
+PASS POS genera respaldo verificado con manifiesto SHA-256 sin central
+PASS Maintenance.exe restaura respaldo POS en perfil nuevo con integridad verificada
+PASS POS restaurado conserva ventas, anulaciones y estado local exacto
+PASS Central recibe backlog offline completo de 2 locales sin pendientes
+

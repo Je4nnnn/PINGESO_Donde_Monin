@@ -1,0 +1,15 @@
+{
+    "before":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031800_f080765d38f74dcea2ef8c54992705af\\ruta_ficticia\\captura_REPORTES\\native.json",
+    "after":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031800_f080765d38f74dcea2ef8c54992705af\\ruta_ficticia\\captura_COMPRAS\\native.json",
+    "status":  "COMPARADO",
+    "evidence":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_cambio_20261111_031801_042d0a.json",
+    "count":  1,
+    "added":  0,
+    "removed":  0,
+    "shown":  0,
+    "hidden":  1,
+    "enabled":  0,
+    "bounds":  0,
+    "parent":  0,
+    "class":  0
+}

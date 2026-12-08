@@ -1,0 +1,1 @@
+{"Command":{"Code":"TEST-A","Delta":3,"Id":"7a348611-5678-4d0f-bf2b-36f1cd7f6976","Kind":"IN","Label":"LAB-01","Local":"dc9d41ba-1c36-477e-9e14-ea68503929ff","Minimum":2,"Policy":"REJECT","Reason":"Motivo ficticio IN","Tracked":true,"Utc":"2026-11-16T01:17:48.6465792Z"},"Hash":"79DB6AA296B45DC92F2DC2C828FC399267870158226A9DEF394518BB7A9FB8D1","Version":1}

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "test":  "AdminTests",
+        "exitCode":  0,
+        "principalAssertions":  55
+    },
+    {
+        "test":  "AdminUiTests",
+        "exitCode":  0,
+        "principalAssertions":  20
+    },
+    {
+        "test":  "AuditRecoveryTests",
+        "exitCode":  0,
+        "principalAssertions":  24
+    },
+    {
+        "test":  "CashTests",
+        "exitCode":  0,
+        "principalAssertions":  51
+    },
+    {
+        "test":  "CashUiTests",
+        "exitCode":  0,
+        "principalAssertions":  24
+    },
+    {
+        "test":  "CatalogTests",
+        "exitCode":  0,
+        "principalAssertions":  64
+    },
+    {
+        "test":  "CatalogUiTests",
+        "exitCode":  0,
+        "principalAssertions":  18
+    },
+    {
+        "test":  "ReliabilityTests",
+        "exitCode":  0,
+        "principalAssertions":  83
+    },
+    {
+        "test":  "ReportsTests",
+        "exitCode":  0,
+        "principalAssertions":  62
+    },
+    {
+        "test":  "ReportsUiTests",
+        "exitCode":  0,
+        "principalAssertions":  289
+    },
+    {
+        "test":  "SalesUiTests",
+        "exitCode":  0,
+        "principalAssertions":  43
+    },
+    {
+        "test":  "StockTests",
+        "exitCode":  0,
+        "principalAssertions":  41
+    },
+    {
+        "test":  "StockUiTests",
+        "exitCode":  0,
+        "principalAssertions":  21
+    }
+]

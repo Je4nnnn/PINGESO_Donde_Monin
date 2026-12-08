@@ -1,0 +1,272 @@
+﻿[
+    {
+        "relative":  "App.config",
+        "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "verified":  true
+    },
+    {
+        "relative":  "IniciarLaboratorio.cmd",
+        "sha256":  "D794AD1C9BC6BA5524A6801778A8F7EA2BAA88EDB1EF35971B1855B6C7B876B0",
+        "verified":  true
+    },
+    {
+        "relative":  "README.md",
+        "sha256":  "09219D7E3E8A304196F67FA89245D8E63D83947452668B8A79A553158F346FF9",
+        "verified":  true
+    },
+    {
+        "relative":  "Entrega\\0.4.2-laboratorio\\DondeMonin.Alfa042.exe",
+        "sha256":  "DC51B7D70382F4ECE2B70AD4862A75B2D9859D0E559E744F47ADC367101BB45B",
+        "verified":  true
+    },
+    {
+        "relative":  "Entrega\\0.4.2-laboratorio\\DondeMonin.Alfa042.exe.config",
+        "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "verified":  true
+    },
+    {
+        "relative":  "Entrega\\0.4.2-laboratorio\\Maintenance.exe",
+        "sha256":  "8BAC2DC98823CF116E9A2DE625699EADCBC3DFBC003CCC37292E909A469E9B0B",
+        "verified":  true
+    },
+    {
+        "relative":  "Entrega\\0.4.2-laboratorio\\Maintenance.exe.config",
+        "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "verified":  true
+    },
+    {
+        "relative":  "Entrega\\0.4.2-laboratorio\\ReleaseProfileCheck.exe",
+        "sha256":  "7413509B6372B748D4E5FE73A6B4F8F4A1DC886AD9958CDDF3F3AFC0C94A3E6A",
+        "verified":  true
+    },
+    {
+        "relative":  "Scripts\\AnalizarTrazas.ps1",
+        "sha256":  "01B625EA713140FB5472F35BDAEB1ACE82A5C657B9B93BE98033008B16262050",
+        "verified":  true
+    },
+    {
+        "relative":  "Scripts\\Compilar.ps1",
+        "sha256":  "258393CEE3AEF46C0CFF7D42382593F4FF72F80B94A3068F038E3F4C20ECB67B",
+        "verified":  true
+    },
+    {
+        "relative":  "Scripts\\Ejecutar.ps1",
+        "sha256":  "A4588561131ABACFD8922731AD56192EFD777A166B517A2D4D6BCE9F5DEE5AA8",
+        "verified":  true
+    },
+    {
+        "relative":  "Scripts\\Probar.ps1",
+        "sha256":  "0C0765C957DFE65BB106590EC68B4278EDE631B3F8C1EE9244D1DBE67C4B103A",
+        "verified":  true
+    },
+    {
+        "relative":  "Scripts\\Restaurar.ps1",
+        "sha256":  "3E85572C9553C1AE76F35FC7ECFD59D56D5A42DB0B79D5F1B4BB1B7DF6A23366",
+        "verified":  true
+    },
+    {
+        "relative":  "Scripts\\VerificarUI.ps1",
+        "sha256":  "32FD95FF6B626EF61CCA638CA1375B984BE206B0310312B301C1E78ABF33B772",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\Version.cs",
+        "sha256":  "C48E8A5C7AA3E56BBEC9E619F5935463F41445A2B27DC990D223101A7C4687A6",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\Application\\Checkout.cs",
+        "sha256":  "9BAB925E87CB165F357F78CFB8C371D4A33C83EAEB1DE813CCEA192C9EA93BB4",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\Application\\DraftTicket.cs",
+        "sha256":  "4B9F1C3D05F8686B435AAC8390F158746C5EDEDB7838423C760E10455AE30D3B",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\Catalog\\ProductCatalog.cs",
+        "sha256":  "18B21A80E79CA5EC5080ADEC28DCC9FB83DCB2DF4876780E9B814C4CC6F36071",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\Catalog\\XlsxImport.cs",
+        "sha256":  "6BF8D4EC5A68332925FAC996EFFB3E229CC4DFA61181CACEA1493E20AC27B676",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\Domain\\Sale.cs",
+        "sha256":  "BA90F70A9D081B19B604E3FBBEE8896816BF8B0C06576E6FEFA844B31E6E36DD",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\Infrastructure\\Profile.cs",
+        "sha256":  "6DEFD55A52452D4FD122AFEC4F4EAB41A13F28D27E467D8DC2CD7165E958BE65",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\Persistence\\CatalogSchema.cs",
+        "sha256":  "F673D1E71A7923564BC58D06B1EACDD71C979D698CEBF2BDC0EAC57460EAE154",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\Persistence\\ProfileData.cs",
+        "sha256":  "995C6C7D0A049BEBEA28BB6AEDB17A1EBA5F1B59769EEDE7CB0ACF649E2B809D",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\Persistence\\SaleStore.cs",
+        "sha256":  "B2E2C899327FB0E660D31F607D6123B34FE1C37C87DDA6BDE6F46FFC4C5656D0",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\Persistence\\Sqlite.cs",
+        "sha256":  "F53CD8C8C84548F30E50BE3C89821E71DE5D7503E9FEE3619F1E9A7993687ED8",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\Recovery\\SqliteBackup.cs",
+        "sha256":  "39F309CEF24A58E442F374DA5156A591F071FBF948BC208B46A46CF0CA600DE8",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\Reports\\SalesReports.cs",
+        "sha256":  "CE456A1E6A016BD8CFB78846CA943D415554290FD6A970EFD1E94FE74CDE41D8",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\Reports\\TaxSnapshot.cs",
+        "sha256":  "5BF983E7C8F362C7EB1297A817B84C74F0563A52DCCB560C314CD4E64B3F0BD3",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\UI\\ClassicTheme.cs",
+        "sha256":  "2FF3AE11823584400549E062ADE4F8CA29F081B9003B27DF46A812894FD6C724",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\UI\\ImportPreviewForm.cs",
+        "sha256":  "3501F902C42612219B4917CB87ACD11E6F79003EFAEF871AEBA33C50F492DA6B",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\UI\\ProductSearchForm.cs",
+        "sha256":  "52C1CA2A4A6ABEA6DCF3CC53730E108AF4AD87814F241E33117210E2A235C26D",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\UI\\ProductsForm.cs",
+        "sha256":  "885C0173EBD26365144B9E7EDD4610EC05C18BB9FD8FFA1333DB64C7574B04FB",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\UI\\Program.cs",
+        "sha256":  "8ED5A6E9747529B87330BA47DF57CD75B8B08AE6DF1E7453F44E29E1CAE524C2",
+        "verified":  true
+    },
+    {
+        "relative":  "src\\UI\\ReportsForm.cs",
+        "sha256":  "22F01900D64844F0D32E062D93490F3753B81A63D72FBE0A29CAAC608E808829",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\AccessibilityLifecycleProbe.cs",
+        "sha256":  "CB17CF2D6A5725B08510AF3B8EA9EB9AC4467CD9250B3736203DA6AAE2530772",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\AuditRecoveryTests.cs",
+        "sha256":  "E98F3BDDEED0A09A2CFDF3A70B91FD654475869A5689D9FC78316D880A225553",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\CatalogProfileCheck.cs",
+        "sha256":  "F9A37EA35C633A4CB9BE12236D2671BA81C791F68A3277C00AFA79216909C277",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\CatalogTests.cs",
+        "sha256":  "2F1929460926A87DAF29AB807F1A5495ACF8AB5449FCA77070A1339110CFCEE1",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\CatalogUiTests.cs",
+        "sha256":  "5CFE5EE52BC3B554ADB0A319C3A21D4BEE2CAA2D7FF867B9A5F30F4F422B55EA",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\ExecutableSmoke.cs",
+        "sha256":  "38B1A30325DEC0274744CB18EBD1C63BA7F9C88847D2ECECE5F33E45DD345796",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\LegacyUiEntry.cs",
+        "sha256":  "CDED18FE8CAA3E819F597F56FD8F7AD35FA157133F3463AEDCB8E8EAC6B8A6B2",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\ReleaseProfileCheck.cs",
+        "sha256":  "B7498DD8A2D4EDE19BDC552827FDAB8FA2049D969C3C56BBF50AA7598D681D62",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\ReliabilityTests.cs",
+        "sha256":  "C8D31ADA23A2541B68ED22474AB286AC3920417AAFC8963CF2D654D255DE2C1C",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\ReportsTests.cs",
+        "sha256":  "AE5DBF79FD5C88B4EA02FFD4C1B1483CA865D8DD7BD789205C4C0294021D5C3F",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\ReportsUiTests.cs",
+        "sha256":  "4B4A75AF44ADEBB528268119D6F497E830EF239DFB0F5ABE2FC6AD938880D533",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\SalesUiTests.cs",
+        "sha256":  "E81E7552220F06284F2D60269291E125B9105C73F0A0A28815D3AC238879D93A",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\Fixtures\\Alfa01Program.cs",
+        "sha256":  "38F89FFF3B8F77B473ECB1661817406BA9ABF036D5A4EB517DC167D4D4B9886C",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\Fixtures\\Alfa02\\ProductSearchForm.cs",
+        "sha256":  "27C0CA4093857E292249D8B6A99C66244B94C0019217BAAD928CC5B657DEC73A",
+        "verified":  true
+    },
+    {
+        "relative":  "tests\\Fixtures\\Alfa02\\Program.cs",
+        "sha256":  "6DF5D43AAFBCBA4C41D1E23D3C2EE4FCDEEA3737476AF58357E0B9DEC72BCFB0",
+        "verified":  true
+    },
+    {
+        "relative":  "tools\\CatalogTools.cs",
+        "sha256":  "3D669289AD61C143D9DF5213751ED81FF0465A2B3B51220213300C21B5577602",
+        "verified":  true
+    },
+    {
+        "relative":  "tools\\Maintenance.cs",
+        "sha256":  "5ABD85FFB3D56D931DB216CB288FBC7A746E44A3859AF3FD26847F198B0D8785",
+        "verified":  true
+    },
+    {
+        "relative":  "tools\\Diagnostico\\LabDataTools.cs",
+        "sha256":  "AE6D5985E2CD9C6FADD6028285779D1365A832BF033FBAC576FAE0049C3BF412",
+        "verified":  true
+    },
+    {
+        "relative":  "tools\\Diagnostico\\ManagedObservation.cs",
+        "sha256":  "5767A1EC1645A5305041ECA1AEEDD0BF6BDAF5FBA32F2A3BA488D31BE9E27AD9",
+        "verified":  true
+    },
+    {
+        "relative":  "tools\\Diagnostico\\PrincipalDriver.cs",
+        "sha256":  "F926EAD9808D39902F7D8F8A666CEA957F5E6A5C457C90D4BB4B4CBC2ED90DF8",
+        "verified":  true
+    }
+]

@@ -1,0 +1,20 @@
+﻿[
+    {
+        "file":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024204_1e58e9\\resumen.json",
+        "screen":  "F3_PRODUCTOS",
+        "timestamp":  "2026-11-11T02:42:04.4196456-03:00",
+        "valid":  true
+    },
+    {
+        "file":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024602_0c9c38\\resumen.json",
+        "screen":  "F3_PRODUCTOS",
+        "timestamp":  "2026-11-11T02:46:02.6188800-03:00",
+        "valid":  true
+    },
+    {
+        "file":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_030146_973966\\resumen.json",
+        "screen":  "F4_INVENTARIO",
+        "timestamp":  "2026-11-11T03:01:47.0136077-03:00",
+        "valid":  true
+    }
+]

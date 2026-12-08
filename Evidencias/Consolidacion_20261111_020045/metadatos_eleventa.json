@@ -1,0 +1,110 @@
+﻿[
+    {
+        "Name":  "Abarrotes.exe",
+        "Length":  51703568,
+        "FileVersion":  "5.50.5.25",
+        "ProductName":  "eleventa® punto de venta MonoCaja"
+    },
+    {
+        "Name":  "ConfiguraFirewall.exe",
+        "Length":  1928336,
+        "FileVersion":  "5.50.5.25",
+        "ProductName":  "eleventa® punto de venta MonoCaja"
+    },
+    {
+        "Name":  "CSDispatcher.exe",
+        "Length":  3690400,
+        "FileVersion":  "5.2.1.0",
+        "ProductName":  "CodeSite"
+    },
+    {
+        "Name":  "DrHouse.exe",
+        "Length":  10440744,
+        "FileVersion":  "1.0.0.0",
+        "ProductName":  ""
+    },
+    {
+        "Name":  "eleventa911.exe",
+        "Length":  6601120,
+        "FileVersion":  "5.50.5.25",
+        "ProductName":  "eleventa® punto de venta MonoCaja"
+    },
+    {
+        "Name":  "fbclient.dll",
+        "Length":  2015232,
+        "FileVersion":  "WI-V2.0.3.12981",
+        "ProductName":  "Firebird SQL Server"
+    },
+    {
+        "Name":  "gds32.dll",
+        "Length":  2015232,
+        "FileVersion":  "WI-V2.0.3.12981",
+        "ProductName":  "Firebird SQL Server"
+    },
+    {
+        "Name":  "ib_util.dll",
+        "Length":  5632,
+        "FileVersion":  "WI-V2.0.3.12981",
+        "ProductName":  "Firebird SQL Server"
+    },
+    {
+        "Name":  "IssSurvey.dll",
+        "Length":  82237,
+        "FileVersion":  "1.0.1",
+        "ProductName":  "InnoSurvey"
+    },
+    {
+        "Name":  "libeay32.dll",
+        "Length":  1378816,
+        "FileVersion":  "1.0.2s",
+        "ProductName":  "The OpenSSL Toolkit"
+    },
+    {
+        "Name":  "PSFTP.EXE",
+        "Length":  367528,
+        "FileVersion":  "Release 0.67",
+        "ProductName":  "PuTTY suite"
+    },
+    {
+        "Name":  "psvince.dll",
+        "Length":  36864,
+        "FileVersion":  "1.0.0.0",
+        "ProductName":  "psvince"
+    },
+    {
+        "Name":  "quricol32.dll",
+        "Length":  230912,
+        "FileVersion":  "2, 0, 0, 0",
+        "ProductName":  "Quricol QR Barcode Library"
+    },
+    {
+        "Name":  "RespaldoAutomatico.exe",
+        "Length":  12489232,
+        "FileVersion":  "5.50.5.25",
+        "ProductName":  "eleventa® punto de venta MonoCaja"
+    },
+    {
+        "Name":  "RestaurarAnterior.exe",
+        "Length":  1959824,
+        "FileVersion":  null,
+        "ProductName":  null
+    },
+    {
+        "Name":  "ssleay32.dll",
+        "Length":  337920,
+        "FileVersion":  "1.0.2s",
+        "ProductName":  "The OpenSSL Toolkit"
+    },
+    {
+        "Name":  "unins000.exe",
+        "Length":  3316945,
+        "FileVersion":  "51.1052.0.0",
+        "ProductName":  "eleventa® Punto de Venta MonoCaja                           "
+    },
+    {
+        "Name":  "wyUpdate.exe",
+        "Length":  445352,
+        "FileVersion":  "2.6.18.4",
+        "ProductName":  "wyUpdate"
+    }
+]

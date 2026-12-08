@@ -1,0 +1,1302 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9DD336EA562F263DD9A002029E1DE4C897E970CA12760103408A97F315BC1C82",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_cambio_20261111_021733_77b9fd.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "370192B020D5B505C600AD6312ABB90A9E1AC44B2BD479B96BD88E5B525F848C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_cambio_20261111_022117_a845de.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BD6A8382FBB35E9B586BA98A2F1E64D6330DDD031ABE4C9C0C434A0E546BCA22",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_cambio_20261111_024221_c51771.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E7E0D7D7029D779CD354F22F15EE68D900243CABC0EE3CD49F286C3D7BFD18CA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_cambio_20261111_024614_8a404f.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "032848746022591E6F2AB7CD86650C50F09BD9BCDF3E4C66D925223688337B9C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_cambio_20261111_030454_023e68.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "29A231D1D3CBDFAD2C206BE959FC3EBBE71FCD191561C429CB0A73F8AF5FF396",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\cierre.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "31113554474EBA3059064F437B2EA34DED99E8602C100AD8135184FB4A440C21",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\diagnostico.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A4B5C552063377808D88D1A60FA974E19ABC465DAF9BEA2E5B55520197D5A4D6",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\eleventa_recursos.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\gui-error.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\gui-exit.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BDC212F55F56EF65F818ED6879146BCD70C9D8ED3BAECAE2F24AA51856C74F37",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\gui.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "692E27B9444FC5D84928B11AAB8E18E4690384AF24E6C56A98BDE903C0ED8345",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\inspector_eleventa.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F756911A946BEFE119242F9E74116AA14174B0B657A9D7F673F8CD84677EF32A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\inspector_rechazo.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9B685A24DD5D0C0047FD23FDA3B9407BB52B46A53E5AF3C4B59A0A56BEE46DAB",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\manifiesto.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A8B7D2C5245C01D28D4138874E1D03148802EFB5F4C9B4BE7CBB545851480FEC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\proceso_prototipo.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B903CC35EC965FC547C1E7FCA75F50AE06B1A87247B756BC289ACDA4C0D3B243",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\pruebas.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "560DB5F8DDA23790B8FCE7B61931ACCA1D5328958E74A5C069FFB2058A2621BA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\revision_actual_consolidacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2CD5DDA1A9F71FE92791F3E271DEEA8DFC7C26BD6F1CDC7CCC3650D0453A65A5",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\validacion_archivos.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "EADC37FF1EDA37FCBC000AB7C198620BE2226FA33C32B7376DDF735807989200",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\AnalisisF3F4_20261111_030807_26316f\\ESTADO_INSPECCION_FUNCIONAL.md.antes"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "33CB227B59C57FA41FDAECF641B2CCF539BBD7BB2139218F8436E872DD52188C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\AnalisisF3F4_20261111_030807_26316f\\hashes_evidencias_antes.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "0D3CFCF279BD2C4F6373D7FD7CEDB2EBE8269C49CC4A1D483813AB73E01D022A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\AnalisisF3F4_20261111_030807_26316f\\MODULOS_Y_SUBMODULOS.md.antes"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A17E917ACA5F6DCB5243D0A0EF3B122904811C1FDD1C63187FF45B4E38720CAA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\AnalisisF3F4_20261111_030807_26316f\\PLAN_ANALISIS_MODULOS.md.antes"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "0472315E1550D66AE98495B0CA5D5B481DC3AF5CEB4A0BB8E468260C8D005BB5",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\AnalisisF3F4_20261111_030807_26316f\\seleccion_capturas.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B9F0CE21FBA5E3F78018C4161352FDFAD86D5EA1A0FF981C94661595460BEF97",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\AnalisisF3F4_20261111_030807_26316f\\verificacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "660C1B54207664CB60C7A16C4B830556233EFDD88A9E9E51330B5285433AAC1B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021233\\capacidades_visuales_locales.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1265EE6CB686B8E129F6C12E2F1A6DB75B31911E11A7B05EF1D1D6736E95DC2F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021233\\cierre_revision.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CEE86D6D248E3ED93CEFE95C071357B653A7B70D4BFE5A582A80E301471AB577",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021233\\existing-output.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "551CDB9788CFB4914B96129ED7591C60B7EAFC27946AF3069175CE9438E3CD09",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021233\\existing-output.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "3A4B76A670AAF79116B2A4C9558C592E278C2C1292420E5C01DD41E9269EC264",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021233\\foreign-handle.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "268FE8BE8E20F7657B728FE44398A129A6900ED0A040E7FD0C4F2ADC05C79362",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021233\\foreign-process.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4F0DBE75F35D1CB366E45DB142647D3E2A22A35BA4DECBD60080BCE8487EE244",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021233\\inspectores_previos_sha256.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "EF033D2CC10F617CD93BCF3880B075A85D1E5DF367B8EADA3BB2697DD3821C12",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021233\\manifiesto_nueva_herramienta_e_informes.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4A041063EA80B30D254E9485962FA6EDAD75D05F8F999B858C2D0FBC2D3D257A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021233\\pruebas_seguridad.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E2DBB55A885363A8F2BEC0E4FFCEB4DBA78F9059A87E459FF8F49191D1296D3E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021233\\subarboles_modulos.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "AB3E2A014342C53335BD856442526A5BDCBC2A29F4A43CE4345AAD455F0F0E43",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021404_332ca7\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\content.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "136140C933E6CF06E98542699E3ADE61E8760FB915F6A589D5EC97192BADC81C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\content.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\content.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\control.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DDC9E08D5306D8681D8C818D02CBB73A627996BDD76786F5B53815FBEC499BDD",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\control.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\control.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\msaa.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1FBBB154C131C1FB8F67DD13E8B23F48DC17C9D30A791ED2737133F247E1527B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\msaa.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\msaa.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\native.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "01AE61D87A73DF6B8B4FF6B05C176B0EC6A490F9984CC780A4188010EA8E762F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\native.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\native.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\raw.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "339FC637355715266C68431653E1AC2315B7409D87B07EE646D1A765EDB8A097",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\raw.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\raw.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "122464E4CF68107B81C126518444F0A7289DD6194B9FEB9B61AA53C3626750B2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021415_4abd93\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\content.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "185E4E9569C702DDDDB21A4641D4B37FC0459C4A6E0ECA4B54DB914F224D0B8A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\content.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\content.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\control.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5841E140C8D038448205D2D9CC7C9FF2E9BE635F5F88BD841C630B4FFDDEA07B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\control.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\control.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\msaa.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "6F62C5A2ADFFBD7048B60ADF2367DD1D2F9086D51C94A29E68B7C99A1A8E69DC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\msaa.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\msaa.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\native.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "D2A46BD0C86C272C5253F253C9E37747E44099509B6C5D2754DFFF354B57A29C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\native.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\native.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\raw.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "115244E5AADDF09F0C3B9C045F932C5FC0C68D64DD570D2F64DAE2B38D90AD9B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\raw.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\raw.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "3B6EF5DF386EA70665F41C47695E8F478944CDC51886A583E3E304BDE91EA784",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021441_a9299b\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021531_936f3b\\anchors.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B12DDEFDD047C6E290A4315320086F7FE41601ADE4AD5482E963BB17D73DFE40",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021531_936f3b\\anchors.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021531_936f3b\\anchors.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021531_936f3b\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "27C2A49F4BF604D73A25712B1291824F3C738415C27D67C04D511FA67A00783A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021531_936f3b\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021610_cb2593\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021610_cb2593\\msaa.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "3CF2C3426C425683354CC87A7A03246F0F20E57992A0F6C441FD93360B261A87",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021610_cb2593\\msaa.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021610_cb2593\\msaa.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "7F57941A3D24A001F33F98B6B695475A906971420261118CF8890CD4B25ABF9E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021610_cb2593\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021650_7ab89f\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CFD57DEDBD7A99C801B3FE6C6557141E610B1113994EB93F949F807964FA44B2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021650_7ab89f\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021650_7ab89f\\windows.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "FC71DE2F9A5F3661C83209091C6962784556C41438F9D23985E9F653A2E3636D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021650_7ab89f\\windows.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_021650_7ab89f\\windows.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_022044_37bf4c\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_022044_37bf4c\\native.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "396BDB9A596FF82DD17AC151530595D48AE1F9FC9E4F77143859C4D4F494668E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_022044_37bf4c\\native.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_022044_37bf4c\\native.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F359682F1AD9EA2CC4DD62E37B3A169E42177D48BCE690A0CC430C6F8A30AB00",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_022044_37bf4c\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023052_dadd26\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "68DF76F1FAFED167389B36580950C4837F59CFEFF48D45C4D3F4243C2EADA5EE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023052_dadd26\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023052_dadd26\\windows.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "783ECB94883F5BB95DE04208AE0E54E527622D660B81BE327FF486BF519E71B0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023052_dadd26\\windows.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023052_dadd26\\windows.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023345_c5e598\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023345_c5e598\\native.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8D3638CDEC33EAF35C247BA47EB18F8E61381D78F8CF5DEBB0697F39B8511474",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023345_c5e598\\native.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023345_c5e598\\native.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "03DE10D361C6532560296E205AEDBD7A6B9F8E103A81585C2E7FDBACD6B1B5F1",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023345_c5e598\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023524_3eaa7b\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023524_3eaa7b\\native.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4B4D6C58063435E6971C7249E5E7E16166341B93A991EEF804926916298C3967",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023524_3eaa7b\\native.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023524_3eaa7b\\native.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2CA1D7EFA76E48DB5F38B08075BDCC04592C4E1B514D8C595E3DFB565C7D3784",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023524_3eaa7b\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023916_9551f5\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023916_9551f5\\native.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "7F3158306113CD0D34FD8CA5B4F70262D7E7773F286C4958057DBCC2594D4FED",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023916_9551f5\\native.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023916_9551f5\\native.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A55423EA1062F9B65693C593C34FD3F6178388F0205A234D6CB74CE5A2D1DB72",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_023916_9551f5\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024102_632d0c\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024102_632d0c\\native.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F2EF7F0C87F68DD81B8682400C46196CBE9EDF4043A95A784681A4EECD989B41",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024102_632d0c\\native.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024102_632d0c\\native.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C95EB2C79F71F3F6F55EEEC947B2D0B775617189FC423D14E430896FB41D6DE4",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024102_632d0c\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024204_1e58e9\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024204_1e58e9\\native.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "01EA2B9AF293257CA68CC558017AA11A54613B93A78C4557E3F9A705FA505365",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024204_1e58e9\\native.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024204_1e58e9\\native.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "7E6BE3EB44B9F59D7560F62FE30C4433E60C57E70C30389FB6CDB7415A3080F2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024204_1e58e9\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024515_09af12\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024515_09af12\\native.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CD704B3937FD94D50F9D10129AC67EBCBB11C298F2F8D3D8A363528FE6FE44E8",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024515_09af12\\native.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024515_09af12\\native.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "421048C82A4321B32B259DAE5B190D28201DFC3BCC1F616DBA3A81F92E82933B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024515_09af12\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024544_5b98a9\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024544_5b98a9\\native.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "7B9EB08902CB72ED5C60BA75B9CE9C9F1E5ABAF96B0FD65C166D0E3457F185B9",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024544_5b98a9\\native.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024544_5b98a9\\native.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "84CA0FB3ACCCB3EC15A05CEA759FA88B2904CCB459A09868FFCE792E59287F96",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024544_5b98a9\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024602_0c9c38\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024602_0c9c38\\native.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8291426A64ABBC8A2364F2622C740AF16EA3E644B57DD0FED36D056C800F2618",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024602_0c9c38\\native.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024602_0c9c38\\native.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "127DB15B789FD99D306B1C9F6DC04CC2E728D48A8EA851C6288634365B3F5C40",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024602_0c9c38\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_030146_973966\\compilacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_030146_973966\\native.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2F04E3EFB87E14C1466A7256843367B7F4461BA173A0F5FD0B41D8F1EF14A2CA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_030146_973966\\native.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_030146_973966\\native.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F15FD93EA2ACB482B397BEC03E8151A22114BCEA85BB6F1368DE6436C550078C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_030146_973966\\resumen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "AAC4666FF4011032A2876FEBEC62007B5F5E8833D8804AFAA8E8617DF84770E4",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\conservacion_final.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B903CC35EC965FC547C1E7FCA75F50AE06B1A87247B756BC289ACDA4C0D3B243",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\dominio.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "892D9B1F1FA0C1E6869E97A101970E21C29DBB93D0C959EE64CD528936B99638",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\entorno_actual.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "32FD2F105E3A8333DB2406ED3CD46F0E9088A1C7D579CA8FBFA77D567C203DAD",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\fuentes_externas.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "FD15A50F15E9860ACC142278E459EB88BE173C7E8D5C41F5B20E574BBEDB1E1B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\gui_supervisor.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DEE9EC075DF91CDDBE8172FD66BF0C7FBCC4E33A9D5F24FF23012EB7676E7D1B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\inspector_origen.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5DA81A7C931A95E68939E4DB7090BC7D1B9845D3E63CE4AAE0A05FC2CF7643DD",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\inventario_previo.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5DBAA069AD3E6810552A2C797A88B6258D9E9E872D0B5DDE4438EA1A7D6004F0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\manifiesto_entregables.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "77E8B6792F5E04E8B9FBBB078632B0081576A79D2AF8BA333854A189AEEACBED",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\metadatos_eleventa.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DB0F375F6F490F652198F475B6DF89C2B63E5CFE3B0042DBF4C6BD181A56A2FD",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\pruebas_exit.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F7C76E1B837300569DC0497FDA53748B4A50358DEB5A319805AAFEEC9CF6F16F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\recursos_eleventa.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "AF16B0878B2EAEF0422A7009547E1AEE1E9EDB571C9DB550157F340221A7B9A2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\registro_acciones_y_cierre.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "0F19D17DF64BC87C365DC56922D0177A32075CD51676358BEB88CB0FC1E91A11",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\revision_evidencias.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "654483B81C52F894B4D38D81068A547157E9024AD47058C9E312DC8163E588C8",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\validacion_documentos.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Evidencias\\gui-error.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Evidencias\\gui-exit.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BDC212F55F56EF65F818ED6879146BCD70C9D8ED3BAECAE2F24AA51856C74F37",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Evidencias\\gui.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "235FDE9CD3906956F2C4234AF77A63C9DA0063163EDE7AF408D8CA8974A79B55",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Prototipo\\bin\\DondeMonin.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "24EE43EDFF8D0EF5371988EF0CDD6757EEA61C75E6DB439164D13F5FF0919863",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Prototipo\\bin\\GuiSmoke.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "28B5ABEDF016D4200842362A1CBAFD34462640FAF741967F3DAEA37D1CDF6079",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Prototipo\\bin\\Tests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "777F31B227693E859F5199E17F627001D2C226E82EC32184C9B7EB7C3DE0B820",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Prototipo\\src\\Core.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "556A546886750F8A604BA739883D10B55DA07C58DAFB114F595FD006752C2380",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Prototipo\\src\\Program.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F9476594DAA6D047E9E03F3D44AB83854B258ED58801C889FBA0CABE61E77D0F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Prototipo\\tests\\GuiSmoke.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5D0ADCDEE735E326717DABA2B19AB5F10E12E1533E3079FD8214A5CA9422ABEB",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Prototipo\\tests\\Tests.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2E793DD2F441116BBC6CFB364E4500F3CABDDF8CA5A5459E648082103C9910A7",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Scripts\\Compilar.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "069AD00AF1634EAF52658641C677C7149781E37062F780ACDE102F1663C2983C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Scripts\\Diagnosticar.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "53EBE6E1CFF632DC89EA13D88ED9D9332B5ECA1B84897760B8712D20EBF882C6",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Scripts\\Ejecutar.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "347BA9DCC470A348A6A7316531952EEC1EFD82D10B1E747795981C8D54300071",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Scripts\\PrepararMigracion.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F5CE2E1D273634738712B27268EC645B00FDDD9463E09D46CD93305F5329AAD7",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Scripts\\Probar.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9EF46225D7EAAD0C79374F3B4144EF28E79D68B9CC6317385716EA05994C8347",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Consolidacion_20261111_020045\\Verificacion\\Scripts\\ProbarGUI.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "72AD168B71ECD02F29CE1A0EE5DE6608C0C18350EED479551A0F4FDF2576A234",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\auditoria_final.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "059EED3A38570B41EAC33262E2A5FB4AEF84EB58866205F616F5CAB93282331B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\base_previa.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2E135DFA63A9AA8257A0D191E8AC6CE227D9A7F070FE71B3114D533463647A8F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\consulta-20261111-004142-9f4115a7.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "99A4094F41C6663061B3D6C8A6AB1C6992887EBB7D5D57048347893E725A461A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\consulta-20261111-004242-b05938cf.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "D067963BC19A799F4F7F9EED087EF063077DFDD8844F3775BB080658A8F0F2C4",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\consulta-20261111-020100-88fa0c2e.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "24730C01DCBA6D0E86338085CA52E137F43657E1CE503135896771A3764E0808",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\consulta-20261111-020109-5cb2f588.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B903CC35EC965FC547C1E7FCA75F50AE06B1A87247B756BC289ACDA4C0D3B243",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\pruebas_copia_traslado.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B903CC35EC965FC547C1E7FCA75F50AE06B1A87247B756BC289ACDA4C0D3B243",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\pruebas_dominio.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "40725C29FAFB95E2C8E021742968784E6DDC23AF49CE1F2ADC09C681DC6D116A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\revision_directorio.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "40BD3CFD8BF043D66F4EB23744E4500876DAFC5C1E25F6367044EFBC3E323170",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\validacion_paquete.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B5FC30C854B432C37FCB27B78783ED9ABFA23752D09E8D8B42526AD079BF37DE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\destino.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\destino.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1ADCE9445F006D32FCDAB8552C1E61F3603A7689AC9666D1F95CEF3048F2781E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\no-sobrescribir.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8BB3E75A9B224B9A3264BEEC16C0F9260C1F26FFB97267EA5738FD62AD6FF74D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\resultados.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4539E4CF74CA619B605E9FE4C8B100ACBB52806A65F7F19AD64ABA01AD14EF61",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\sobrescritura.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\sobrescritura.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C41227A63DDC4D009BA4288C37E180CA54FBCFFBBAF27990DC78514978417DD0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\ventana-ajena.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "738703440441E234F1A4033D7D7B1F649D800AAC0CEADB81192663E06C5B8DEB",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\ventana-ajena.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\ventana-ajena.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B5FC30C854B432C37FCB27B78783ED9ABFA23752D09E8D8B42526AD079BF37DE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\destino.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\destino.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1ADCE9445F006D32FCDAB8552C1E61F3603A7689AC9666D1F95CEF3048F2781E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\no-sobrescribir.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8BB3E75A9B224B9A3264BEEC16C0F9260C1F26FFB97267EA5738FD62AD6FF74D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\resultados.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4539E4CF74CA619B605E9FE4C8B100ACBB52806A65F7F19AD64ABA01AD14EF61",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\sobrescritura.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\sobrescritura.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C41227A63DDC4D009BA4288C37E180CA54FBCFFBBAF27990DC78514978417DD0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\ventana-ajena.err.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8AD76BF0630038D3D8296DFB3D12FE1D126A63378117A33492A40167E72F273F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\ventana-ajena.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\ventana-ajena.out.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E0103BF0F929FEEF5CD03189296AFBBD06D71E9BDD40071C8227B85A2D77C874",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\ValidacionScreen_20261111_025822_854da2\\EjecutarDiagnostico.antes.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E82531B7BCB3AA0A3D14E4FC5F976735E4A0B6B62BBDC3BA842CD938109339CB",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\ValidacionScreen_20261111_025822_854da2\\hashes_antes.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B739D63DF7F6514D3C10069A4C931650497D48345215C9D0FFC1B1A3EB81B213",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\ValidacionScreen_20261111_025822_854da2\\pruebas_parametros.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "7B304CD9DE9CD8947C2551A8A107265B1BE1B5E88C2B7BDF07F78FF5F6C4D356",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\ValidacionScreen_20261111_025822_854da2\\pruebas_parametros_revision2.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2FD9A95B1A138A6B59F717892F6B64DD30EFAB9FC6C87645E269B7E59ACA7366",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\ValidacionScreen_20261111_025822_854da2\\verificacion.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "96BCFBC0F196498D80EA5BDC6DB3C40269540505A8A0A3C3BC1D09B1E17C4BC0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ANALISIS_COMPARACION_F1_F3.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "61F6AC9A744B2B1B549E0FA2AA50B6C1580E1C8B2609A70D2D128296F882FFF9",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ANALISIS_COMPARACION_F3_F4.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "ACC2BC85BF040E8D86CB1DA65A7F5F6C86DCDA03F91CA105FE972B7B01F2C83D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ANEXO_CAMBIOS_ESTRUCTURALES_20261111.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "35836EA81D5371CA1B78597D24C7F637644AA9F9A8E432D64DCDA2D09104A4EE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ANEXO_OBSERVACIONES_Y_CIERRE.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B33A512AAE6C8FA7C68E9611E5FA386447B96E83E6A26C5A566EBCB57CA83C52",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ARQUITECTURA_OBJETIVO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DF85BA4F8F3F1B56EE2176A12777FF0BE5C97EF123403C811A3CD3CC9BD3C169",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\AUDITORIA_PROYECTO_EXISTENTE.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2241EBB700470D0D1A211C1EC9B644223490F765F7D0F9AA7C6E16D675FA296F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\BACKLOG_DESARROLLO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1F13A730F74FA0E8F06D9C6AF7F1F2ECC3F156498CD8A82E50FA7AFB792447D8",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\CASOS_USO_DONDE_MONIN.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "53A0B1E275C2B7CE6C1DD82E6C10EE99F3BCC2D7F5EEC6685C86591E1342B064",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\CONTEXTO_MAESTRO_DONDE_MONIN.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "6A7BBD7429172A6BDA6E0A21725D6DDF14C12B35ED7D2EDB614792A65AD409A9",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\CONTINUIDAD_CODEX.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "875BC30489D9D4C1C14FE3FB00F7EE07F3F71818DF718AF69D437BD158E63E2D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\DIAGNOSTICO_AUTOMATIZACION_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "81CF4FE7C31247EDC006599EECDB6CA19E3BC76860235FF4361408B95E3CB21E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\DIAGNOSTICO_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2056EF3C811544E3542F55B74A866D719AEA947449783A3F251BA4986A4D36E2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ESPECIFICACION_UI_DONDE_MONIN.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8CF3FC124A970325F1F4A1896A9896771F7F128792216AB850CB8B0A1AFE4966",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ESTADO_DESARROLLO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "0DD99CBDFDC76CBA832DE3B951FB564002B55A78524788BA96588E756684B9B8",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ESTADO_INSPECCION_FUNCIONAL.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "80258E7D71DAEC0BD61B08055699567B569EA1EF5D8F04AB01AA1F328F58A8E3",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ESTADO_MODULOS_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "70BEB24357E64CFE836EBF9D3FBB7E0AA28C59904BD695619D10B5E5E0D9EA8A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ESTADO_PROTOTIPO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B7530DFFF1F0EBF3A8710D651C69EA8F1E85BFD9A720CE96A5A54826728616E6",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\FLUJOS_FUNCIONALES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4F56DD964BE7C4EBB0A3E5CD676C9D4B454C827AA75EC6FDA384439BDACB9C1F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\FUENTES_Y_EVIDENCIAS.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "92F2E021470A2CB98A8399E1F47A6DB519E2638A8F3CC2DCCEA67132870BEB50",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\INFORME_FINAL_ANALISIS_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "00BA5AC2DC47A674119AADD69D8B5BE3D87F7994AB17B1223992733681AEFDB2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\MAPA_COMPLETO_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2D7B3C31E2B8437B31C32618F1C3B2B635351AB9657767F4E88183795E56CAB0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\MAPA_CONTROLES_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BF7323B7A14EF38B5AA1FE784AFEA9AED111DAE6D3DE738FC00D5ADB94608129",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\MAPA_INVENTARIO_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "830AA0997D7B954BB932AF5FBAD0EBA739BBACFEE794F1A3C515F5FFCC04CF33",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\MATRIZ_DECISIONES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4D5180F2F897B4C27D6706A93631F406DFF31A1D936DADB207D1C2D699C14093",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\MATRIZ_ELEVENTA_DONDE_MONIN.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8F871F73D9DD2314D2CA93A8F7B098D441E6771BEC47D1789CFA51D1CA6DE512",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\MODULOS_Y_SUBMODULOS.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9BC2720095D08893BEAC203C49DCCE3A34AF80FFF5E2E251136FB4E76CAB7108",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\PLAN_ANALISIS_MODULOS.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E4D41992ABD285E3395F88DAF3C10AB73A6FBCB49F56CD4E1D1762B203F26AF6",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\REQUERIMIENTOS_FUNCIONALES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "EF72BDAAB740DD469D8007FDAFD976F8419565CAC9EFBDEC31D1725CBF280FFA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\REQUERIMIENTOS_NO_FUNCIONALES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "41F037D561EDCECD0A91CC208AC1834C955BF10AD6F5AF0EA21EFB45D3CD032F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\RESULTADOS_INSPECCION_INTERACTIVA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "777F31B227693E859F5199E17F627001D2C226E82EC32184C9B7EB7C3DE0B820",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Prototipo\\src\\Core.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "556A546886750F8A604BA739883D10B55DA07C58DAFB114F595FD006752C2380",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Prototipo\\src\\Program.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CC4E7220C020FF72CB2CBB3367FA98A503C76FA2BED740A1DB03026A513D39FA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\README.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9D0FC2A123AC624E391D4624F7B06BEA71947D184E75FAEA524A4E1199E341D3",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Continuidad\\ConsultaWindows.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "728A69637838644E8B2AA0D135B10770CC7866EAAC09B0B8254260BF16A33A76",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Continuidad\\ConsultaWindows.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "64EFAAB4CCFA3C2BC4CBFCF7B5E46F987AE522C2BEA0F39C6BB2EAA6442ADC73",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Continuidad\\EjecutarConsulta.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BA811092A2F3BCEC97035AF4A03945B52D9D96126DE43EC34DC314D2015E43E2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Continuidad\\ProbarConsulta.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C82761F3D7ED7D125EC14B55896D50E7E067FE9D022501AFAA3DFBA234D6E461",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\CompararCapturas.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5B50EC3516205E2D4071BF9FF690FCE42E0C5EC84424F1D2D548570BC570A198",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\EjecutarDiagnostico.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DCFB538E0BFCD112ECE5FADE9661DC8228812413E4993AB7EB78D3B13A36DA5E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-1bfd70f2.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "049C244A9F8256F1CB572E81B32A00B47410F246441409E02EDE0F5B7ECD1D6C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-1fe389c8.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "45DB9424D5C419C57EF955D7B1CB2D37E1B269F0241BE6C7DB2DFCA3A09F5647",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-330df3d4.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "886FFA9C76B6E227D66F291D7ED519FCA26B4E3673477531C305F2C10AC3AC3A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-3d00014c.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4AD688632F21B04B0061A93E976FE9F1D24D06D08F79975CE9059B8DE808EA33",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-416cf118.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F1B284743BD63D7C5A1979E1C0500AC65E10A09E849A7073DC7A992B7F40031B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-6656ab76.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BA65B70D2A7F873F8A9CE08782331D715FDF51F419B3E047B879803B60D7AAAC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-724991ac.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A3C5DFF7C7D8456B5E7286F35C9A94E72B52DBE4A9B8D9A99143695AF5FDF413",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-778bced9.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "68758A1B1365A65CBBC541917E4A6AE4928D0EF4F434E4A00EA2FD0C809AABD5",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-7b0694e7.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CF79696189A97D7AA306A4D66A034DB3B6E70112BBED2C9EEB4F7E61EF000F34",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-7e151e17.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9CF994F06BCA8B5287B2E807935157CC220CF87FB38E30870E77E7E40E048A06",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-85a2fdef.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "35ED818AB39EC581ADCC75FAC389E8F5AE05C87304897767621B103D7A048EFC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-911c51b5.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "FEC610A62432BD2D02E3C8BF3FA84C3A07C20A06E53FAABEAA4FED9F6A9E9442",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-b0ab2b49.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "FC1F7B50502D69AB11FEC394071986E9C1AC915B89C37F17FCE66EA997C5989B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-c880c8fb.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9B9AF896D52E15D5DB65B2BEC67A38C30468E0EC9E382C0828DA6F9562C0FD5F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-d25c2273.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4DE2E5FC68C633B93E047270172D81EEDF8C5BA2216551F4D811260D307C8D1C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-dd66cc27.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CDCFC3ADBB6387A487143F66BBDB217279FBB9F265200EAE314580A1276973CD",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\InspectorAvanzado.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BEB7E820FECE2C19842FA118E237A4CCF0A0BBE480CBE2F394E2622D1F8DA3B0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\ProbarParametros.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BBABD3E8C0CA4AC566AB13D1ABDB5A094A7C004AD99F9D9491B786BC57D346F2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\README.md"
+    }
+]

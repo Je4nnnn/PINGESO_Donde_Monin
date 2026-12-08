@@ -1,0 +1,15 @@
+2026-11-14T06:33:47.4775350Z pid=23004 tid=1 owner=1 loop=False ctx=null ENTRY mode=maincheck exe=C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa03\Entrega\0.3.0-laboratorio\DondeMonin.Alfa03.exe
+2026-11-14T06:33:48.1219123Z pid=23004 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE
+2026-11-14T06:33:48.3562685Z pid=23004 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE
+2026-11-14T06:33:48.7780444Z pid=23004 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE
+2026-11-14T06:33:49.0124372Z pid=23004 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE
+2026-11-14T06:33:49.3091687Z pid=23004 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE
+2026-11-14T06:33:49.8403007Z pid=23004 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE
+2026-11-14T06:33:50.3714915Z pid=23004 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE
+2026-11-14T06:33:50.9025418Z pid=23004 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE
+2026-11-14T06:33:51.4337071Z pid=23004 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE
+2026-11-14T06:33:51.9648421Z pid=23004 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE
+2026-11-14T06:33:52.4958796Z pid=23004 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE
+2026-11-14T06:33:53.0270397Z pid=23004 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE
+2026-11-14T06:33:53.5582144Z pid=23004 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE
+2026-11-14T06:33:54.0892899Z pid=23004 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE

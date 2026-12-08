@@ -1,0 +1,30 @@
+﻿[
+    {
+        "trace":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Alfa03_EstabilidadFinal_20261114_031358_103aec0e291c4e1888a66cd99806fd14\\Principal_observado_final\\Managed_4046a7aa7b704f5b9ef853c5fd50f29d\\managed_trace.txt",
+        "lines":  1089,
+        "uiEvents":  878,
+        "wrongThreadUiEvents":  0,
+        "eventsAfterDisposed":  0,
+        "nullReference":  0,
+        "objectDisposed":  0,
+        "unhandled":  0,
+        "sqliteFirstChance":  5,
+        "modalLeave":  12,
+        "entryReturnedZero":  true,
+        "routineCapReached":  false
+    },
+    {
+        "trace":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Alfa03_EstabilidadFinal_20261114_031358_103aec0e291c4e1888a66cd99806fd14\\Principal_observado_final\\Managed_a8f9acde99394c7d9836672830467766\\managed_trace.txt",
+        "lines":  81,
+        "uiEvents":  77,
+        "wrongThreadUiEvents":  0,
+        "eventsAfterDisposed":  0,
+        "nullReference":  0,
+        "objectDisposed":  0,
+        "unhandled":  0,
+        "sqliteFirstChance":  0,
+        "modalLeave":  0,
+        "entryReturnedZero":  true,
+        "routineCapReached":  false
+    }
+]

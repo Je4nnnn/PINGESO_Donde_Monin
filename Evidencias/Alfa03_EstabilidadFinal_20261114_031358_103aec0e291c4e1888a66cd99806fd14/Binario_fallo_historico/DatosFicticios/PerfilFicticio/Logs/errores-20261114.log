@@ -1,0 +1,4 @@
+2026-11-14T06:46:20.5235025Z confirmar System.IO.IOException hresult=-2146232800
+2026-11-14T06:46:20.5391236Z confirmar_ui System.IO.IOException hresult=-2146232800
+2026-11-14T06:46:20.6016081Z confirmar System.IO.PathTooLongException hresult=-2147024690
+2026-11-14T06:46:20.6016081Z confirmar_ui System.IO.PathTooLongException hresult=-2147024690

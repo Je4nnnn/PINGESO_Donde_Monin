@@ -1,0 +1,28 @@
+# Matriz Eleventa → DONDE MONIN
+
+| Referencia | Función | Clasificación | Prioridad | Requisito | Evidencia/alcance |
+|---|---|---|---|---|---|
+| EF01 | Navegación compacta/teclado | CONSERVAR | P0 | DM-RF02 | A1; W, sin interfaz local verificable |
+| EF02 | Ticket/búsqueda/cantidades | CONSERVAR | P0 | DM-RF02 | A3; reglas pendientes |
+| EF02 | Descuentos, mayoreo, varias ventas, granel | PENDIENTE DE VALIDACIÓN | P2 | DM-RF02 | W; uso específico no ratificado |
+| EF03 | Cobro/pagos | MODIFICAR | P1 | DM-RF05 | A medios declarados; registro manual propio, sin integración |
+| EF04 | Anulación/devoluciones/movimientos efectivo | MODIFICAR | P1 | DM-RF05/12 | A Q09; permisos y compensación propuestos |
+| EF05 | Créditos/abonos | PENDIENTE DE VALIDACIÓN | P2 | DM-RF05 | A1 no eliminación definitiva |
+| EF06 | Clientes y reportes asociados | ELIMINAR | P1 | DM-RF06 | A1 dirección del equipo; ratificar con cliente |
+| EF07 | Catálogo y departamentos | CONSERVAR | P1 | DM-RF01 | A uso; detalle no aceptado |
+| EF07 | Kits/packs | MODIFICAR | P1 | DM-RF03 | A simplificar control; composición pendiente |
+| EF07 | Promociones/masivos/importación | PENDIENTE DE VALIDACIÓN | P2 | DM-RF01/13 | W; ninguna prueba local |
+| EF08 | Stock, ajustes, kardex, mínimos | MODIFICAR | P1 | DM-RF04 | A carga manual; negativos pendientes |
+| EF08 | Máximos/alertas avanzadas | PENDIENTE DE VALIDACIÓN | P2 | DM-RF04 | U lista de análisis, no hallazgo |
+| EF09 | Compras/proveedores operativo | ELIMINAR | P2 | DM-RF14 | Fuera de menú inicial A1; antecedentes administrativos siguen necesarios |
+| EF10 | Caja/corte/turnos | MODIFICAR | P1 | DM-RF05 | A3, alcance cierre pendiente |
+| EF11 | Reportes por período/producto/punto | MODIFICAR | P0 | DM-RF06/08 | A problema de compartir; muestra pendiente |
+| EF12 | Usuarios/permisos/respaldo | MODIFICAR | P1 | DM-RF10/11 | A/U; matriz y restauración pendientes |
+| EF13 | Facturación mexicana | ELIMINAR | P2 | DM-RF07 | Fuera de propuesta; no equivale a cumplimiento Chile |
+| EF14 | Servicios/nube/recargas/terminales | PENDIENTE DE VALIDACIÓN | P2 | DM-RF08 | No incorporados al alcance; W sujeto a edición |
+| NUEVO | Visibilidad para reserva/IVA explicada | AGREGAR | P0 | DM-RF07/14 | A E11/E13; definición pendiente |
+| NUEVO | POS independientes y outbox | AGREGAR | P0 | DM-RF09 | U, arquitectura propuesta |
+| NUEVO | Panel Mac y datos atrasados por punto | AGREGAR | P1 | DM-RF08 | U; validación operativa pendiente |
+| NUEVO | Restauración reconciliada tras offline | AGREGAR | P0 | DM-RF11 | Propuesta técnica, no función ausente probada de Eleventa |
+
+ELIMINAR significa excluir de la propuesta inicial, sin modificar Eleventa ni borrar antecedentes. AGREGAR expresa necesidad propia, no prueba que Eleventa carezca de ella. Todos los detalles operativos requieren validación.

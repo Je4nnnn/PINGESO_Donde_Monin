@@ -1,0 +1,227 @@
+[
+  {
+    "laboratory": "I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0",
+    "profile": "FoodTruck01",
+    "files_before": {
+      "Alfa081\\Laboratorios\\I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0\\FoodTruck01\\alfa01.sqlite": "cf3e9f40f6abc68b11226e2cd279ceda9e49dc572371d1bb34da8ce055b923e2",
+      "Alfa081\\Laboratorios\\I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0\\FoodTruck01\\caja-pendiente.json": "d2b01e6c92d49f405cc5595990d29c9c498f0ce5e8b0f76bf3bea0900155066c",
+      "Alfa081\\Laboratorios\\I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0\\FoodTruck01\\confirmada-18b676e2358f450493264abc9453e884-ba10d3319c2c407bbabe5df9b89b596c.json": "5599c3dc46befd5f7a3cd44a72e97f625f43a9b84c58e4680119a877a950819f",
+      "Alfa081\\Laboratorios\\I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0\\FoodTruck01\\confirmada-c3442c4548bc4a828bbf8a6cd5aa417c-75aa3ad504bd477a89ffb1b58df5b527.json": "a008adbb0dd5ae51445eb6ffd83857bebb1b82fc07ff60e4792ec2000040518b",
+      "Alfa081\\Laboratorios\\I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0\\FoodTruck01\\instancia.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "Alfa081\\Laboratorios\\I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0\\FoodTruck01\\perfil-inicializado.txt": "ce7d03d607675f98009c2fc4463a499c0ebf7698e94e9f2b5bd0646819a66631",
+      "Alfa081\\Laboratorios\\I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0\\FoodTruck01\\Logs\\errores-20261117.log": "9bc4a090c50ec2f7d2549f3911f54383ef420e0716d460c70a0d07b1047bd2a1"
+    },
+    "journal_exists": true,
+    "pending": {
+      "Id": "52352e9e-0715-4c97-966b-20830722cc39",
+      "Kind": "OPEN",
+      "ShiftId": "52352e9e-0715-4c97-966b-20830722cc39",
+      "Truck": "LAB-01",
+      "Amount": 0,
+      "Utc": "2026-11-17T02:01:11.4548663Z"
+    },
+    "journal_version": 1,
+    "quick_check": "ok",
+    "foreign_key_violations": 0,
+    "stock_local": [
+      {
+        "slot": 1,
+        "id": "a37d0968-0d37-405d-879f-1dd7d7fa94a8",
+        "label": "FoodTruck01"
+      }
+    ],
+    "installation": [
+      {
+        "device_id": "1c2f5877-6e91-47a1-9581-a49b7d42aa4f",
+        "truck_id": "a37d0968-0d37-405d-879f-1dd7d7fa94a8",
+        "label": "FoodTruck01"
+      }
+    ],
+    "active": [],
+    "shifts": [
+      {
+        "id": "d2adf2e4-850a-4bcb-8589-2419dfb2d971",
+        "truck": "FoodTruck01",
+        "opened_utc": "2026-11-17T01:00:39.8908364Z",
+        "opening": 10000
+      }
+    ],
+    "closure_count": [
+      {
+        "count": 1
+      }
+    ],
+    "pending_command": [],
+    "pending_shift": [],
+    "pending_outbox": [],
+    "outbox_counts": [
+      {
+        "type": "CASH_CLOSE",
+        "state": "ACKNOWLEDGED",
+        "count": 1
+      },
+      {
+        "type": "CASH_MOVEMENT",
+        "state": "ACKNOWLEDGED",
+        "count": 2
+      },
+      {
+        "type": "CASH_OPEN",
+        "state": "ACKNOWLEDGED",
+        "count": 1
+      },
+      {
+        "type": "PRODUCT_SNAPSHOT",
+        "state": "ACKNOWLEDGED",
+        "count": 86
+      },
+      {
+        "type": "SALE_CONFIRMED",
+        "state": "ACKNOWLEDGED",
+        "count": 6
+      },
+      {
+        "type": "STOCK_MOVEMENT",
+        "state": "ACKNOWLEDGED",
+        "count": 15
+      }
+    ],
+    "sales_count": [
+      {
+        "count": 6
+      }
+    ],
+    "logs": [
+      {
+        "file": "errores-20261117.log",
+        "technical_lines": [
+          "2026-11-17T02:01:14.3504463Z caja_guardar System.InvalidOperationException hresult=-2146233079",
+          "2026-11-17T02:04:37.5189592Z caja_guardar System.InvalidOperationException hresult=-2146233079"
+        ]
+      }
+    ],
+    "central_pending_event_count": 0,
+    "files_after": {
+      "Alfa081\\Laboratorios\\I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0\\FoodTruck01\\alfa01.sqlite": "cf3e9f40f6abc68b11226e2cd279ceda9e49dc572371d1bb34da8ce055b923e2",
+      "Alfa081\\Laboratorios\\I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0\\FoodTruck01\\caja-pendiente.json": "d2b01e6c92d49f405cc5595990d29c9c498f0ce5e8b0f76bf3bea0900155066c",
+      "Alfa081\\Laboratorios\\I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0\\FoodTruck01\\confirmada-18b676e2358f450493264abc9453e884-ba10d3319c2c407bbabe5df9b89b596c.json": "5599c3dc46befd5f7a3cd44a72e97f625f43a9b84c58e4680119a877a950819f",
+      "Alfa081\\Laboratorios\\I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0\\FoodTruck01\\confirmada-c3442c4548bc4a828bbf8a6cd5aa417c-75aa3ad504bd477a89ffb1b58df5b527.json": "a008adbb0dd5ae51445eb6ffd83857bebb1b82fc07ff60e4792ec2000040518b",
+      "Alfa081\\Laboratorios\\I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0\\FoodTruck01\\instancia.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "Alfa081\\Laboratorios\\I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0\\FoodTruck01\\perfil-inicializado.txt": "ce7d03d607675f98009c2fc4463a499c0ebf7698e94e9f2b5bd0646819a66631",
+      "Alfa081\\Laboratorios\\I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0\\FoodTruck01\\Logs\\errores-20261117.log": "9bc4a090c50ec2f7d2549f3911f54383ef420e0716d460c70a0d07b1047bd2a1"
+    },
+    "observed_changes_during_read": []
+  },
+  {
+    "laboratory": "I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d",
+    "profile": "FoodTruck01",
+    "files_before": {
+      "Alfa081\\Laboratorios\\I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d\\FoodTruck01\\alfa01.sqlite": "144cb84f178517b9ac1a67f5dcfe26dcdac4d79b29f2ce36954da5042c71f9b9",
+      "Alfa081\\Laboratorios\\I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d\\FoodTruck01\\caja-pendiente.json": "93ecd3abd597e4b0a55eeab5d34eb638cf8ecbd157091bbb2a3545204fac1f84",
+      "Alfa081\\Laboratorios\\I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d\\FoodTruck01\\confirmada-912edce0e66949d79883846f08b22c6f-c43866c5daff443cab9a01c2e5bff1ba.json": "12518f9687baf2c3e4ea817d2af9452997bbd4073915cc2556b3d0e22cb1b256",
+      "Alfa081\\Laboratorios\\I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d\\FoodTruck01\\confirmada-c07ec917ff9e43ffaf815df16f712715-050b1a04105d405c9fbe9a9aba38c939.json": "a57113e3c4840fea08da7b1d7a6b8e6c4827b128de1499389e5f9df6c7f7b4ef",
+      "Alfa081\\Laboratorios\\I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d\\FoodTruck01\\instancia.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "Alfa081\\Laboratorios\\I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d\\FoodTruck01\\perfil-inicializado.txt": "ce7d03d607675f98009c2fc4463a499c0ebf7698e94e9f2b5bd0646819a66631",
+      "Alfa081\\Laboratorios\\I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d\\FoodTruck01\\Logs\\errores-20261117.log": "4296045d24f5e9abb2fc349e26b9828c134ff1919a65710092efa1d9b7716295"
+    },
+    "journal_exists": true,
+    "pending": {
+      "Id": "ebdd1ac3-35d8-49a1-abef-1c0ecac0b197",
+      "Kind": "OPEN",
+      "ShiftId": "ebdd1ac3-35d8-49a1-abef-1c0ecac0b197",
+      "Truck": "LAB-01",
+      "Amount": 0,
+      "Utc": "2026-11-17T02:18:33.0832093Z"
+    },
+    "journal_version": 1,
+    "quick_check": "ok",
+    "foreign_key_violations": 0,
+    "stock_local": [
+      {
+        "slot": 1,
+        "id": "49bbd54b-00b9-4651-96c3-c93f8def20ae",
+        "label": "FoodTruck01"
+      }
+    ],
+    "installation": [
+      {
+        "device_id": "ed89ae94-c7a9-4a06-bab5-2db7982fbe3b",
+        "truck_id": "49bbd54b-00b9-4651-96c3-c93f8def20ae",
+        "label": "FoodTruck01"
+      }
+    ],
+    "active": [],
+    "shifts": [
+      {
+        "id": "a2099361-e52e-4264-8c56-7a741ad249e2",
+        "truck": "FoodTruck01",
+        "opened_utc": "2026-11-17T02:12:16.4432425Z",
+        "opening": 10000
+      }
+    ],
+    "closure_count": [
+      {
+        "count": 1
+      }
+    ],
+    "pending_command": [],
+    "pending_shift": [],
+    "pending_outbox": [],
+    "outbox_counts": [
+      {
+        "type": "CASH_CLOSE",
+        "state": "ACKNOWLEDGED",
+        "count": 1
+      },
+      {
+        "type": "CASH_MOVEMENT",
+        "state": "ACKNOWLEDGED",
+        "count": 2
+      },
+      {
+        "type": "CASH_OPEN",
+        "state": "ACKNOWLEDGED",
+        "count": 1
+      },
+      {
+        "type": "PRODUCT_SNAPSHOT",
+        "state": "ACKNOWLEDGED",
+        "count": 4
+      },
+      {
+        "type": "SALE_CONFIRMED",
+        "state": "ACKNOWLEDGED",
+        "count": 6
+      },
+      {
+        "type": "STOCK_MOVEMENT",
+        "state": "ACKNOWLEDGED",
+        "count": 15
+      }
+    ],
+    "sales_count": [
+      {
+        "count": 6
+      }
+    ],
+    "logs": [
+      {
+        "file": "errores-20261117.log",
+        "technical_lines": [
+          "2026-11-17T02:18:56.1309925Z caja_guardar System.InvalidOperationException hresult=-2146233079"
+        ]
+      }
+    ],
+    "central_pending_event_count": 0,
+    "files_after": {
+      "Alfa081\\Laboratorios\\I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d\\FoodTruck01\\alfa01.sqlite": "144cb84f178517b9ac1a67f5dcfe26dcdac4d79b29f2ce36954da5042c71f9b9",
+      "Alfa081\\Laboratorios\\I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d\\FoodTruck01\\caja-pendiente.json": "93ecd3abd597e4b0a55eeab5d34eb638cf8ecbd157091bbb2a3545204fac1f84",
+      "Alfa081\\Laboratorios\\I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d\\FoodTruck01\\confirmada-912edce0e66949d79883846f08b22c6f-c43866c5daff443cab9a01c2e5bff1ba.json": "12518f9687baf2c3e4ea817d2af9452997bbd4073915cc2556b3d0e22cb1b256",
+      "Alfa081\\Laboratorios\\I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d\\FoodTruck01\\confirmada-c07ec917ff9e43ffaf815df16f712715-050b1a04105d405c9fbe9a9aba38c939.json": "a57113e3c4840fea08da7b1d7a6b8e6c4827b128de1499389e5f9df6c7f7b4ef",
+      "Alfa081\\Laboratorios\\I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d\\FoodTruck01\\instancia.lock": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "Alfa081\\Laboratorios\\I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d\\FoodTruck01\\perfil-inicializado.txt": "ce7d03d607675f98009c2fc4463a499c0ebf7698e94e9f2b5bd0646819a66631",
+      "Alfa081\\Laboratorios\\I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d\\FoodTruck01\\Logs\\errores-20261117.log": "4296045d24f5e9abb2fc349e26b9828c134ff1919a65710092efa1d9b7716295"
+    },
+    "observed_changes_during_read": []
+  }
+]

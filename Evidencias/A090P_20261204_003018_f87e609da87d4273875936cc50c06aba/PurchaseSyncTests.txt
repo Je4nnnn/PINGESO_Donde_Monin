@@ -1,0 +1,13 @@
+﻿PASS SALE_CONFIRMED emite debit y credit cuando CashPlan tiene desglose
+PASS SALE_CONFIRMED omite debit/credit en CashPlan legado 5-arg
+PASS CASH_CLOSE emite debit y credit consistentes con card total
+PASS Compra revisada avanza a revision 2
+PASS Compra anulada conserva historial
+PASS PURCHASE_RECORDED emitido para cada compra registrada
+PASS PURCHASE_REVIEWED emitido para revision documental
+PASS PURCHASE_VOIDED emitido para anulacion de compra
+PASS Payload PURCHASE_RECORDED conserva estado inicial REGISTRADO y montos
+PASS Fallo en outbox revierte atomicamente el registro de compra
+PASS SaleStore.CheckIntegrity y Outbox.Validate aprueban compras y desglose debito/credito
+PASS TOTAL 11
+

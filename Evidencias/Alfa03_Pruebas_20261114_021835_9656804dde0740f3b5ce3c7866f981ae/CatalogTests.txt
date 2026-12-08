@@ -1,0 +1,59 @@
+﻿PASS precio CLP $1.500 exacto 1500
+PASS miles multiples sin punto flotante
+PASS numero XLSX decimal entero exacto
+PASS precio ambiguo rechazado
+PASS grupo de miles invalido rechazado
+PASS fraccion CLP rechazada
+PASS venta cero rechazada
+PASS cero opcional se conserva y ausente no se inventa
+PASS stock historico desconocido y negativo sin operar inventario
+PASS migracion versionada v2 registrada
+PASS XLSX valido con vista previa y advertencias
+PASS importacion atomica revalida archivo y no confia en preview mutable
+PASS codigo largo TEXT y ceros iniciales conservados
+PASS codigo TEXT y trazabilidad de filas
+PASS importacion repetida idempotente por hash
+PASS edicion durable conserva ProductId
+PASS revision obsoleta no pisa cambios
+PASS existentes potencialmente modificados identificados
+PASS no sobrescribe edicion manual al importar archivo nuevo
+PASS rechaza XLSX duplicado
+PASS no importa parcialmente duplicado
+PASS rechaza XLSX numerico
+PASS no importa parcialmente numerico
+PASS rechaza XLSX formula
+PASS no importa parcialmente formula
+PASS rechaza XLSX encabezado
+PASS no importa parcialmente encabezado
+PASS rechaza XLSX hojas
+PASS no importa parcialmente hojas
+PASS rechaza XLSX vacio
+PASS no importa parcialmente vacio
+PASS rechaza XLSX descripcion
+PASS no importa parcialmente descripcion
+PASS rechaza XLSX precio
+PASS no importa parcialmente precio
+PASS archivo malformado rechazado
+PASS fallo entre filas de importacion
+PASS rollback revierte productos departamentos lote y filas
+PASS fallo al guardar producto
+PASS edicion fallida preserva precio
+PASS precio descripcion y total historicos no cambian
+PASS reintento UUID confirmado funciona con producto desactivado
+PASS venta nueva bloquea producto inactivo
+PASS venta bloquea codigo inexistente
+PASS reactivacion durable conserva identidad y vuelve a Ventas
+PASS backup restore real conserva catalogo IDs trazabilidad y ventas
+PASS interrupcion solo de proceso propio after-import-row
+PASS atomicidad de importacion tras interrupcion after-import-row
+PASS proceso nuevo reintenta sin duplicar after-import-row
+PASS interrupcion solo de proceso propio before-import-commit
+PASS atomicidad de importacion tras interrupcion before-import-commit
+PASS proceso nuevo reintenta sin duplicar before-import-commit
+PASS interrupcion solo de proceso propio after-import-commit
+PASS atomicidad de importacion tras interrupcion after-import-commit
+PASS proceso nuevo reintenta sin duplicar after-import-commit
+PASS SQLite solo lectura no confirma importacion
+PASS error SQLite conserva catalogo anterior
+PASS TOTAL 57
+

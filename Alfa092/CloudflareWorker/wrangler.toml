@@ -1,0 +1,15 @@
+name = "donde-monin-panel"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# Base de datos SQLite serverless gratuita (Cloudflare D1 Free Tier: 5 GB, 5M lecturas/dia, 100k escrituras/dia).
+# Reemplazar database_id tras ejecutar: npx wrangler d1 create donde-monin-d1
+[[d1_databases]]
+binding = "DB"
+database_name = "donde-monin-d1"
+database_id = "REEMPLAZAR_CON_ID_D1"
+
+# Secretos: NUNCA escribir secretos en este archivo.
+# Configurar una vez con:
+#   npx wrangler secret put BOOTSTRAP_SECRET

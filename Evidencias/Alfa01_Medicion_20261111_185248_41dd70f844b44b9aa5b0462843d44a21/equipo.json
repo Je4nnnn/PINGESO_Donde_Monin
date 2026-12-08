@@ -1,0 +1,12 @@
+﻿{
+    "timestamp":  "2026-11-11T18:52:48.1886471-03:00",
+    "processor":  "Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",
+    "os":  {
+               "ProductName":  "Windows 10 Pro",
+               "DisplayVersion":  "22H2",
+               "CurrentBuildNumber":  "19045",
+               "UBR":  6466
+           },
+    "assembly":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Builds\\20261111_185247_f93249cc1a0b4724a6387764a54f7a6f",
+    "method":  "1000 commits ficticios y diez procesos de inicio invisible; no rendimiento visual o teclado"
+}

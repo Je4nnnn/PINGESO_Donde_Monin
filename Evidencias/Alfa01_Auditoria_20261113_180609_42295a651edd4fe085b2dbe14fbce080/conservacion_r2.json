@@ -1,0 +1,8 @@
+﻿{
+    "files":  24,
+    "changed":  0,
+    "differences":  [
+
+                    ],
+    "note":  "r1 contenia error de enumeracion de array JSON; r2 compara individualmente"
+}

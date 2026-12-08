@@ -1,0 +1,50 @@
+DondeMonin.Alfa01.Persistence.StorageException: Almacenamiento: preparar (SQLite 5)
+   en DondeMonin.Alfa01.Persistence.Statement..ctor(Db db, String sql, Object[] args)
+DondeMonin.Alfa01.Persistence.StorageException: Almacenamiento: preparar (SQLite 5)
+   en DondeMonin.Alfa01.Persistence.Statement..ctor(Db db, String sql, Object[] args)
+   en DondeMonin.Alfa06.Inventory.StockService.ReadLocal(Db db)
+   en DondeMonin.Alfa06.Inventory.StockService.Local()
+   en DondeMonin.Alfa03.UI.InventoryForm.<Reload>b__50()
+   en System.Threading.Tasks.Task`1.InnerInvoke()
+   en System.Threading.Tasks.Task.Execute()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+System.ArgumentException: Turno o total invalido
+   en DondeMonin.Alfa05.Cash.CashPlan.Validate(Int64 total)
+System.InvalidOperationException: Existencias insuficientes: politica de laboratorio REJECT
+   en DondeMonin.Alfa06.Inventory.StockSchema.Change(Db db, String local, String product, Int64 delta)
+System.InvalidOperationException: Existencias insuficientes: politica de laboratorio REJECT
+   en DondeMonin.Alfa06.Inventory.StockSchema.Change(Db db, String local, String product, Int64 delta)
+   en DondeMonin.Alfa06.Inventory.StockService.Execute(StockCommand command)
+System.InvalidOperationException: Existencias insuficientes: politica de laboratorio REJECT
+   en DondeMonin.Alfa06.Inventory.StockSchema.Change(Db db, String local, String product, Int64 delta)
+   en DondeMonin.Alfa06.Inventory.StockService.Execute(StockCommand command)
+   en DondeMonin.Alfa03.UI.InventoryForm.<>c__DisplayClass4b.<Write>b__49()
+   en System.Threading.Tasks.Task.InnerInvoke()
+   en System.Threading.Tasks.Task.Execute()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+System.IO.IOException: Respuesta perdida ficticia
+   en StockUiTests.<Run>b__19(String stage)
+System.IO.IOException: Respuesta perdida ficticia
+   en StockUiTests.<Run>b__19(String stage)
+   en DondeMonin.Alfa06.Inventory.StockService.Execute(StockCommand command)
+System.IO.IOException: Respuesta perdida ficticia
+   en StockUiTests.<Run>b__19(String stage)
+   en DondeMonin.Alfa06.Inventory.StockService.Execute(StockCommand command)
+   en DondeMonin.Alfa03.UI.InventoryForm.<>c__DisplayClass4b.<Write>b__49()
+   en System.Threading.Tasks.Task.InnerInvoke()
+   en System.Threading.Tasks.Task.Execute()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+System.IO.InvalidDataException: Pendiente stock no integro
+   en DondeMonin.Alfa06.Inventory.StockJournal.Load()
+System.IO.InvalidDataException: Pendiente stock no integro
+   en DondeMonin.Alfa06.Inventory.StockJournal.Load()
+System.IO.InvalidDataException: Pendiente stock no integro
+   en DondeMonin.Alfa06.Inventory.StockJournal.Load()
+   en DondeMonin.Alfa03.UI.MainForm.<ConfirmSale>b__5d()
+   en System.Threading.Tasks.Task`1.InnerInvoke()
+   en System.Threading.Tasks.Task.Execute()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)

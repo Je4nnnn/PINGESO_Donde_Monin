@@ -1,0 +1,19 @@
+{
+  "codeFiles": 96,
+  "codeDifferences": [],
+  "profiles": [
+    {
+      "laboratory": "I_20261116_220039_6e82259c7f9a4b0fa93fc62ce80f2cb0",
+      "files": 7,
+      "differences": [],
+      "pending_original_preserved": true
+    },
+    {
+      "laboratory": "I_20261116_231215_21ec5d30b1ae4b3082f10b906f49613d",
+      "files": 7,
+      "differences": [],
+      "pending_original_preserved": true
+    }
+  ],
+  "exitCode": 0
+}

@@ -1,0 +1,67 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DAEB0B0A6336061EFF17C9F8C65872C5D62BCA0D186DEE9B66E98687384398B2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa087\\Entrega\\0.8.7-laboratorio\\CashOpenPath.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa087\\Entrega\\0.8.7-laboratorio\\CashOpenPath.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "62B2B495FF78D7AC8635C6A9692E2EA4F66D004BA2718AA128DB1C8237CF9F7C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa087\\Entrega\\0.8.7-laboratorio\\CatalogTools.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa087\\Entrega\\0.8.7-laboratorio\\CatalogTools.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "7E92EB872F522A50CF934F5BCB4721F300D29A81D89D5EFA8E68F622B5E4CDC2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa087\\Entrega\\0.8.7-laboratorio\\DondeMonin.Alfa087.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa087\\Entrega\\0.8.7-laboratorio\\DondeMonin.Alfa087.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "FEB6C23FFDD48702A13578D995AB27C05DF132B6A5E9EF6A8D1D781F64C9A63C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa087\\Entrega\\0.8.7-laboratorio\\fuentes_compiladas.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2377D2A58B352DB0620C96E70B82AC6F7B5F4F0111CC4E7901D1C65BF15D0B62",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa087\\Entrega\\0.8.7-laboratorio\\Maintenance.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa087\\Entrega\\0.8.7-laboratorio\\Maintenance.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "D963CEEFB3F546732C8808833AB96FBC6814E479F067AEB72B4B6EC61F92B25A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa087\\Entrega\\0.8.7-laboratorio\\SyncLab.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa087\\Entrega\\0.8.7-laboratorio\\SyncLab.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "055E1731ADA5E549D9BD6D37FFF671C8239BC788CAE550F48D8E513BFE810B76",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa087\\Entrega\\0.8.7-laboratorio\\VatFixture.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa087\\Entrega\\0.8.7-laboratorio\\VatFixture.exe.config"
+    }
+]

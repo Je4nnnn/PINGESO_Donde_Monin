@@ -1,0 +1,217 @@
+﻿[
+    {
+        "path":  "BACKLOG_DESARROLLO.md",
+        "bytes":  254,
+        "sha256":  "7A0AC3911E8324B30254E3E09ED3EF0482EA344FE6C03E2E1982A0EEF24D187B"
+    },
+    {
+        "path":  "CONTEXTO_MAESTRO_DONDE_MONIN.md",
+        "bytes":  274,
+        "sha256":  "413C87350BAC38611B9114B3B7C8014983CA2B933B01CBD0AB9F5314B7CEAC34"
+    },
+    {
+        "path":  "CONTINUIDAD_CODEX.md",
+        "bytes":  252,
+        "sha256":  "87D83DB5427E41E8972EEC0F2F52569BF9A3F8B68392FEE1191D0297A4D3C1CE"
+    },
+    {
+        "path":  "INFORME_FINAL_ANALISIS_ELEVENTA.md",
+        "bytes":  280,
+        "sha256":  "B0B8C58B5E099EE18F44DFF3F31AD8F9E819252CBA779F5AFD4C93AAA9FC29F3"
+    },
+    {
+        "path":  "Documentacion\\ANEXO_OBSERVACIONES_Y_CIERRE.md",
+        "bytes":  2613,
+        "sha256":  "35836EA81D5371CA1B78597D24C7F637644AA9F9A8E432D64DCDA2D09104A4EE"
+    },
+    {
+        "path":  "Documentacion\\ARQUITECTURA_OBJETIVO.md",
+        "bytes":  5089,
+        "sha256":  "B33A512AAE6C8FA7C68E9611E5FA386447B96E83E6A26C5A566EBCB57CA83C52"
+    },
+    {
+        "path":  "Documentacion\\AUDITORIA_PROYECTO_EXISTENTE.md",
+        "bytes":  2419,
+        "sha256":  "DF85BA4F8F3F1B56EE2176A12777FF0BE5C97EF123403C811A3CD3CC9BD3C169"
+    },
+    {
+        "path":  "Documentacion\\BACKLOG_DESARROLLO.md",
+        "bytes":  2355,
+        "sha256":  "2241EBB700470D0D1A211C1EC9B644223490F765F7D0F9AA7C6E16D675FA296F"
+    },
+    {
+        "path":  "Documentacion\\CASOS_USO_DONDE_MONIN.md",
+        "bytes":  5955,
+        "sha256":  "1F13A730F74FA0E8F06D9C6AF7F1F2ECC3F156498CD8A82E50FA7AFB792447D8"
+    },
+    {
+        "path":  "Documentacion\\CONTEXTO_MAESTRO_DONDE_MONIN.md",
+        "bytes":  3564,
+        "sha256":  "53A0B1E275C2B7CE6C1DD82E6C10EE99F3BCC2D7F5EEC6685C86591E1342B064"
+    },
+    {
+        "path":  "Documentacion\\CONTINUIDAD_CODEX.md",
+        "bytes":  3002,
+        "sha256":  "6A7BBD7429172A6BDA6E0A21725D6DDF14C12B35ED7D2EDB614792A65AD409A9"
+    },
+    {
+        "path":  "Documentacion\\DIAGNOSTICO_ELEVENTA.md",
+        "bytes":  3632,
+        "sha256":  "81CF4FE7C31247EDC006599EECDB6CA19E3BC76860235FF4361408B95E3CB21E"
+    },
+    {
+        "path":  "Documentacion\\ESPECIFICACION_UI_DONDE_MONIN.md",
+        "bytes":  7593,
+        "sha256":  "2056EF3C811544E3542F55B74A866D719AEA947449783A3F251BA4986A4D36E2"
+    },
+    {
+        "path":  "Documentacion\\ESTADO_DESARROLLO.md",
+        "bytes":  1459,
+        "sha256":  "8CF3FC124A970325F1F4A1896A9896771F7F128792216AB850CB8B0A1AFE4966"
+    },
+    {
+        "path":  "Documentacion\\ESTADO_PROTOTIPO.md",
+        "bytes":  3037,
+        "sha256":  "70BEB24357E64CFE836EBF9D3FBB7E0AA28C59904BD695619D10B5E5E0D9EA8A"
+    },
+    {
+        "path":  "Documentacion\\FLUJOS_FUNCIONALES.md",
+        "bytes":  2410,
+        "sha256":  "B7530DFFF1F0EBF3A8710D651C69EA8F1E85BFD9A720CE96A5A54826728616E6"
+    },
+    {
+        "path":  "Documentacion\\FUENTES_Y_EVIDENCIAS.md",
+        "bytes":  2007,
+        "sha256":  "4F56DD964BE7C4EBB0A3E5CD676C9D4B454C827AA75EC6FDA384439BDACB9C1F"
+    },
+    {
+        "path":  "Documentacion\\INFORME_FINAL_ANALISIS_ELEVENTA.md",
+        "bytes":  2806,
+        "sha256":  "92F2E021470A2CB98A8399E1F47A6DB519E2638A8F3CC2DCCEA67132870BEB50"
+    },
+    {
+        "path":  "Documentacion\\MAPA_COMPLETO_ELEVENTA.md",
+        "bytes":  1791,
+        "sha256":  "00BA5AC2DC47A674119AADD69D8B5BE3D87F7994AB17B1223992733681AEFDB2"
+    },
+    {
+        "path":  "Documentacion\\MATRIZ_DECISIONES.md",
+        "bytes":  2374,
+        "sha256":  "830AA0997D7B954BB932AF5FBAD0EBA739BBACFEE794F1A3C515F5FFCC04CF33"
+    },
+    {
+        "path":  "Documentacion\\MATRIZ_ELEVENTA_DONDE_MONIN.md",
+        "bytes":  2870,
+        "sha256":  "4D5180F2F897B4C27D6706A93631F406DFF31A1D936DADB207D1C2D699C14093"
+    },
+    {
+        "path":  "Documentacion\\MODULOS_Y_SUBMODULOS.md",
+        "bytes":  5065,
+        "sha256":  "0D3CFCF279BD2C4F6373D7FD7CEDB2EBE8269C49CC4A1D483813AB73E01D022A"
+    },
+    {
+        "path":  "Documentacion\\REQUERIMIENTOS_FUNCIONALES.md",
+        "bytes":  3661,
+        "sha256":  "E4D41992ABD285E3395F88DAF3C10AB73A6FBCB49F56CD4E1D1762B203F26AF6"
+    },
+    {
+        "path":  "Documentacion\\REQUERIMIENTOS_NO_FUNCIONALES.md",
+        "bytes":  2162,
+        "sha256":  "EF72BDAAB740DD469D8007FDAFD976F8419565CAC9EFBDEC31D1725CBF280FFA"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\consulta-20261111-020100-88fa0c2e.json",
+        "bytes":  3161,
+        "sha256":  "D067963BC19A799F4F7F9EED087EF063077DFDD8844F3775BB080658A8F0F2C4"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\consulta-20261111-020109-5cb2f588.json",
+        "bytes":  3458,
+        "sha256":  "24730C01DCBA6D0E86338085CA52E137F43657E1CE503135896771A3764E0808"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\destino.err.txt",
+        "bytes":  48,
+        "sha256":  "B5FC30C854B432C37FCB27B78783ED9ABFA23752D09E8D8B42526AD079BF37DE"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\destino.out.txt",
+        "bytes":  0,
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\no-sobrescribir.json",
+        "bytes":  24,
+        "sha256":  "1ADCE9445F006D32FCDAB8552C1E61F3603A7689AC9666D1F95CEF3048F2781E"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\resultados.txt",
+        "bytes":  166,
+        "sha256":  "8BB3E75A9B224B9A3264BEEC16C0F9260C1F26FFB97267EA5738FD62AD6FF74D"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\sobrescritura.err.txt",
+        "bytes":  56,
+        "sha256":  "4539E4CF74CA619B605E9FE4C8B100ACBB52806A65F7F19AD64ABA01AD14EF61"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\sobrescritura.out.txt",
+        "bytes":  0,
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\ventana-ajena.err.txt",
+        "bytes":  78,
+        "sha256":  "C41227A63DDC4D009BA4288C37E180CA54FBCFFBBAF27990DC78514978417DD0"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\ventana-ajena.json",
+        "bytes":  901,
+        "sha256":  "8AD76BF0630038D3D8296DFB3D12FE1D126A63378117A33492A40167E72F273F"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\ventana-ajena.out.txt",
+        "bytes":  0,
+        "sha256":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Herramientas\\InspectorEleventa\\README.md",
+        "bytes":  2280,
+        "sha256":  "8C8815B832AFF38F9FAAC88AF0514E497D876415AF72725865AE21C8A760193C"
+    },
+    {
+        "path":  "Herramientas\\InspectorEleventa\\Continuidad\\ConsultaWindows.cs",
+        "bytes":  10740,
+        "sha256":  "9D0FC2A123AC624E391D4624F7B06BEA71947D184E75FAEA524A4E1199E341D3"
+    },
+    {
+        "path":  "Herramientas\\InspectorEleventa\\Continuidad\\ConsultaWindows.exe",
+        "bytes":  16384,
+        "sha256":  "728A69637838644E8B2AA0D135B10770CC7866EAAC09B0B8254260BF16A33A76"
+    },
+    {
+        "path":  "Herramientas\\InspectorEleventa\\Continuidad\\EjecutarConsulta.ps1",
+        "bytes":  1728,
+        "sha256":  "64EFAAB4CCFA3C2BC4CBFCF7B5E46F987AE522C2BEA0F39C6BB2EAA6442ADC73"
+    },
+    {
+        "path":  "Herramientas\\InspectorEleventa\\Continuidad\\ProbarConsulta.ps1",
+        "bytes":  1671,
+        "sha256":  "BA811092A2F3BCEC97035AF4A03945B52D9D96126DE43EC34DC314D2015E43E2"
+    },
+    {
+        "path":  "PruebasEleventa\\CASOS_PRUEBA.md",
+        "bytes":  6714,
+        "sha256":  "A13462765AAF5E537AA35FEF945CE40EEC839AA8CDEBA26545079C6BD8D92D7F"
+    },
+    {
+        "path":  "PruebasEleventa\\RESULTADOS.md",
+        "bytes":  1171,
+        "sha256":  "7D76C9031098128A90D66C85A46ADD6927446882E0F021D5F4574D891072EE84"
+    },
+    {
+        "path":  "Scripts\\GenerarConsolidacion20261111.py",
+        "bytes":  69846,
+        "sha256":  "A7EA74B8C643780C130C6F25AD6DF70B19DC269865E8F46D36E4E954D4A0F1FE"
+    }
+]

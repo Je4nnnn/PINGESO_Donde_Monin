@@ -1,0 +1,24 @@
+System.UnauthorizedAccessException: Permiso administrativo requerido
+   en DondeMonin.Alfa07.Admin.Access.Demand(Db db, String path, String permission)
+System.UnauthorizedAccessException: Permiso administrativo requerido
+   en DondeMonin.Alfa07.Admin.Access.Demand(Db db, String path, String permission)
+   en DondeMonin.Alfa07.Admin.Access.Demand(String path, String permission)
+   en DondeMonin.Alfa03.UI.MainForm.<OpenStock>b__4a()
+   en System.Threading.Tasks.Task.InnerInvoke()
+   en System.Threading.Tasks.Task.Execute()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+System.ArgumentException: Turno o total invalido
+   en DondeMonin.Alfa05.Cash.CashPlan.Validate(Int64 total)
+System.UnauthorizedAccessException: Identifiquese en Configuracion
+   en DondeMonin.Alfa07.Admin.Access.Demand(Db db, String path, String permission)
+System.UnauthorizedAccessException: Identifiquese en Configuracion
+   en DondeMonin.Alfa07.Admin.Access.Demand(Db db, String path, String permission)
+   en DondeMonin.Alfa07.Admin.Access.Demand(String path, String permission)
+   en DondeMonin.Alfa03.UI.MainForm.<ConfirmSale>b__62()
+   en System.Threading.Tasks.Task.InnerInvoke()
+   en System.Threading.Tasks.Task.Execute()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+System.UnauthorizedAccessException: Identifiquese en Configuracion
+   en DondeMonin.Alfa07.Admin.Access.Demand(Db db, String path, String permission)

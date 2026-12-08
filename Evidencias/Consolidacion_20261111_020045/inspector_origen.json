@@ -1,0 +1,14 @@
+﻿[
+    {
+        "name":  "ConsultaWindows.cs",
+        "sameHash":  true
+    },
+    {
+        "name":  "EjecutarConsulta.ps1",
+        "sameHash":  true
+    },
+    {
+        "name":  "ProbarConsulta.ps1",
+        "sameHash":  true
+    }
+]

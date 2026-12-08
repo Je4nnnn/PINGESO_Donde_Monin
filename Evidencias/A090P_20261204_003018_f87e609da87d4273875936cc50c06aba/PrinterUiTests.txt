@@ -1,0 +1,26 @@
+﻿PASS Formato 80mm incluye encabezado, aviso no SII, total CLP y desglose Efectivo/Debito/Credito/Vuelto
+PASS Stream ESC/POS inicia con ESC @ (reset Xprinter XP-80U)
+PASS Stream ESC/POS incluye corte automatico parcial GS V 66 0
+PASS Stream ESC/POS incluye pulso cajon RJ11 cuando hay efectivo y OpenDrawerOnCash=true
+PASS Reimpresion sin corte omite GS V y nunca dispara pulso de cajon RJ11
+PASS Formato 58mm (32 columnas) marca REIMPRESION correctamente
+PASS RBAC: OPERATOR no puede modificar configuracion de impresora
+PASS Configuracion de impresora persiste en SQLite tras reapertura
+PASS Rechaza activar ESC_POS_RAW sin nombre de impresora Windows
+PASS PrintSale en FILE_PREVIEW guarda comprobante .txt y .escpos.bin con bytes ESC/POS
+PASS Impresora inexistente falla controladamente con IOException sin alterar SQLite
+PASS IconArt genera figura vectorial 56x32 para CASH
+PASS IconArt genera figura vectorial 56x32 para DEBIT
+PASS IconArt genera figura vectorial 56x32 para CREDIT
+PASS IconArt genera figura vectorial 56x32 para TRANSFER
+PASS IconArt genera figura vectorial 56x32 para CHANGE
+PASS IconArt genera figura vectorial 56x32 para PRINTER
+PASS PaymentForm muestra las 6 figuras representativas (billete, debito, credito, transferencia, vuelto, impresora)
+PASS PaymentForm respeta opcion predeterminada de imprimir comprobante
+PASS Boton rapido Todo Debito llena monto exacto en 1 clic
+PASS Boton rapido Todo Credito llena monto exacto en 1 clic
+PASS ConfigurationForm incluye pestana Impresora termica (XP-80U)
+PASS Boton Imprimir ticket de prueba genera comprobante y muestra vista previa en Configuracion
+PASS Sin accesos cruzados, NullReference u objetos desechados
+PASS TOTAL 24
+

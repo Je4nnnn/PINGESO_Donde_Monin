@@ -1,0 +1,710 @@
+﻿[
+    {
+        "path":  "Alfa01\\App.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa01\\README.md",
+        "hash":  "31A56009E0DC44DAA5FB6EABB02625ADC4F812F051AC1B35D063052CB7774F17"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184641_37291363a6554877ad29098cfc0bf4d7\\compilacion_ui.txt",
+        "hash":  "0DAE83C7CBBF89ECDD70F479A562442F01032DAE68491971DEBB183214DF92F6"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184708_d87294d8c1684b0aaa9e879dcca95f70\\compilacion_tests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184708_d87294d8c1684b0aaa9e879dcca95f70\\compilacion_ui.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184708_d87294d8c1684b0aaa9e879dcca95f70\\DondeMonin.Alfa01.exe",
+        "hash":  "BDE661B31F859BDB55093AA3FB44865F1D878C02F6205FA9E743ED78DD13944A"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184708_d87294d8c1684b0aaa9e879dcca95f70\\fuentes.json",
+        "hash":  "52221D0B2AFD2C3E5C09F4908DF19E0E42CCEF641C557FDB09DAC6B0FD6F5A12"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184708_d87294d8c1684b0aaa9e879dcca95f70\\ReliabilityTests.exe",
+        "hash":  "B2AFB1125241C224FBD9058EFF89AAEBF13E06054502A6EA02B2534696D820EA"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184723_a79257f34af94f6a8e905873588d5e73\\compilacion_tests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184723_a79257f34af94f6a8e905873588d5e73\\compilacion_ui.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184723_a79257f34af94f6a8e905873588d5e73\\DondeMonin.Alfa01.exe",
+        "hash":  "47334B419FF1A2A2D72206FF47815C88C8ED095A16F429EB06A261A0733EB647"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184723_a79257f34af94f6a8e905873588d5e73\\fuentes.json",
+        "hash":  "52221D0B2AFD2C3E5C09F4908DF19E0E42CCEF641C557FDB09DAC6B0FD6F5A12"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184723_a79257f34af94f6a8e905873588d5e73\\ReliabilityTests.exe",
+        "hash":  "60AFA101F8659186044455E1E97747855F418EAF72076BEC27C21CC950E77AE4"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184735_ba065d9664c64e57befd249cdfe5776b\\compilacion_tests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184735_ba065d9664c64e57befd249cdfe5776b\\compilacion_ui.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184735_ba065d9664c64e57befd249cdfe5776b\\DondeMonin.Alfa01.exe",
+        "hash":  "19FEDE857AD409F85F3DABDBA55AC2AF3F0A72304623A34149A7473B1066A2C2"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184735_ba065d9664c64e57befd249cdfe5776b\\fuentes.json",
+        "hash":  "52221D0B2AFD2C3E5C09F4908DF19E0E42CCEF641C557FDB09DAC6B0FD6F5A12"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184735_ba065d9664c64e57befd249cdfe5776b\\ReliabilityTests.exe",
+        "hash":  "9DB1187918C4018246248FF49EF6023CD3F38C1A7DDD013B508890734665521C"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184908_005dece148ab496eab7460618c427f42\\compilacion_tests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184908_005dece148ab496eab7460618c427f42\\compilacion_ui.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184908_005dece148ab496eab7460618c427f42\\DondeMonin.Alfa01.exe",
+        "hash":  "0CEC36002EACF65BCB5F5DB560886AF2253181144242E70F87AA37F887073F00"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184908_005dece148ab496eab7460618c427f42\\fuentes.json",
+        "hash":  "7D353286E0A4A571E5E6F1C11DF00E2F826F27F972812DDBE240BBF5A447453A"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_184908_005dece148ab496eab7460618c427f42\\ReliabilityTests.exe",
+        "hash":  "6696403EE9CC7BFCE2410EA63A854DA921F307CEFA4D1ADBFCA2419FF8A97EDD"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185123_c9b60c3e62594b1b990c060519f3c9c0\\compilacion_mantenimiento.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185123_c9b60c3e62594b1b990c060519f3c9c0\\compilacion_tests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185123_c9b60c3e62594b1b990c060519f3c9c0\\compilacion_ui.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185123_c9b60c3e62594b1b990c060519f3c9c0\\DondeMonin.Alfa01.exe",
+        "hash":  "B980D5BC9FE6D344A0D76A14A6521EC26B48ECFD3553FD02B5C13B471EA712B4"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185123_c9b60c3e62594b1b990c060519f3c9c0\\fuentes.json",
+        "hash":  "5BB84D68853482FCD239BB9EF46AA0FBCA2B52762DD4076EEBD5BF340AF750B5"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185123_c9b60c3e62594b1b990c060519f3c9c0\\Maintenance.exe",
+        "hash":  "8E9456C7B048A4F055F422EE7FFF8B84025428A87562EC108825736AAD735A42"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185123_c9b60c3e62594b1b990c060519f3c9c0\\ReliabilityTests.exe",
+        "hash":  "E4EE6328E6A7CE60694570558FC062ED99CFECACB5F700C47F314E5D1A6AF9EB"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185221_f8b1e8b93c8d45228cbc587022cdfda2\\compilacion_mantenimiento.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185221_f8b1e8b93c8d45228cbc587022cdfda2\\compilacion_tests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185221_f8b1e8b93c8d45228cbc587022cdfda2\\compilacion_ui.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185221_f8b1e8b93c8d45228cbc587022cdfda2\\DondeMonin.Alfa01.exe",
+        "hash":  "D6C21335369039CC5BB57108076895AA8B0A493CED3AE96B1F5B0B5D36C54A13"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185221_f8b1e8b93c8d45228cbc587022cdfda2\\fuentes.json",
+        "hash":  "D033D23952735B851065D824F8D87EAFBD5586A4CFDFDF251ACD646D0CF2B754"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185221_f8b1e8b93c8d45228cbc587022cdfda2\\Maintenance.exe",
+        "hash":  "86903D32D1A3CFC15AFA0954A944CC5303AD34FCCCB117E62B869B99ACCC79C3"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185221_f8b1e8b93c8d45228cbc587022cdfda2\\ReliabilityTests.exe",
+        "hash":  "7BAD3B5F670977C442D5FDEBCE73E1074DB8CEA39AB8F0665493DE9EB9CCEF74"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185247_f93249cc1a0b4724a6387764a54f7a6f\\compilacion_mantenimiento.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185247_f93249cc1a0b4724a6387764a54f7a6f\\compilacion_tests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185247_f93249cc1a0b4724a6387764a54f7a6f\\compilacion_ui.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185247_f93249cc1a0b4724a6387764a54f7a6f\\DondeMonin.Alfa01.exe",
+        "hash":  "99360C783AD66A234362588A9541042F9E8D2462E3762867C0AB0C89EC376C97"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185247_f93249cc1a0b4724a6387764a54f7a6f\\fuentes.json",
+        "hash":  "D033D23952735B851065D824F8D87EAFBD5586A4CFDFDF251ACD646D0CF2B754"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185247_f93249cc1a0b4724a6387764a54f7a6f\\Maintenance.exe",
+        "hash":  "0BA6589B8AC99FD6EDDB241B5C4DE145594217BFCC50A15429506542733CB109"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185247_f93249cc1a0b4724a6387764a54f7a6f\\ReliabilityTests.exe",
+        "hash":  "76AC2D8C25559522AD84E3F48F63FF936EC6AAD2ABCDED42F7E5DC5FFB459CFB"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185419_e4af5f03ea4049fc985a526ae34d733f\\compilacion_mantenimiento.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185419_e4af5f03ea4049fc985a526ae34d733f\\compilacion_tests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185419_e4af5f03ea4049fc985a526ae34d733f\\compilacion_ui.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185419_e4af5f03ea4049fc985a526ae34d733f\\DondeMonin.Alfa01.exe",
+        "hash":  "74EED9B27D0D6A4EEB3079A2521ED5A9FF5FF6D65F70B98B60663F8D0849F7D3"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185419_e4af5f03ea4049fc985a526ae34d733f\\fuentes.json",
+        "hash":  "D524197717990D6A1E59C597B77CCA71F3CCDC953A29B96103A51F04D5155729"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185419_e4af5f03ea4049fc985a526ae34d733f\\Maintenance.exe",
+        "hash":  "11C78707A2BB50FE3E168D518D2DA15F91239F0F59CA15A4B19BCE84822B5D08"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185419_e4af5f03ea4049fc985a526ae34d733f\\ReliabilityTests.exe",
+        "hash":  "7F3329CFF65BA71ECBB28CFA73767AED4CF7EA7B8486877237C018E365BAC670"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185449_7e0d816fa2ee445d85b3862168523d95\\compilacion_mantenimiento.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185449_7e0d816fa2ee445d85b3862168523d95\\compilacion_tests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185449_7e0d816fa2ee445d85b3862168523d95\\compilacion_ui.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185449_7e0d816fa2ee445d85b3862168523d95\\DondeMonin.Alfa01.exe",
+        "hash":  "FE16268E645F651596B303C3652C18D3A68A2F8FC4318648D920C1DAD7BB4E84"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185449_7e0d816fa2ee445d85b3862168523d95\\fuentes.json",
+        "hash":  "D524197717990D6A1E59C597B77CCA71F3CCDC953A29B96103A51F04D5155729"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185449_7e0d816fa2ee445d85b3862168523d95\\Maintenance.exe",
+        "hash":  "59554620701D9260FC17F8BCD486F6081809A89BA5EAED6CC86878CC6BEB4EB9"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185449_7e0d816fa2ee445d85b3862168523d95\\ReliabilityTests.exe",
+        "hash":  "4C2D5676B446FB76FB2E924DD2D83707B88D411A7829989877B898BB95AB528E"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185855_c2c3344d540440308106a91cc642acfe\\compilacion_mantenimiento.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185855_c2c3344d540440308106a91cc642acfe\\compilacion_tests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185855_c2c3344d540440308106a91cc642acfe\\compilacion_ui.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185855_c2c3344d540440308106a91cc642acfe\\DondeMonin.Alfa01.exe",
+        "hash":  "7E4983C1CA60F204A76EB71F073D1505E0D3CE9972F7A8615A6BB870E721D5A3"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185855_c2c3344d540440308106a91cc642acfe\\DondeMonin.Alfa01.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185855_c2c3344d540440308106a91cc642acfe\\fuentes.json",
+        "hash":  "D524197717990D6A1E59C597B77CCA71F3CCDC953A29B96103A51F04D5155729"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185855_c2c3344d540440308106a91cc642acfe\\Maintenance.exe",
+        "hash":  "DCAF67AE5CF1A165817206CE72B072E980C223C22FA0C97D4DFC2FD78F1DC226"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185855_c2c3344d540440308106a91cc642acfe\\Maintenance.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185855_c2c3344d540440308106a91cc642acfe\\ReliabilityTests.exe",
+        "hash":  "37F627957DCF55D428B1719EDA660E8E762E7B949474A7B842DFB57945A41C99"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261111_185855_c2c3344d540440308106a91cc642acfe\\ReliabilityTests.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_175925_6003c4c7edb14b6e895113f2bbecf1b4\\compilacion_mantenimiento.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_175925_6003c4c7edb14b6e895113f2bbecf1b4\\compilacion_tests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_175925_6003c4c7edb14b6e895113f2bbecf1b4\\compilacion_ui.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_175925_6003c4c7edb14b6e895113f2bbecf1b4\\DondeMonin.Alfa01.exe",
+        "hash":  "D27E0C097688BB83DB62689B954E2E66E078F8E92EA7AC9AA34C212CF5454531"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_175925_6003c4c7edb14b6e895113f2bbecf1b4\\DondeMonin.Alfa01.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_175925_6003c4c7edb14b6e895113f2bbecf1b4\\fuentes.json",
+        "hash":  "D524197717990D6A1E59C597B77CCA71F3CCDC953A29B96103A51F04D5155729"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_175925_6003c4c7edb14b6e895113f2bbecf1b4\\Maintenance.exe",
+        "hash":  "979E699472AB91E95DAE0D8B9A81D88CB8C230A0A2E6C3E2F8A4497AC839FFF0"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_175925_6003c4c7edb14b6e895113f2bbecf1b4\\Maintenance.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_175925_6003c4c7edb14b6e895113f2bbecf1b4\\ReliabilityTests.exe",
+        "hash":  "7FBA14F6F29138567641827B9E62209ECC94610684266F830FB7ED29B6026025"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_175925_6003c4c7edb14b6e895113f2bbecf1b4\\ReliabilityTests.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180347_b2cde175eabf45fe9040a441040aef03\\compilacion_mantenimiento.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180347_b2cde175eabf45fe9040a441040aef03\\compilacion_tests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180347_b2cde175eabf45fe9040a441040aef03\\compilacion_ui.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180347_b2cde175eabf45fe9040a441040aef03\\DondeMonin.Alfa01.exe",
+        "hash":  "D4ADE3D7CC8D37622673DA7B3E704BAC361D190EA662847E675C1002757EDF5D"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180347_b2cde175eabf45fe9040a441040aef03\\DondeMonin.Alfa01.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180347_b2cde175eabf45fe9040a441040aef03\\fuentes.json",
+        "hash":  "D524197717990D6A1E59C597B77CCA71F3CCDC953A29B96103A51F04D5155729"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180347_b2cde175eabf45fe9040a441040aef03\\Maintenance.exe",
+        "hash":  "D56F2F66CCA7AB08B42D15681C19C10E0D9DD6ACE72621B88CD7422FDA3F3553"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180347_b2cde175eabf45fe9040a441040aef03\\Maintenance.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180347_b2cde175eabf45fe9040a441040aef03\\ReliabilityTests.exe",
+        "hash":  "0176B5725EF8380379C1C02F47A069B7B2A1E3EF6751E3DF332843672954D540"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180347_b2cde175eabf45fe9040a441040aef03\\ReliabilityTests.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180615_b3f7d96e31ae48c5b74b9eb2870bdcfd\\compilacion_mantenimiento.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180615_b3f7d96e31ae48c5b74b9eb2870bdcfd\\compilacion_tests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180615_b3f7d96e31ae48c5b74b9eb2870bdcfd\\compilacion_ui.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180615_b3f7d96e31ae48c5b74b9eb2870bdcfd\\DondeMonin.Alfa01.exe",
+        "hash":  "7AC2958926DB7C0406BBF497182DEA29224253C23B97DE8AB5237FB23E47309E"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180615_b3f7d96e31ae48c5b74b9eb2870bdcfd\\DondeMonin.Alfa01.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180615_b3f7d96e31ae48c5b74b9eb2870bdcfd\\fuentes.json",
+        "hash":  "D524197717990D6A1E59C597B77CCA71F3CCDC953A29B96103A51F04D5155729"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180615_b3f7d96e31ae48c5b74b9eb2870bdcfd\\Maintenance.exe",
+        "hash":  "63073459DD89663937758FB1EBE5C55FFA95D09D0330798B1013B0E0F63FA60D"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180615_b3f7d96e31ae48c5b74b9eb2870bdcfd\\Maintenance.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180615_b3f7d96e31ae48c5b74b9eb2870bdcfd\\ReliabilityTests.exe",
+        "hash":  "83AF619E4E13A8B2DC920B9C414B58CA439E172203E2284174D64E9315480890"
+    },
+    {
+        "path":  "Alfa01\\Builds\\20261113_180615_b3f7d96e31ae48c5b74b9eb2870bdcfd\\ReliabilityTests.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa01\\Perfiles\\Laboratorio\\alfa01.sqlite",
+        "hash":  "1A64B934A35B28DD5098E84B368B9F27CD9F499F5FBC67F29D5F321C4EE7794A"
+    },
+    {
+        "path":  "Alfa01\\Perfiles\\Laboratorio\\confirmada-4c73865534194944ad261cbbdcc91a3b-40b47283bc724d5da12e3af03ce95a45.json",
+        "hash":  "0E0CAF54B8274B9F2858367C87782F691C60F76D3691941700A0A7E9A8A9B67C"
+    },
+    {
+        "path":  "Alfa01\\Perfiles\\Laboratorio\\confirmada-5e23d5bd7d2e447a86039a7bda67f0d3-aa792ec5fbb640c48ecf8f86505bf4f8.json",
+        "hash":  "53B9AE790C6D7413192EBF44DD3E0053F74105AD6EB97D70CD8B621DAECE2B69"
+    },
+    {
+        "path":  "Alfa01\\Perfiles\\Laboratorio\\instancia.lock",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Perfiles\\Laboratorio\\perfil-inicializado.txt",
+        "hash":  "E97E73DA7C7CB02278201939EA51746199B13BD85CE2F87123288B8763EB058B"
+    },
+    {
+        "path":  "Alfa01\\Perfiles\\Laboratorio\\Respaldos\\backup-20261113205959-19b8df64cb9b4478946e5f0cf5afdd5e.sqlite",
+        "hash":  "8644E3FF49F5CFDA180D1671A40ADF5F8155F5973BA1DF04AA6A3D99C30D62E6"
+    },
+    {
+        "path":  "Alfa01\\Perfiles\\Laboratorio\\Respaldos\\backup-20261113205959-19b8df64cb9b4478946e5f0cf5afdd5e.sqlite.manifest.txt",
+        "hash":  "848F05E4A0F15CA5823F12581FB53BAD172AE0423ADE180F5077CE63FFC5A030"
+    },
+    {
+        "path":  "Alfa01\\Perfiles\\Verificacion_e1f81056ffa3\\alfa01.sqlite",
+        "hash":  "DF7202B8A4E1C888AAA380737846ED70AF21692B1A61C3D194E1AE9CC499F2B3"
+    },
+    {
+        "path":  "Alfa01\\Perfiles\\Verificacion_e1f81056ffa3\\instancia.lock",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Alfa01\\Perfiles\\Verificacion_e1f81056ffa3\\perfil-inicializado.txt",
+        "hash":  "E97E73DA7C7CB02278201939EA51746199B13BD85CE2F87123288B8763EB058B"
+    },
+    {
+        "path":  "Alfa01\\Scripts\\Compilar.ps1",
+        "hash":  "7CD135BEDCAC1E8587297565C2E2ED75AB5EC2812B81AE987CC93511E8922F12"
+    },
+    {
+        "path":  "Alfa01\\Scripts\\Ejecutar.ps1",
+        "hash":  "DE20EDB710AC8C2AEAB5590F7F3C0B3443C90EE1DEDD1460127F5AC5943184E9"
+    },
+    {
+        "path":  "Alfa01\\Scripts\\MedirHardware.ps1",
+        "hash":  "558662DCF3EF5EE412D961E46F30130A308304F852A150DAA96461900EE08643"
+    },
+    {
+        "path":  "Alfa01\\Scripts\\Probar.ps1",
+        "hash":  "90255A00A9A01EB516390B71F8BB771C89C1521F960454A5E5BDDDF0AD22F8DC"
+    },
+    {
+        "path":  "Alfa01\\Scripts\\Restaurar.ps1",
+        "hash":  "E7247CD6A79B16485428937753C02579BCAAC1498ECC6E759BF23D2D0890449A"
+    },
+    {
+        "path":  "Alfa01\\Scripts\\VerificarEntorno.ps1",
+        "hash":  "69CCC9618D8346605FE5CC090C39E9922294BB23FBCA0062EA0F7F9CA9393A93"
+    },
+    {
+        "path":  "Alfa01\\src\\Version.cs",
+        "hash":  "1AB87325C40A9782D3657A7AEAF8C12A1B865534892F145F43978F5E5BEC67AE"
+    },
+    {
+        "path":  "Alfa01\\src\\Application\\Checkout.cs",
+        "hash":  "9BAB925E87CB165F357F78CFB8C371D4A33C83EAEB1DE813CCEA192C9EA93BB4"
+    },
+    {
+        "path":  "Alfa01\\src\\Domain\\Sale.cs",
+        "hash":  "BA90F70A9D081B19B604E3FBBEE8896816BF8B0C06576E6FEFA844B31E6E36DD"
+    },
+    {
+        "path":  "Alfa01\\src\\Infrastructure\\Profile.cs",
+        "hash":  "6DEFD55A52452D4FD122AFEC4F4EAB41A13F28D27E467D8DC2CD7165E958BE65"
+    },
+    {
+        "path":  "Alfa01\\src\\Persistence\\ProfileData.cs",
+        "hash":  "E52B35FA7C16EBB356B22764D2805C92799B6A6BBE5004D69C839CBA05DD7D19"
+    },
+    {
+        "path":  "Alfa01\\src\\Persistence\\SaleStore.cs",
+        "hash":  "DB007374AEBAE4A8731907C5A9F716515B2F2AB72D9147199951800DDD4A3422"
+    },
+    {
+        "path":  "Alfa01\\src\\Persistence\\Sqlite.cs",
+        "hash":  "F4580E9FBA7628F7D96E7C426119B2445B2CC4A44D45D54B75BEAEC23CF66A9F"
+    },
+    {
+        "path":  "Alfa01\\src\\Recovery\\SqliteBackup.cs",
+        "hash":  "C6923FE435A3D18A8503E080E011631B7636C5F3413624FD2D034C4575D7707F"
+    },
+    {
+        "path":  "Alfa01\\src\\UI\\Program.cs",
+        "hash":  "38F89FFF3B8F77B473ECB1661817406BA9ABF036D5A4EB517DC167D4D4B9886C"
+    },
+    {
+        "path":  "Alfa01\\tests\\AuditRecoveryTests.cs",
+        "hash":  "E98F3BDDEED0A09A2CFDF3A70B91FD654475869A5689D9FC78316D880A225553"
+    },
+    {
+        "path":  "Alfa01\\tests\\Probe.cs",
+        "hash":  "1EFEFAF76565C5AB47AFC2A52F910A71125C0BCE333D6591B4EC16E78C6D147E"
+    },
+    {
+        "path":  "Alfa01\\tests\\ReliabilityTests.cs",
+        "hash":  "C8D31ADA23A2541B68ED22474AB286AC3920417AAFC8963CF2D654D255DE2C1C"
+    },
+    {
+        "path":  "Alfa01\\tools\\Maintenance.cs",
+        "hash":  "5ABD85FFB3D56D931DB216CB288FBC7A746E44A3859AF3FD26847F198B0D8785"
+    },
+    {
+        "path":  "Documentacion\\ALFA01_AUDITORIA_CONFIABILIDAD.md",
+        "hash":  "DDE24CB618199613D54893391F9F211771084BD621B5906BED1674CA0850AEFB"
+    },
+    {
+        "path":  "Documentacion\\ALFA01_CONFIABILIDAD_Y_ACEPTACION.md",
+        "hash":  "9D51CB51DFF09FB885F05CA9D5BDF3D1E7AFD5963FE4D390549D97549B16625F"
+    },
+    {
+        "path":  "Documentacion\\ALFA01_DECISION_TECNOLOGICA.md",
+        "hash":  "90C781B22D7EAF26F7E274D9FF3C32793D28658F60D8E0DD6BF88F9FCC6A1305"
+    },
+    {
+        "path":  "Documentacion\\ALFA01_RESULTADOS.md",
+        "hash":  "E23277C0BF9A7A52213537ED4819737EF2F6B13F467C146BAF860BACFFC37F3C"
+    },
+    {
+        "path":  "Documentacion\\ANALISIS_COMPARACION_F1_F3.md",
+        "hash":  "96BCFBC0F196498D80EA5BDC6DB3C40269540505A8A0A3C3BC1D09B1E17C4BC0"
+    },
+    {
+        "path":  "Documentacion\\ANALISIS_COMPARACION_F3_F4.md",
+        "hash":  "61F6AC9A744B2B1B549E0FA2AA50B6C1580E1C8B2609A70D2D128296F882FFF9"
+    },
+    {
+        "path":  "Documentacion\\ANEXO_CAMBIOS_ESTRUCTURALES_20261111.md",
+        "hash":  "ACC2BC85BF040E8D86CB1DA65A7F5F6C86DCDA03F91CA105FE972B7B01F2C83D"
+    },
+    {
+        "path":  "Documentacion\\ANEXO_OBSERVACIONES_Y_CIERRE.md",
+        "hash":  "35836EA81D5371CA1B78597D24C7F637644AA9F9A8E432D64DCDA2D09104A4EE"
+    },
+    {
+        "path":  "Documentacion\\ARQUITECTURA_OBJETIVO.md",
+        "hash":  "B33A512AAE6C8FA7C68E9611E5FA386447B96E83E6A26C5A566EBCB57CA83C52"
+    },
+    {
+        "path":  "Documentacion\\AUDITORIA_PROYECTO_EXISTENTE.md",
+        "hash":  "DF85BA4F8F3F1B56EE2176A12777FF0BE5C97EF123403C811A3CD3CC9BD3C169"
+    },
+    {
+        "path":  "Documentacion\\BACKLOG_DESARROLLO.md",
+        "hash":  "2241EBB700470D0D1A211C1EC9B644223490F765F7D0F9AA7C6E16D675FA296F"
+    },
+    {
+        "path":  "Documentacion\\CASOS_USO_DONDE_MONIN.md",
+        "hash":  "1F13A730F74FA0E8F06D9C6AF7F1F2ECC3F156498CD8A82E50FA7AFB792447D8"
+    },
+    {
+        "path":  "Documentacion\\COBERTURA_INSPECCION.md",
+        "hash":  "73BA906647C8112EA09DF86389813ECD61128DFCDD8715C280B50F81CB78B54C"
+    },
+    {
+        "path":  "Documentacion\\CONTEXTO_MAESTRO_DONDE_MONIN.md",
+        "hash":  "2D4CD6F0730FB0F3607FE8D8B694EA19327A2A73362AB370E7AA25B36FCA25FC"
+    },
+    {
+        "path":  "Documentacion\\CONTINUIDAD_CODEX.md",
+        "hash":  "F2180F419DAAD6759108E4E835F748D101D6735544880951D7CF1321330CBDD7"
+    },
+    {
+        "path":  "Documentacion\\DIAGNOSTICO_AUTOMATIZACION_ELEVENTA.md",
+        "hash":  "875BC30489D9D4C1C14FE3FB00F7EE07F3F71818DF718AF69D437BD158E63E2D"
+    },
+    {
+        "path":  "Documentacion\\DIAGNOSTICO_ELEVENTA.md",
+        "hash":  "81CF4FE7C31247EDC006599EECDB6CA19E3BC76860235FF4361408B95E3CB21E"
+    },
+    {
+        "path":  "Documentacion\\ESPECIFICACION_UI_DONDE_MONIN.md",
+        "hash":  "2056EF3C811544E3542F55B74A866D719AEA947449783A3F251BA4986A4D36E2"
+    },
+    {
+        "path":  "Documentacion\\ESTADO_DESARROLLO.md",
+        "hash":  "8CF3FC124A970325F1F4A1896A9896771F7F128792216AB850CB8B0A1AFE4966"
+    },
+    {
+        "path":  "Documentacion\\ESTADO_INSPECCION_FUNCIONAL.md",
+        "hash":  "0DD99CBDFDC76CBA832DE3B951FB564002B55A78524788BA96588E756684B9B8"
+    },
+    {
+        "path":  "Documentacion\\ESTADO_MODULOS_ELEVENTA.md",
+        "hash":  "80258E7D71DAEC0BD61B08055699567B569EA1EF5D8F04AB01AA1F328F58A8E3"
+    },
+    {
+        "path":  "Documentacion\\ESTADO_PROTOTIPO.md",
+        "hash":  "70BEB24357E64CFE836EBF9D3FBB7E0AA28C59904BD695619D10B5E5E0D9EA8A"
+    },
+    {
+        "path":  "Documentacion\\FLUJOS_FUNCIONALES.md",
+        "hash":  "B7530DFFF1F0EBF3A8710D651C69EA8F1E85BFD9A720CE96A5A54826728616E6"
+    },
+    {
+        "path":  "Documentacion\\FUENTES_Y_EVIDENCIAS.md",
+        "hash":  "4F56DD964BE7C4EBB0A3E5CD676C9D4B454C827AA75EC6FDA384439BDACB9C1F"
+    },
+    {
+        "path":  "Documentacion\\INFORME_ESTRUCTURAL_CONSOLIDADO.md",
+        "hash":  "D2411DB2A11F0A4FCE4C83D3B1463BFF5F28E67214F577A3F4F805B2B78CC643"
+    },
+    {
+        "path":  "Documentacion\\INFORME_FINAL_ANALISIS_ELEVENTA.md",
+        "hash":  "92F2E021470A2CB98A8399E1F47A6DB519E2638A8F3CC2DCCEA67132870BEB50"
+    },
+    {
+        "path":  "Documentacion\\INVENTARIO_CONTROLES.md",
+        "hash":  "34A57A2ED1339883418E918CBC8761B5F9300F9ACAB587F6DCC3EBCFB056EFEE"
+    },
+    {
+        "path":  "Documentacion\\MAPA_COMPLETO_ELEVENTA.md",
+        "hash":  "00BA5AC2DC47A674119AADD69D8B5BE3D87F7994AB17B1223992733681AEFDB2"
+    },
+    {
+        "path":  "Documentacion\\MAPA_CONTROLES_ELEVENTA.md",
+        "hash":  "2D7B3C31E2B8437B31C32618F1C3B2B635351AB9657767F4E88183795E56CAB0"
+    },
+    {
+        "path":  "Documentacion\\MAPA_ESTRUCTURAL_COMPLETO.md",
+        "hash":  "E2B74F17C5238147270955C5EE3D747C586E6DC1DD2DF551FB4D6614A2408647"
+    },
+    {
+        "path":  "Documentacion\\MAPA_GENERAL_ELEVENTA.md",
+        "hash":  "4DAC28F97C2B645778B6DF5D54652318442AC793CDEFE7AD7E5F3DAE14A41025"
+    },
+    {
+        "path":  "Documentacion\\MAPA_INVENTARIO_ELEVENTA.md",
+        "hash":  "BF7323B7A14EF38B5AA1FE784AFEA9AED111DAE6D3DE738FC00D5ADB94608129"
+    },
+    {
+        "path":  "Documentacion\\MATRIZ_DECISIONES.md",
+        "hash":  "830AA0997D7B954BB932AF5FBAD0EBA739BBACFEE794F1A3C515F5FFCC04CF33"
+    },
+    {
+        "path":  "Documentacion\\MATRIZ_ELEVENTA_DONDE_MONIN.md",
+        "hash":  "A9BF09C56FC95BA84F47395EABB78E65B0C51BFEFA55B1FF99FD95C18FF58425"
+    },
+    {
+        "path":  "Documentacion\\MODULOS_Y_SUBMODULOS.md",
+        "hash":  "8F871F73D9DD2314D2CA93A8F7B098D441E6771BEC47D1789CFA51D1CA6DE512"
+    },
+    {
+        "path":  "Documentacion\\PENDIENTES_FUNCIONALES.md",
+        "hash":  "860A036DA80C4B9EB13D5662CE8454895EFC7D8AF47E981554791C7C61F1CC91"
+    },
+    {
+        "path":  "Documentacion\\PLAN_ANALISIS_MODULOS.md",
+        "hash":  "9BC2720095D08893BEAC203C49DCCE3A34AF80FFF5E2E251136FB4E76CAB7108"
+    },
+    {
+        "path":  "Documentacion\\PLAN_PRUEBAS_FUNCIONALES.md",
+        "hash":  "963344D0AB55823C1D15CEC50B26C91B38AF199A58F358B4928893BD3B94C04D"
+    },
+    {
+        "path":  "Documentacion\\REQUERIMIENTOS_FUNCIONALES.md",
+        "hash":  "E4D41992ABD285E3395F88DAF3C10AB73A6FBCB49F56CD4E1D1762B203F26AF6"
+    },
+    {
+        "path":  "Documentacion\\REQUERIMIENTOS_NO_FUNCIONALES.md",
+        "hash":  "EF72BDAAB740DD469D8007FDAFD976F8419565CAC9EFBDEC31D1725CBF280FFA"
+    },
+    {
+        "path":  "Documentacion\\RESULTADOS_INSPECCION_INTERACTIVA.md",
+        "hash":  "41F037D561EDCECD0A91CC208AC1834C955BF10AD6F5AF0EA21EFB45D3CD032F"
+    },
+    {
+        "path":  "Documentacion\\RESULTADOS_RECORRIDO.md",
+        "hash":  "3EC22B15F04058220E9E5162C0D0466979A45200345F6973E7D3139CFE12861D"
+    },
+    {
+        "path":  "Documentacion\\VALIDACION_RECORRIDO.md",
+        "hash":  "E443294E3B40845E74531E0C91DCAD3D7F49496ED1E37845CD3A192DD1DFA15C"
+    },
+    {
+        "path":  "Prototipo\\bin\\DondeMonin.exe",
+        "hash":  "A7D3C9D92A871F866F9BB0FCA09A0ECC37D1FE7E89AD1C206F0ACA94EA704F47"
+    },
+    {
+        "path":  "Prototipo\\bin\\GuiSmoke.exe",
+        "hash":  "A8367EB4F3C5F77B38F0BFD3B7D5CF3C68211A6F1327D21F92BE7D5A79008C1E"
+    },
+    {
+        "path":  "Prototipo\\bin\\Tests.exe",
+        "hash":  "807B3489D46D489684D5B2D3EEA0EB33B3BB9382AA43D308485C7F2EEBC5CDAF"
+    },
+    {
+        "path":  "Prototipo\\src\\Core.cs",
+        "hash":  "777F31B227693E859F5199E17F627001D2C226E82EC32184C9B7EB7C3DE0B820"
+    },
+    {
+        "path":  "Prototipo\\src\\Program.cs",
+        "hash":  "556A546886750F8A604BA739883D10B55DA07C58DAFB114F595FD006752C2380"
+    },
+    {
+        "path":  "Prototipo\\tests\\GuiSmoke.cs",
+        "hash":  "F9476594DAA6D047E9E03F3D44AB83854B258ED58801C889FBA0CABE61E77D0F"
+    },
+    {
+        "path":  "Prototipo\\tests\\Tests.cs",
+        "hash":  "5D0ADCDEE735E326717DABA2B19AB5F10E12E1533E3079FD8214A5CA9422ABEB"
+    }
+]

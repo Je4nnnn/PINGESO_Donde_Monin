@@ -1,0 +1,17 @@
+{
+    "timestamp":  "2026-11-11T03:44:14.4888878-03:00",
+    "oldFiles":  627,
+    "previousEvidenceUnchanged":  true,
+    "annexesPreserveOriginalBytes":  true,
+    "captures":  9,
+    "routeSuccess":  6,
+    "blocked":  "COMPRAS",
+    "distinctHandles":  373,
+    "forms":  10,
+    "otherControls":  363,
+    "observations":  1717,
+    "comparisons":  8,
+    "newComparisons":  1,
+    "inspectorInvoked":  false,
+    "functionalTestsExecuted":  false
+}

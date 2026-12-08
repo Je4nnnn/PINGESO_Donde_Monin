@@ -1,0 +1,5 @@
+C:\Users\Yvn\Desktop\DondeMonin_Analisis\Evidencias\PruebasRecorrido_20261111_031800_f080765d38f74dcea2ef8c54992705af\P
+rocesoPropioFallido.ps1 : ERROR_FICTICIO_SIN_ELEVENTA
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,ProcesoPropioFallido.ps1
+ 

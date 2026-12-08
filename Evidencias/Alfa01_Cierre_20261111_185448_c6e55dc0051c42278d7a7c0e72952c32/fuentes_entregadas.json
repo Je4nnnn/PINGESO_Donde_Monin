@@ -1,0 +1,92 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1AB87325C40A9782D3657A7AEAF8C12A1B865534892F145F43978F5E5BEC67AE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Version.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9BAB925E87CB165F357F78CFB8C371D4A33C83EAEB1DE813CCEA192C9EA93BB4",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Application\\Checkout.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BA90F70A9D081B19B604E3FBBEE8896816BF8B0C06576E6FEFA844B31E6E36DD",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Domain\\Sale.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "6DEFD55A52452D4FD122AFEC4F4EAB41A13F28D27E467D8DC2CD7165E958BE65",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Infrastructure\\Profile.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E52B35FA7C16EBB356B22764D2805C92799B6A6BBE5004D69C839CBA05DD7D19",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Persistence\\ProfileData.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DB007374AEBAE4A8731907C5A9F716515B2F2AB72D9147199951800DDD4A3422",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Persistence\\SaleStore.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F4580E9FBA7628F7D96E7C426119B2445B2CC4A44D45D54B75BEAEC23CF66A9F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Persistence\\Sqlite.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C6923FE435A3D18A8503E080E011631B7636C5F3413624FD2D034C4575D7707F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Recovery\\SqliteBackup.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "38F89FFF3B8F77B473ECB1661817406BA9ABF036D5A4EB517DC167D4D4B9886C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\UI\\Program.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1EFEFAF76565C5AB47AFC2A52F910A71125C0BCE333D6591B4EC16E78C6D147E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\tests\\Probe.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C8D31ADA23A2541B68ED22474AB286AC3920417AAFC8963CF2D654D255DE2C1C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\tests\\ReliabilityTests.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5ABD85FFB3D56D931DB216CB288FBC7A746E44A3859AF3FD26847F198B0D8785",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\tools\\Maintenance.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "7CD135BEDCAC1E8587297565C2E2ED75AB5EC2812B81AE987CC93511E8922F12",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Scripts\\Compilar.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DE20EDB710AC8C2AEAB5590F7F3C0B3443C90EE1DEDD1460127F5AC5943184E9",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Scripts\\Ejecutar.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "558662DCF3EF5EE412D961E46F30130A308304F852A150DAA96461900EE08643",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Scripts\\MedirHardware.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "90255A00A9A01EB516390B71F8BB771C89C1521F960454A5E5BDDDF0AD22F8DC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Scripts\\Probar.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E7247CD6A79B16485428937753C02579BCAAC1498ECC6E759BF23D2D0890449A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Scripts\\Restaurar.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "69CCC9618D8346605FE5CC090C39E9922294BB23FBCA0062EA0F7F9CA9393A93",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Scripts\\VerificarEntorno.ps1"
+    }
+]

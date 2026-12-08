@@ -1,0 +1,16 @@
+{
+    "screen":  "FACTURAS",
+    "timestamp":  "2026-11-11T03:33:12.4634335-03:00",
+    "targetPid":  20648,
+    "handle":  1378186,
+    "status":  "TECNICO_OK",
+    "reason":  "MODULO_DECLARADO; ASOCIACION_FUNCIONAL_NO_VERIFICADA",
+    "confirmed":  true,
+    "evidence":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033338_3c396b",
+    "native":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033338_3c396b\\native.json",
+    "hash":  "FB01CA30BAABECD6B5893F7D64CA62BB75A7BC186E8291C796E3ACB64E405740",
+    "exitCode":  0,
+    "structure":  "ESTRUCTURA_REGISTRADA",
+    "functionality":  "NO_PROBADA",
+    "logFolder":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Recorrido_20261111_032327_9fe6a35601dc459688b451e2667003b4\\06_FACTURAS"
+}

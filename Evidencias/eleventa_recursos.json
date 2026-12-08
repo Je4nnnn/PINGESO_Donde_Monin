@@ -1,0 +1,10 @@
+{
+    "timestamp":  "2026-11-11T00:23:11.1298335-03:00",
+    "process":  "Abarrotes",
+    "pid":  7756,
+    "workingSetBytes":  45363200,
+    "sampleSeconds":  1.3818355999999998,
+    "cpuSecondsDelta":  0,
+    "logicalProcessors":  2,
+    "windowHandle":  0
+}

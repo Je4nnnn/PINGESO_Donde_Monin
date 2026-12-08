@@ -1,0 +1,18 @@
+﻿Traceback (most recent call last):
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa081\Integracion\test_sync081.py", line 191, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa081\Integracion\test_sync081.py", line 177, in main
+    second=subprocess.run([sys.executable,'-B',str(Path(lab.__file__)),'session',str(folder),'--port',str(port)],stdin=subprocess.DEVNULL,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,timeout=5)
+  File "C:\Python314\Lib\subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\subprocess.py", line 1239, in communicate
+    sts = self.wait(timeout=self._remaining_time(endtime))
+  File "C:\Python314\Lib\subprocess.py", line 1278, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\subprocess.py", line 1607, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['C:\\Python314\\python.exe', '-B', 'C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa081\\Integracion\\lab.py', 'session', 'C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa081\\Laboratorios\\I_20261116_192846_d66781a9e75c4f408e2c5fa6b4bbb92f', '--port', '56349']' timed out after 5 seconds
+

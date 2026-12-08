@@ -1,0 +1,20 @@
+﻿PASS vista previa no escribe catalogo
+PASS No cancela importacion sin cambios
+PASS Si confirma importacion solo tras commit
+PASS Productos lista catalogo persistente
+PASS busqueda Productos filtra codigo
+PASS identidad seleccionada visible e inmutable
+PASS precio invalido no se guarda desde UI
+PASS edicion UI persiste descripcion y precio
+PASS crear producto desde UI
+PASS desactivar desde UI sin eliminar
+PASS reactivar desde UI
+PASS Productos geometria 1366x768
+PASS Productos geometria 800x600
+PASS modulo Productos integrado en Ventas
+PASS catalogo editado a Ventas Enter multiples productos total 5100
+PASS venta simulada integrada confirmada y durable
+PASS reabrir Productos conserva catalogo
+PASS reabrir conserva ventas e integridad
+PASS TOTAL 18
+

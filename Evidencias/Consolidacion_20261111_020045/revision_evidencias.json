@@ -1,0 +1,289 @@
+﻿[
+    {
+        "path":  "Evidencias\\cierre.json",
+        "bytes":  297,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\diagnostico.json",
+        "bytes":  2623,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\eleventa_recursos.json",
+        "bytes":  271,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\gui-error.txt",
+        "bytes":  0,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\gui-exit.txt",
+        "bytes":  3,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\gui.txt",
+        "bytes":  156,
+        "passLines":  5,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\inspector_eleventa.txt",
+        "bytes":  1864,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\inspector_rechazo.txt",
+        "bytes":  1734,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\manifiesto.json",
+        "bytes":  7496,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\proceso_prototipo.json",
+        "bytes":  338,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\pruebas.txt",
+        "bytes":  908,
+        "passLines":  20,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\revision_actual_consolidacion.txt",
+        "bytes":  86,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\validacion_archivos.txt",
+        "bytes":  592,
+        "passLines":  8,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\auditoria_final.json",
+        "bytes":  30213,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\base_previa.json",
+        "bytes":  7672,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\consulta-20261111-004142-9f4115a7.json",
+        "bytes":  858,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\consulta-20261111-004242-b05938cf.json",
+        "bytes":  887,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\consulta-20261111-020100-88fa0c2e.json",
+        "bytes":  3161,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\consulta-20261111-020109-5cb2f588.json",
+        "bytes":  3458,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\pruebas_copia_traslado.txt",
+        "bytes":  908,
+        "passLines":  20,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\pruebas_dominio.txt",
+        "bytes":  908,
+        "passLines":  20,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\revision_directorio.json",
+        "bytes":  374,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\validacion_paquete.txt",
+        "bytes":  324,
+        "passLines":  4,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\destino.err.txt",
+        "bytes":  48,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\destino.out.txt",
+        "bytes":  0,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\no-sobrescribir.json",
+        "bytes":  24,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\resultados.txt",
+        "bytes":  166,
+        "passLines":  5,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\sobrescritura.err.txt",
+        "bytes":  56,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\sobrescritura.out.txt",
+        "bytes":  0,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\ventana-ajena.err.txt",
+        "bytes":  78,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\ventana-ajena.json",
+        "bytes":  941,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-1ba0a0d7f98c446d86c6d28dbb0dff4f\\ventana-ajena.out.txt",
+        "bytes":  0,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\destino.err.txt",
+        "bytes":  48,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\destino.out.txt",
+        "bytes":  0,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\no-sobrescribir.json",
+        "bytes":  24,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\resultados.txt",
+        "bytes":  166,
+        "passLines":  5,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\sobrescritura.err.txt",
+        "bytes":  56,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\sobrescritura.out.txt",
+        "bytes":  0,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\ventana-ajena.err.txt",
+        "bytes":  78,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\ventana-ajena.json",
+        "bytes":  901,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "OK"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\prueba-70aa4e3d10e746e4b4b624d8f4e0ddc3\\ventana-ajena.out.txt",
+        "bytes":  0,
+        "passLines":  0,
+        "failLines":  0,
+        "jsonParse":  "N/A"
+    }
+]

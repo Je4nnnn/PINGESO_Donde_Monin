@@ -1,0 +1,66 @@
+﻿[
+    {
+        "source":  "Version.cs",
+        "same":  false
+    },
+    {
+        "source":  "Application\\Checkout.cs",
+        "same":  true
+    },
+    {
+        "source":  "Application\\DraftTicket.cs",
+        "same":  true
+    },
+    {
+        "source":  "Catalog\\ProductCatalog.cs",
+        "same":  true
+    },
+    {
+        "source":  "Catalog\\XlsxImport.cs",
+        "same":  true
+    },
+    {
+        "source":  "Domain\\Sale.cs",
+        "same":  true
+    },
+    {
+        "source":  "Infrastructure\\Profile.cs",
+        "same":  true
+    },
+    {
+        "source":  "Persistence\\CatalogSchema.cs",
+        "same":  true
+    },
+    {
+        "source":  "Persistence\\ProfileData.cs",
+        "same":  true
+    },
+    {
+        "source":  "Persistence\\SaleStore.cs",
+        "same":  false
+    },
+    {
+        "source":  "Persistence\\Sqlite.cs",
+        "same":  true
+    },
+    {
+        "source":  "Recovery\\SqliteBackup.cs",
+        "same":  true
+    },
+    {
+        "source":  "UI\\ImportPreviewForm.cs",
+        "same":  true
+    },
+    {
+        "source":  "UI\\ProductSearchForm.cs",
+        "same":  true
+    },
+    {
+        "source":  "UI\\ProductsForm.cs",
+        "same":  true
+    },
+    {
+        "source":  "UI\\Program.cs",
+        "same":  false
+    }
+]

@@ -1,0 +1,6 @@
+﻿627 archivos previos revisados: solo dos informes con anexos autorizados; los otros 625 intactos por SHA256.
+Dos informes anexados conservan su contenido original byte a byte: PASS.
+Nueve arboles con 350 nodos de ramas; jerarquia visual y conteo cotejados: PASS.
+9 capturas nativas, 8 comparaciones, 373 handles, 10 formularios, 363 otros controles y 1717 observaciones: comprobados.
+Sintaxis del generador final: PASS.
+No se ejecuto inspector ni se hicieron pruebas funcionales o cambios sobre Eleventa.

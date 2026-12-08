@@ -1,0 +1,3 @@
+2026-11-16T01:16:05.6290052Z stock_abrir System.UnauthorizedAccessException hresult=-2147024891
+2026-11-16T01:16:06.6288014Z ficticio System.IO.IOException hresult=-2146232800
+2026-11-16T01:16:06.8631117Z confirmar_ui System.UnauthorizedAccessException hresult=-2147024891

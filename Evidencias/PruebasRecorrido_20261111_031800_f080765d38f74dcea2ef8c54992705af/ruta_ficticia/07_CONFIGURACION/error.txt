@@ -1,0 +1,7 @@
+Inspector termino con codigo 1
+En C:\Users\Yvn\Desktop\DondeMonin_Analisis\Herramientas\InspectorEleventa\RecorridoFunciones.ps1: 55 Carácter: 25
++ ...   if($ExitCode -ne 0){throw "Inspector termino con codigo $ExitCode"}
++                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Inspector termino con codigo 1:String) [], RuntimeException
+    + FullyQualifiedErrorId : Inspector termino con codigo 1
+ 

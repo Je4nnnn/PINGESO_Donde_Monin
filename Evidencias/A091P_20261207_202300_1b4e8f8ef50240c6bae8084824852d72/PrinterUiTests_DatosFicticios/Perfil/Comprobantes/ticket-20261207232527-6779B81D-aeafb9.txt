@@ -1,0 +1,27 @@
+                  DONDE MONIN
+                  CARRO NORTE
+           NO VALIDO COMO BOLETA SII
+        *** PRUEBA IMPRESORA XP-80U ***
+================================================
+Local:                                    Perfil
+Fecha Chile:                 07-12-2026 20:25:27
+Comprobante:                           #6779B81D
+Operador:                       Prueba Impresora
+------------------------------------------------
+DETALLE                                  IMPORTE
+------------------------------------------------
+1x Producto ficticio prueba 80mm         $ 1.190
+2x Combo ficticio con tildes y N         $ 3.380
+================================================
+TOTAL CLP                                $ 4.570
+================================================
+MEDIOS DE PAGO:
+  Efectivo aplicado                      $ 2.000
+  Tarjeta Debito                         $ 1.570
+  Tarjeta Credito                        $ 1.000
+  Efectivo recibido                      $ 5.000
+  Vuelto                                 $ 3.000
+------------------------------------------------
+ID: 6779b81d-0112-445e-939e-8366bca2e577
+                 Hasta pronto!
+       SOLO LABORATORIO - SIN VALIDEZ SII

@@ -1,0 +1,1 @@
+{"Id":"c3b046d6-e9fa-4302-b97d-cf1d2f03a97a","Lines":[{"Code":"TEST-A","Name":"Producto ficticio A","Price":1190,"Quantity":1}],"Payment":{"Card":0,"Cash":1190,"Received":2000,"ShiftId":"5c98349e-7a25-4884-9cea-1ba68cdaf9d4","Transfer":0},"PaymentFingerprint":"195EFD856AC6C7E225AE19965046CB5D4B18043A9CF6CB0F0F669D1DEF3F30B9","Utc":"2026-11-16T01:02:13.3461842Z","Version":1}

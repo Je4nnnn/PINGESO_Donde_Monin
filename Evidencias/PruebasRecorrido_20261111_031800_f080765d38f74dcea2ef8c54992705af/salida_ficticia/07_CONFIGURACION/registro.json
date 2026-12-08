@@ -1,0 +1,16 @@
+{
+    "screen":  "CONFIGURACION",
+    "timestamp":  "2026-11-11T03:18:01.7191169-03:00",
+    "targetPid":  123,
+    "handle":  456,
+    "status":  "NO_VERIFICADO",
+    "reason":  "RECORRIDO_FINALIZADO_POR_OPERADOR",
+    "confirmed":  false,
+    "evidence":  null,
+    "native":  null,
+    "hash":  null,
+    "exitCode":  null,
+    "structure":  "NO_VERIFICADO",
+    "functionality":  "NO_PROBADA",
+    "logFolder":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031800_f080765d38f74dcea2ef8c54992705af\\salida_ficticia\\07_CONFIGURACION"
+}

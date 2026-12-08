@@ -1,0 +1,16 @@
+{
+    "screen":  "COMPRAS",
+    "timestamp":  "2026-11-11T03:32:57.6021896-03:00",
+    "targetPid":  20648,
+    "handle":  0,
+    "status":  "BLOQUEADO",
+    "reason":  "ACCESO_NO_SEGURO_O_RESTRINGIDO",
+    "confirmed":  false,
+    "evidence":  null,
+    "native":  null,
+    "hash":  null,
+    "exitCode":  null,
+    "structure":  "NO_VERIFICADO",
+    "functionality":  "NO_PROBADA",
+    "logFolder":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Recorrido_20261111_032327_9fe6a35601dc459688b451e2667003b4\\05_COMPRAS"
+}

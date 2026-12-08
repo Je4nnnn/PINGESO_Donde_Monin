@@ -1,0 +1,7 @@
+{
+  "name": "donde-monin-cloud-worker",
+  "version": "0.9.1",
+  "private": true,
+  "type": "module",
+  "description": "Backend serverless gratuito (Cloudflare Workers + D1) para sincronizacion diferida DONDE MONIN (ALFA 0.9.1)"
+}

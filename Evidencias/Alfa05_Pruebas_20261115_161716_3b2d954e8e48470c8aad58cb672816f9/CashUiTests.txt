@@ -1,0 +1,24 @@
+﻿PASS solo Corte nuevo habilitado en navegacion clasica
+PASS Corte incrustado sin ventanas superpuestas
+PASS apertura UI durable con fondo local y operador
+PASS Ventas accesible durante consulta Corte
+PASS consulta BUSY conserva loop y bloquea escrituras sobre estado desconocido
+PASS pago mixto UI y cambio correcto
+PASS venta UI guarda pagos atomicos y limpia pendiente
+PASS cancelar pagos no registra venta ni pierde borrador
+PASS movimientos UI concilian efectivo esperado
+PASS Corte geometria y cierre accesible 1366
+PASS Corte geometria y cierre accesible 1024
+PASS Corte geometria y cierre accesible 800
+PASS cierre en trabajador con estado explicito
+PASS F12 no registra durante escritura de cierre
+PASS cierre diferencia e historial no alteran ventas
+PASS Reportes consulta ventas y cortes del periodo
+PASS IVA conserva calculo independiente del medio de pago
+PASS navegacion reutiliza Corte
+PASS respuesta incierta congela comando y conserva journal
+PASS cierre UI conserva pendiente durable de caja
+PASS reinicio y reintento de apertura no duplican turnos ni ventas
+PASS UI sin NRE ObjectDisposed ni accesos cruzados detectados
+PASS TOTAL 22
+

@@ -1,0 +1,40 @@
+﻿PASS navegacion Reportes IVA integrada sin reemplazar Ventas Productos
+PASS Reportes modeless mantiene Ventas disponible ciclo 0
+PASS consulta inicial completa ciclo 0
+PASS UI reporte sin ventas
+PASS venta confirmada con Reportes abierto; vista anterior explicita
+PASS refresco repetido DataGridView conserva detalle
+PASS Reportes geometria 1366 ciclo 0
+PASS Reportes geometria 800 ciclo 0
+PASS cierre Reportes sin operaciones pendientes ciclo 0
+PASS Reportes modeless mantiene Ventas disponible ciclo 1
+PASS consulta inicial completa ciclo 1
+PASS refresco repetido DataGridView conserva detalle
+PASS cierre pendiente cancelado sin destruir controles ni bloquear Ventas
+PASS SQLite BUSY manejado y loop UI sigue procesando mensajes
+PASS error no deja exportar resultado obsoleto o parcial
+PASS UI recupera consulta tras error controlado
+PASS Reportes geometria 1366 ciclo 1
+PASS Reportes geometria 800 ciclo 1
+PASS cierre Reportes sin operaciones pendientes ciclo 1
+PASS Reportes modeless mantiene Ventas disponible ciclo 2
+PASS consulta inicial completa ciclo 2
+PASS refresco repetido DataGridView conserva detalle
+PASS Reportes geometria 1366 ciclo 2
+PASS Reportes geometria 800 ciclo 2
+PASS cierre Reportes sin operaciones pendientes ciclo 2
+PASS Reportes modeless mantiene Ventas disponible ciclo 3
+PASS consulta inicial completa ciclo 3
+PASS refresco repetido DataGridView conserva detalle
+PASS Reportes geometria 1366 ciclo 3
+PASS Reportes geometria 800 ciclo 3
+PASS cierre Reportes sin operaciones pendientes ciclo 3
+PASS IVA UI muestra bruto persistido
+PASS IVA UI separa estimacion de impuesto definitivo
+PASS supuestos y tratamiento pendiente visibles
+PASS cierre principal tras consultas
+PASS reapertura conserva venta y reporte IVA
+PASS regresion DataGridView sin accesos cruzados ni excepcion critica; eventos=339
+PASS error de consulta registrado localmente
+PASS TOTAL 38
+

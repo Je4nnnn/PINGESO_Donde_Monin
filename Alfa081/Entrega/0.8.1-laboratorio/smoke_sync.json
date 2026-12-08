@@ -1,0 +1,20 @@
+﻿[
+    {
+        "truck":  "FoodTruck01",
+        "window":  true,
+        "exitCode":  0,
+        "pid":  26056
+    },
+    {
+        "truck":  "FoodTruck02",
+        "window":  true,
+        "exitCode":  0,
+        "pid":  18888
+    },
+    {
+        "truck":  "FoodTruck03",
+        "window":  true,
+        "exitCode":  0,
+        "pid":  23196
+    }
+]

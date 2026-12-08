@@ -1,0 +1,42 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "63561D4D21C2A28537E74690049EB838170B2F28FDB9019A0CD92B4F6BD8A807",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa03\\Entrega\\0.3.0-laboratorio\\CatalogProfileCheck.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa03\\Entrega\\0.3.0-laboratorio\\CatalogProfileCheck.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CDD94B7D330A973C3A038705E476C5C39D4A6675620D7B2526FDF457948BBA92",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa03\\Entrega\\0.3.0-laboratorio\\CatalogTools.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa03\\Entrega\\0.3.0-laboratorio\\CatalogTools.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CC357F133652FA9095F6C260461A280B156FB053E09D7005CCE8CD220FE58DDE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa03\\Entrega\\0.3.0-laboratorio\\DondeMonin.Alfa03.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa03\\Entrega\\0.3.0-laboratorio\\DondeMonin.Alfa03.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "0D597F42E9E05613A861D47EC3F17B76FCE47510F875B65557D8A9D087EAEED6",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa03\\Entrega\\0.3.0-laboratorio\\Maintenance.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa03\\Entrega\\0.3.0-laboratorio\\Maintenance.exe.config"
+    }
+]

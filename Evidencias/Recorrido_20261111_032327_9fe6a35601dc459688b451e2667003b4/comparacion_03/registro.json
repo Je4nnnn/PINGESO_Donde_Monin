@@ -1,0 +1,15 @@
+{
+    "before":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033233_fa375c\\native.json",
+    "after":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033257_a93b3d\\native.json",
+    "status":  "COMPARADO",
+    "evidence":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_cambio_20261111_033405_efcc27.json",
+    "count":  57,
+    "added":  0,
+    "removed":  14,
+    "shown":  41,
+    "hidden":  0,
+    "enabled":  2,
+    "bounds":  0,
+    "parent":  0,
+    "class":  0
+}

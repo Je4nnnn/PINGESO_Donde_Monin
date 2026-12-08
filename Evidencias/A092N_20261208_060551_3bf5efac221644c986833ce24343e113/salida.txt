@@ -1,0 +1,15 @@
+﻿PASS sync_cloud exige HTTPS estricto para hosts remotos y bloquea http://
+PASS Bootstrap remoto contra Cloudflare Worker + D1 completado
+PASS Enrolamiento de 2 food trucks contra Worker completado
+PASS Token de dispositivo guardado cifrado con Windows DPAPI (cero texto plano en disco)
+PASS sync_cloud sube 100% del backlog offline de 2 carros al Cloudflare Worker sin pendientes
+PASS Cloudflare Worker concilia ventas vigentes (11.700), excluye anulada (5.950) y cumple sum(payments)==total
+PASS Cloudflare Worker proyecta desglose Debito (5.500), Credito (3.500) y legado (1.200)
+PASS Cloudflare Worker proyecta compras lab con signo (1.520) manteniendo SII NO DETERMINADO
+PASS Cloudflare Worker respeta frontera medianoche/fin de mes Chile (02:30Z->Oct, 03:05Z->Nov)
+PASS Tras reinicio Worker/D1 solo se sube la nueva venta offline sin duplicar historial
+PASS D1 conserva historial completo y suma exactamente la nueva venta offline
+PASS Credencial revocada deja evento en AUTH_REQUIRED sin perder venta local
+PASS Rotacion/re-enrolamiento DPAPI recupera envio pendiente sin perdida ni duplicacion
+PASS TOTAL 13
+

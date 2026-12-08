@@ -1,0 +1,9 @@
+{
+    "exitCode":  0,
+    "timestamp":  "2026-11-11T03:34:06.3778912-03:00",
+    "script":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\CompararCapturas.ps1",
+    "arguments":  {
+                      "Before":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033257_a93b3d\\native.json",
+                      "After":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033338_3c396b\\native.json"
+                  }
+}

@@ -1,0 +1,24 @@
+                  DONDE MONIN
+                  CARRO NORTE
+           NO VALIDO COMO BOLETA SII
+================================================
+Local:                                CarroNorte
+Fecha Chile:                 08-12-2026 01:26:34
+Comprobante:                           #E0DE00D8
+Operador:                               adminlab
+------------------------------------------------
+DETALLE                                  IMPORTE
+------------------------------------------------
+2x Mote con Huesillo                     $ 5.000
+================================================
+TOTAL CLP                                $ 5.000
+================================================
+MEDIOS DE PAGO:
+  Efectivo aplicado                      $ 2.000
+  Tarjeta Debito                         $ 3.000
+  Efectivo recibido                      $ 5.000
+  Vuelto                                 $ 3.000
+------------------------------------------------
+ID: e0de00d8-f62f-4aff-b79c-7aec9a2735f1
+                 Hasta pronto!
+       SOLO LABORATORIO - SIN VALIDEZ SII

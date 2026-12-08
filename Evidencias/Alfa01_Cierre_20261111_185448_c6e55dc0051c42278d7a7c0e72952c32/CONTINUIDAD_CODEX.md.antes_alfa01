@@ -1,0 +1,24 @@
+# Continuidad Codex — revisión 11/11/2026
+
+1. Leer AGENTS de raíz, CONTEXTO_COMPLETO_PROYECTO histórico y Documentacion/CONTEXTO_MAESTRO_DONDE_MONIN.md. Después MATRIZ_DECISIONES, ESTADO_PROTOTIPO y este informe. La raíz copiada es la raíz de trabajo; no usar rutas del Lenovo como configuración.
+2. Fuentes A/B recuperadas. A está en escritorio real y su hash consta en `Evidencias/Consolidacion_20261111_020045/fuentes_externas.json`. Lecturas adicionales solo de documentos del producto PINGESO; MODULO y bases/secretos excluidos. No dar por auditado el código Go.
+3. No rehacer la investigación: los documentos de mapa/módulos distinguen inventario documental de observación. No hay módulos de negocio locales verificados. Eleventa registro 5.50.05.2517 / archivo 5.50.5.25; Lenovo histórico 5.00.29.1881 / 5.0.29.18. PID/handle son efímeros.
+4. Pruebas actuales en `Evidencias/Consolidacion_20261111_020045/Verificacion`; Probar=0, GUI=0, 19 aserciones PASS y 3 botones/UIA propia. Fuentes del POS originales intactas. Apariencia/cobro modal/periféricos pendientes. No repetir tests por rutina si no cambia código o entorno relevante.
+5. Herramientas/InspectorEleventa/Continuidad contiene copia fiel de consulta nativa original y scripts; compilada con Framework existente. Consultas E en Evidencias/Continuidad_20261111: 020100-88fa0c2e y 020109-5cb2f588. Default, inspector Medium, Eleventa High; árbol Window/TitleBar solamente. No atribuirlo ahora al escritorio aislado del Lenovo. No elevar ni reiniciar Eleventa para probar otra hipótesis.
+6. No se efectuó escritura Eleventa: catálogo real declarado, sin entorno/restore certificado. PruebasEleventa lista precondiciones y casos NO VERIFICADOS. Obtener entorno ficticio por procedimiento autorizado antes de ensayar operaciones; no copiar bases comerciales.
+7. WinForms es demo en memoria; Go es antecedente distinto con persistencia documentada, no offline independiente comprobado. Mantener ambos. Propuesta técnica local SQLite/outbox/API/PostgreSQL/panel web sin implementar; selección de proveedor/licencia/compatibilidad aún pendiente.
+8. Resolver con cliente reserva/reportes/pack/negativos/turnos/permisos; con equipo semestre y primer incremento. BACKLOG_DESARROLLO ordena acciones, sin compromisos inventados. No instalar, conectar o desplegar sin autorización expresa.
+9. Preservar ESTADO_DESARROLLO.md y AGENTS raíz: la actualización de estado está en Documentacion/ESTADO_DESARROLLO.md. Esta revisión no altera reglas permanentes. Documentos nuevos se generan con script que rehúsa sobrescribir. Para otra revisión usar carpeta/nombres nuevos; no volver a ejecutarlo sobre estos destinos.
+
+IVA demo por venta difiere del redondeo por línea documentado en Go; no resolver copiando fórmula. Reserva, contenido e impuesto final son conceptos distintos. No existe aceptación tributaria o comercial. Logs técnicos y fuentes externas son privados para trabajo local; revisar antes de compartir.
+
+
+## Anexo final de analisis estructural — 2026-11-11T03:44:13.6966775-03:00
+
+Actualiza afirmaciones historicas de falta de cobertura sin borrar sus resultados. Recorrido mas reciente: C:\Users\Yvn\Desktop\DondeMonin_Analisis\Evidencias\Recorrido_20261111_032327_9fe6a35601dc459688b451e2667003b4\manifiesto.json. Seis de siete modulos nuevos TECNICO_OK; COMPRAS BLOQUEADO, sin omitidos/fallidos. Sumados F1/F3/F4: nueve de diez modulos con captura nativa valida; semantica funcional no probada.
+
+Conteos: 373 HWND distintos contando principal; 10 formularios (TfrmPrin + 9 ramas, incluida TdlgConfig), 363 controles de otras clases; 1717 observaciones contando repeticiones. PID 20648, sesion Windows 1, TfrmPrin 1378186 y ruta permitida coinciden; son metadatos historicos, no configuracion ni garantia de continuidad. Se cotejaron hashes y ocho comparaciones; solo se genero la faltante F4→REPORTES con comparador existente. Sin nuevas inspecciones o acciones sobre Eleventa.
+
+Leer ahora INFORME_ESTRUCTURAL_CONSOLIDADO.md, MAPA_GENERAL_ELEVENTA.md, COBERTURA_INSPECCION.md, anexo de MATRIZ_ELEVENTA_DONDE_MONIN.md y PLAN_PRUEBAS_FUNCIONALES.md. Evidencia de consolidacion: C:\Users\Yvn\Desktop\DondeMonin_Analisis\Evidencias\ConsolidacionEstructural_20261111_034407_fc540bf392854648b38a5f6a9a2e5620. El contexto externo A se leyo y su hash coincide con el registro original. No es acta de aceptacion.
+
+Siguiente etapa: acordar alcance minimo con Marco, medida IVA/reserva/reporte, packs/negativos/permisos, operacion de tres puntos y criterios de aceptacion; autorizar y acreditar laboratorio ficticio independiente antes de EL10–EL18/PF01–PF15. No ejecutar plan aun, copiar bases comerciales, instalar o cambiar configuracion. No desarrollar el POS definitivo todavia. Se puede continuar especificacion propia sin replicar modulos excluidos. WinForms y antecedente Go se conservan separados; arquitectura offline/sync/Mac sigue propuesta sin implementar.

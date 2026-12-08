@@ -1,0 +1,1 @@
+Write-Error 'ERROR_FICTICIO_SIN_ELEVENTA'; exit 7

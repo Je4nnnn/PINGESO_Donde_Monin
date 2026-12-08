@@ -1,0 +1,17 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A0B8E9064FBDB5AAC00749DBB0829182A4711C63A8DB28F8FF835484D2EC2D72",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\REQUISITOS_LOCALES_REVISION_20261117.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "066C3F6A19EFA83001FAEDD7195A51292B68A8D305B1822395AE36D91F725373",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ALFA083_GUIA_VALIDACION_MANUAL_REVISION_20261117.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1340F7C3C1EAFFABCA6A3ADA94AC6AC6901E265889B33A7E24A523330A46EEDC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\CONTINUIDAD_ALFA083_ANEXO_REQUISITOS_20261117.md"
+    }
+]

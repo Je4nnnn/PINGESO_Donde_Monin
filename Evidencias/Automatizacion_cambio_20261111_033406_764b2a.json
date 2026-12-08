@@ -1,0 +1,619 @@
+﻿{
+    "timestamp":  "2026-11-11T03:34:06.3464396-03:00",
+    "before":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033257_a93b3d\\native.json",
+    "after":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033338_3c396b\\native.json",
+    "selectedStateBefore":  {
+                                "handle":  1378186,
+                                "parent":  2230040,
+                                "visible":  true,
+                                "enabled":  true,
+                                "minimized":  false,
+                                "maximized":  true,
+                                "class":  "TfrmPrin",
+                                "bounds":  [
+                                               0,
+                                               0,
+                                               1920,
+                                               1080
+                                           ],
+                                "title":  "[omitido: puede contener informacion privada]"
+                            },
+    "selectedStateAfter":  {
+                               "handle":  1378186,
+                               "parent":  2230040,
+                               "visible":  true,
+                               "enabled":  true,
+                               "minimized":  false,
+                               "maximized":  true,
+                               "class":  "TfrmPrin",
+                               "bounds":  [
+                                              0,
+                                              0,
+                                              1920,
+                                              1080
+                                          ],
+                               "title":  "[omitido: puede contener informacion privada]"
+                           },
+    "changes":  [
+                    {
+                        "handle":  "199306",
+                        "change":  "changed",
+                        "class":  "TGPanel",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "526462",
+                        "change":  "changed",
+                        "class":  "TdxButton",
+                        "fields":  [
+                                       "enabled"
+                                   ]
+                    },
+                    {
+                        "handle":  "330406",
+                        "change":  "changed",
+                        "class":  "TFlatPanel",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "264766",
+                        "change":  "changed",
+                        "class":  "TdxButton",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "199270",
+                        "change":  "changed",
+                        "class":  "TFlatComboBox",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "199324",
+                        "change":  "changed",
+                        "class":  "TFlatGroupBox",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "264730",
+                        "change":  "changed",
+                        "class":  "TRzFlowPanel",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "1313236",
+                        "change":  "changed",
+                        "class":  "Edit",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "461358",
+                        "change":  "changed",
+                        "class":  "TFlatEdit",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "657950",
+                        "change":  "changed",
+                        "class":  "TFlatEdit",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "525962",
+                        "change":  "changed",
+                        "class":  "TPageControl",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "199302",
+                        "change":  "changed",
+                        "class":  "TFlatPanel",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "394954",
+                        "change":  "changed",
+                        "class":  "TFlatEdit",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "329136",
+                        "change":  "changed",
+                        "class":  "TFlatEdit",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "199340",
+                        "change":  "changed",
+                        "class":  "TdxButton",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "133760",
+                        "change":  "changed",
+                        "class":  "TGPanel",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "198330",
+                        "change":  "changed",
+                        "class":  "TdxButton",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "592314",
+                        "change":  "changed",
+                        "class":  "TTabSheet",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "133738",
+                        "change":  "changed",
+                        "class":  "TdxButton",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "133754",
+                        "change":  "changed",
+                        "class":  "TGPanel",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "133764",
+                        "change":  "changed",
+                        "class":  "TVirtualStringTree",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "395820",
+                        "change":  "changed",
+                        "class":  "TfrmClientesNuevo",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "461286",
+                        "change":  "changed",
+                        "class":  "Edit",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "527098",
+                        "change":  "changed",
+                        "class":  "TFlatComboBox",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "198328",
+                        "change":  "changed",
+                        "class":  "TFlatPanel",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "330296",
+                        "change":  "changed",
+                        "class":  "TFlatEdit",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "395868",
+                        "change":  "changed",
+                        "class":  "TFlatCheckBox",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "722996",
+                        "change":  "changed",
+                        "class":  "TdxButton",
+                        "fields":  [
+                                       "enabled"
+                                   ]
+                    },
+                    {
+                        "handle":  "330304",
+                        "change":  "changed",
+                        "class":  "TGPanel",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "133772",
+                        "change":  "changed",
+                        "class":  "TGPanel",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "854392",
+                        "change":  "changed",
+                        "class":  "TFlatPanel",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "2296042",
+                        "change":  "changed",
+                        "class":  "TdxButton",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "461194",
+                        "change":  "changed",
+                        "class":  "TFlatEdit",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "2688994",
+                        "change":  "changed",
+                        "class":  "TAdvScrollBox",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "133746",
+                        "change":  "changed",
+                        "class":  "TdxButton",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "133762",
+                        "change":  "changed",
+                        "class":  "TGPanel",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "199222",
+                        "change":  "changed",
+                        "class":  "TFlatPanel",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "133736",
+                        "change":  "changed",
+                        "class":  "TFlatPanel",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "329138",
+                        "change":  "changed",
+                        "class":  "TFlatEdit",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "394924",
+                        "change":  "changed",
+                        "class":  "TFlatComboBox",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "199362",
+                        "change":  "changed",
+                        "class":  "TFlatEdit",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "199304",
+                        "change":  "changed",
+                        "class":  "TFlatEdit",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "395836",
+                        "change":  "changed",
+                        "class":  "TFlatMemo",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    },
+                    {
+                        "handle":  "2558390",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "1575626",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "920098",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "394076",
+                        "change":  "added",
+                        "class":  "TComboBox"
+                    },
+                    {
+                        "handle":  "525570",
+                        "change":  "added",
+                        "class":  "TRzCheckList"
+                    },
+                    {
+                        "handle":  "590694",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "1837564",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "2034372",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "1313258",
+                        "change":  "added",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "854444",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "526886",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "2034410",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "723366",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "592264",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "657828",
+                        "change":  "added",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "2426776",
+                        "change":  "added",
+                        "class":  "TPanel"
+                    },
+                    {
+                        "handle":  "3475162",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "1771306",
+                        "change":  "added",
+                        "class":  "TfrxPreviewWorkspace"
+                    },
+                    {
+                        "handle":  "854456",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "2032228",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "3736996",
+                        "change":  "added",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "459476",
+                        "change":  "added",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "789256",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "1509750",
+                        "change":  "added",
+                        "class":  "TfrmFacturacion"
+                    },
+                    {
+                        "handle":  "1312548",
+                        "change":  "added",
+                        "class":  "TComboBox"
+                    },
+                    {
+                        "handle":  "1245272",
+                        "change":  "added",
+                        "class":  "TFourthHintPanel"
+                    },
+                    {
+                        "handle":  "985318",
+                        "change":  "added",
+                        "class":  "TfrxPreview"
+                    },
+                    {
+                        "handle":  "1509546",
+                        "change":  "added",
+                        "class":  "TComboBox"
+                    },
+                    {
+                        "handle":  "723358",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "3605630",
+                        "change":  "added",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "526868",
+                        "change":  "added",
+                        "class":  "TVirtualStringTree"
+                    },
+                    {
+                        "handle":  "1967152",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "1510270",
+                        "change":  "added",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "1313090",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "919976",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "5571168",
+                        "change":  "added",
+                        "class":  "TPageControl"
+                    },
+                    {
+                        "handle":  "1313298",
+                        "change":  "added",
+                        "class":  "TTabSheet"
+                    },
+                    {
+                        "handle":  "2163822",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "2033472",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "1968838",
+                        "change":  "added",
+                        "class":  "TTabSheet"
+                    },
+                    {
+                        "handle":  "1575364",
+                        "change":  "added",
+                        "class":  "TComboBox"
+                    },
+                    {
+                        "handle":  "592268",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "592386",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "5242954",
+                        "change":  "added",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "592290",
+                        "change":  "added",
+                        "class":  "TPanel"
+                    },
+                    {
+                        "handle":  "1704804",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "1116172",
+                        "change":  "added",
+                        "class":  "TGPanel"
+                    }
+                ],
+    "scope":  "Geometria y estructura; no detecta texto/pixeles. Handles reutilizables; comparar sesiones continuas."
+}

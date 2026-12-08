@@ -1,0 +1,23 @@
+﻿PASS inventario integrado distingue no inicializado de cero
+PASS consulta inventario BUSY mantiene UI y Ventas accesibles
+PASS error de consulta no habilita escritura sobre estado desconocido
+PASS vinculacion explicita local durable
+PASS carga por producto y seguimiento opcional
+PASS jornada UI confirma venta pago y descuento solo de producto seguido
+PASS entrada salida ajuste UI con motivo
+PASS alerta stock bajo y filtro
+PASS salida rechazada mantiene pendiente sin disminuir
+PASS cancelacion auditada libera comando sin efecto
+PASS inventario geometria 1366
+PASS inventario geometria 1024
+PASS inventario geometria 800
+PASS reportes conserva venta con inventario
+PASS IVA conserva snapshots tras descuento de stock
+PASS jornada completa cierra caja sin modificar stock
+PASS respuesta incierta guarda movimiento y pendiente
+PASS reabrir y reintentar no duplica stock
+PASS pendiente stock ilegible se maneja sin cierre no controlado
+PASS stock pendiente ilegible bloquea venta nueva sin alterar registros
+PASS UI inventario sin excepcion critica ni acceso cruzado detectado
+PASS TOTAL 21
+

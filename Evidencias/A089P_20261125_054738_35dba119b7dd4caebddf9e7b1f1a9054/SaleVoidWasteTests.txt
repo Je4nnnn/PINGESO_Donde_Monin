@@ -1,0 +1,31 @@
+﻿PASS Merma rechaza cantidad positiva
+PASS Merma exige motivo obligatorio
+PASS Merma descuenta existencias correctamente (20 - 3 = 17)
+PASS Kardex distingue movimiento WASTE de OUT/SALE
+PASS Merma respeta politica REJECT ante insuficiencia
+PASS Venta descuenta stock (17 - 2 = 15)
+PASS Anulacion rechaza motivo demasiado corto
+PASS Anulacion en turno abierto restaura stock y compensa efectivo en caja
+PASS Movimiento compensatorio VOID_RETURN restaura exactamente +2 unidades
+PASS Turno abierto compensa devolucion de efectivo (esperado vuelve a 10000)
+PASS Venta original y su huella permanecen inmutables en SQLite
+PASS Reintento de anulacion con mismo UUID es idempotente sin duplicar stock ni caja
+PASS Mismo UUID de anulacion con otro motivo es rechazado
+PASS No permite anular dos veces la misma venta
+PASS Efectivo esperado concilia fondo + venta vigente + compensacion anulacion
+PASS Corte de turno con venta anulada concilia con diferencia 0
+PASS Anular venta de turno cerrado no altera corte historico y registra ajuste manual
+PASS Stock restaurado tras anular venta de turno cerrado
+PASS Corte cerrado permanece inmutable tras anulacion posterior
+PASS Reportes excluye 2 ventas anuladas del total/IVA y las reporta por separado
+PASS Advertencia IVA informa ventas anuladas excluidas
+PASS CSV registra cantidad y monto bruto de ventas anuladas
+PASS Trigger impide borrar anulaciones
+PASS Trigger impide modificar anulaciones
+PASS Fallo en outbox revierte atomicamente anulacion, stock y caja
+PASS Tras rollback de outbox sale3 sigue vigente y stock sin devolver
+PASS RBAC: OPERATOR no puede anular ventas
+PASS RBAC: ADMIN anula venta sin turno con trazabilidad
+PASS Reinicio conserva integridad completa, 3 SALE_VOIDED, 3 VOID_RETURN y 1 WASTE
+PASS TOTAL 29
+

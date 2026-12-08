@@ -1,0 +1,42 @@
+﻿Traceback (most recent call last):
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa083\Integracion\test_sync081.py", line 234, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa083\Integracion\test_sync081.py", line 127, in main
+    with ThreadPoolExecutor(max_workers=8) as pool: check(all(pool.map(task,range(32))),'32 consultas y duplicados concurrentes consistentes')
+                                                          ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\_base.py", line 639, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\_base.py", line 311, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:\Python314\Lib\concurrent\futures\_base.py", line 450, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Python314\Lib\concurrent\futures\_base.py", line 395, in __get_result
+    raise self._exception
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Python314\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa083\Integracion\test_sync081.py", line 125, in task
+    if n%2: return lab.request(base,'/api/event',keys['FoodTruck01'],event)['receipt']==receipt['receipt']
+                   ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa083\Integracion\lab.py", line 304, in request
+    with build_opener(ProxyHandler({}),NoRedirect()).open(req,timeout=3) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 493, in open
+    response = meth(req, response)
+  File "C:\Python314\Lib\urllib\request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Python314\Lib\urllib\request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 503: Service Unavailable
+

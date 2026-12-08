@@ -1,0 +1,5 @@
+﻿{
+    "state":  "NO_VERIFICADO",
+    "query":  "*[System[(EventID=1000)] and EventData[Data[@Name=\u0027AppName\u0027]=\u0027SalesUiTests.exe\u0027 or Data[@Name=\u0027AppName\u0027]=\u0027ManagedObservation.exe\u0027 or Data[@Name=\u0027AppName\u0027]=\u0027ManagedObservation_r2.exe\u0027 or Data[@Name=\u0027AppName\u0027]=\u0027DondeMonin.Alfa03.exe\u0027]]",
+    "reason":  "No se encontraron eventos que coincidan con los criterios de selección especificados."
+}

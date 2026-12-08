@@ -1,0 +1,11 @@
+﻿Traceback (most recent call last):
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa089\Integracion\test_purchases_card_sync.py", line 166, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa089\Integracion\test_purchases_card_sync.py", line 125, in main
+    check(rejected_split, 'Contrato rechaza SALE_CONFIRMED con debit+credit != card (HTTP 400)')
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa089\Integracion\test_purchases_card_sync.py", line 34, in check
+    raise AssertionError(name)
+AssertionError: Contrato rechaza SALE_CONFIRMED con debit+credit != card (HTTP 400)
+

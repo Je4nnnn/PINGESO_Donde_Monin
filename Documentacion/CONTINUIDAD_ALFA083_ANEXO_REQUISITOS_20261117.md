@@ -1,0 +1,11 @@
+# Continuidad: revisión documental posterior a ALFA 0.8.3
+
+17/11/2026. El equipo confirmó dos food trucks operativos actuales y un tercero de expansión futura. Se mantienen los tres fixtures de los laboratorios. El requisito vigente es cardinalidad variable, panel de locales registrados y estados de actividad separados de sincronización. Leer `REQUISITOS_LOCALES_REVISION_20261117.md`: actualiza requisitos/decisiones sin sobrescribir documentos históricos.
+
+Alcance de esta revisión exclusivamente documental. Se revisaron AGENTS, contexto, continuidad/README/manual083, requisitos y código pertinente. Se añadieron el anexo de requisitos, `ALFA083_GUIA_VALIDACION_MANUAL_REVISION_20261117.md` y esta continuidad. No hay nueva fase, versión, compilación, pruebas funcionales ejecutadas, cambios de código, altas de locales ni operaciones sobre laboratorios. Git083 conserva su snapshot de entrega, sin nuevo commit ni remotos; no se ejecutó GuardarVersionLocal porque copiaría/revisionaría el snapshot anterior.
+
+Brecha comprobada por lectura: LABELS/API/selector/ValidateSet fijan tres identidades, y el cálculo de completitud general exige tres. La credencial activa no representa actividad del establecimiento. No afirmar soporte efectivo de dos registrados ni alta de un cuarto. No quitar FoodTruck03 para probarlo. El diseño variable está documentado para una implementación posterior autorizada; políticas de históricos/inactivos y permisos necesitan validación con Don Marco.
+
+La guía permite preparar una futura sesión con scripts existentes que crean un laboratorio nuevo. Ninguno se ejecutó aquí. Incluye IVA diario/mensual, desconocidas15000/hipótesis2395, comprensión, reserva versus impuesto definitivo, venta offline, recepción y refresco manual/automático, reinicio y CSV. Los escenarios de dos registrados y altas están explícitamente NO IMPLEMENTADO, no PASS. Brave físico y Mac continúan NO VERIFICADOS. No reutilizar los laboratorios históricos nombrados en continuidad anterior para esta validación.
+
+Comprobación de conservación y revisión: `Evidencias/RevisionRequisitos083_a4c472af124449ab92a4cf8a4694b559`. Los resultados PASS de entrega083 permanecen históricos; esta revisión no los repite ni agrega resultados manuales inventados. No producción, datos reales, Eleventa, contratación ni internet de despliegue.

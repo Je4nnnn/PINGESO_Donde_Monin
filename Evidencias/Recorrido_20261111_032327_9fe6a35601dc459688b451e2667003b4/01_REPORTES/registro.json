@@ -1,0 +1,16 @@
+{
+    "screen":  "REPORTES",
+    "timestamp":  "2026-11-11T03:27:50.8463820-03:00",
+    "targetPid":  20648,
+    "handle":  1378186,
+    "status":  "TECNICO_OK",
+    "reason":  "MODULO_DECLARADO; ASOCIACION_FUNCIONAL_NO_VERIFICADA",
+    "confirmed":  true,
+    "evidence":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_032913_861085",
+    "native":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_032913_861085\\native.json",
+    "hash":  "F0AFA3BE1B24FEBC50B594D7376F86F3D1B6AE2AC3AE950714B53A14F99E34F2",
+    "exitCode":  0,
+    "structure":  "ESTRUCTURA_REGISTRADA",
+    "functionality":  "NO_PROBADA",
+    "logFolder":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Recorrido_20261111_032327_9fe6a35601dc459688b451e2667003b4\\01_REPORTES"
+}

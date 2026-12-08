@@ -1,0 +1,16 @@
+{
+    "screen":  "F2_CREDITOS",
+    "timestamp":  "2026-11-11T03:30:59.7543117-03:00",
+    "targetPid":  20648,
+    "handle":  1378186,
+    "status":  "TECNICO_OK",
+    "reason":  "MODULO_DECLARADO; ASOCIACION_FUNCIONAL_NO_VERIFICADA",
+    "confirmed":  true,
+    "evidence":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033233_fa375c",
+    "native":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033233_fa375c\\native.json",
+    "hash":  "09753F16FE38D13469B5985D37D8738EC50CDA0ABCE1D76A32687D4FE40AE405",
+    "exitCode":  0,
+    "structure":  "ESTRUCTURA_REGISTRADA",
+    "functionality":  "NO_PROBADA",
+    "logFolder":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Recorrido_20261111_032327_9fe6a35601dc459688b451e2667003b4\\03_F2_CREDITOS"
+}

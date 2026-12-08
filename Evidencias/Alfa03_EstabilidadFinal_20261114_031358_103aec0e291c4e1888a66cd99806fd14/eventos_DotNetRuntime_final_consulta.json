@@ -1,0 +1,14 @@
+﻿{
+    "state":  "NO_VERIFICADO",
+    "reason":  "No se encontraron eventos que coincidan con los criterios de selección especificados.",
+    "processIds":  [
+                       "19828",
+                       "8804",
+                       "18824",
+                       "21856",
+                       "21544",
+                       "19824",
+                       "6084",
+                       "23004"
+                   ]
+}

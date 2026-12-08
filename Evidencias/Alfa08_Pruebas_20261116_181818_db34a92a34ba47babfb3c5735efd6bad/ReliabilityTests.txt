@@ -1,0 +1,88 @@
+﻿PASS ejecucion x86
+PASS codigo vacio
+PASS nombre vacio
+PASS precio cero
+PASS precio sobre limite
+PASS producto nulo
+PASS cantidad cero
+PASS cantidad negativa
+PASS cantidad sobre limite
+PASS carrito vacio
+PASS UUID vacio
+PASS fecha no UTC
+PASS limite lineas
+PASS limite monetario agregado
+PASS total exacto entero 4760
+PASS cantidad maxima exacta
+PASS snapshot inmutable
+PASS fingerprint estable
+PASS catalogo exclusivamente ficticio
+PASS pragmas durables comprobados
+PASS recibo despues de commit
+PASS encabezado y lineas persistidos
+PASS reintento no duplica
+PASS misma clave distinto payload rechazado
+PASS reapertura conserva snapshot
+PASS precio historico independiente del catalogo
+PASS consulta recuperada desde base
+PASS fallo parcial no devuelve confirmacion
+PASS rollback no deja venta parcial
+PASS solicitud pendiente durable antes de transaccion
+PASS reinicio conserva UUID
+PASS reintento confirma exactamente una
+PASS pendiente archivada despues de commit
+PASS respuesta perdida no declara exito en pantalla
+PASS commit permanece aunque falte respuesta
+PASS reconciliacion recupera sin duplicar
+PASS identidad recuperada estable
+PASS ocho escritores misma clave no duplican
+PASS solo un escritor registra primera vez
+PASS bloqueo no devuelve recibo
+PASS timeout acotado y solicitud preservada
+PASS base solo lectura no confirma
+PASS solo lectura conserva pendiente y no vende
+PASS segunda instancia del perfil rechazada
+PASS base ausente de perfil previo no se regenera
+PASS ausencia de base preservada sin vaciar historial
+PASS solicitud corrupta bloquea recuperacion sin descartarla
+PASS logger fallido no oculta fallo de almacenamiento
+PASS fallo de logger no deja venta
+PASS fallo de log se informa sin lanzar
+PASS SQLITE_FULL real provocado en base limitada
+PASS SQLITE_FULL no inventa ventas y conserva integridad
+PASS SQLITE_FULL en confirmacion no devuelve recibo ni deja venta parcial
+PASS base corrupta no se regenera
+PASS bytes corruptos preservados
+PASS base ajena rechazada sin migracion silenciosa
+PASS version desconocida rechazada
+PASS backup consistente y restauracion conserva IDs y snapshots
+PASS restauracion no reemplaza activo
+PASS restore no sobrescribe base existente
+PASS respaldo sin manifiesto rechazado
+PASS proceso propio termina abruptamente en after-header
+PASS solicitud recuperable tras after-header
+PASS atomicidad tras reinicio after-header
+PASS otro proceso reconcilia sin duplicar after-header
+PASS integridad tras recuperacion after-header
+PASS proceso propio termina abruptamente en before-commit
+PASS solicitud recuperable tras before-commit
+PASS atomicidad tras reinicio before-commit
+PASS otro proceso reconcilia sin duplicar before-commit
+PASS integridad tras recuperacion before-commit
+PASS proceso propio termina abruptamente en after-commit
+PASS solicitud recuperable tras after-commit
+PASS atomicidad tras reinicio after-commit
+PASS otro proceso reconcilia sin duplicar after-commit
+PASS integridad tras recuperacion after-commit
+PASS 100 ventas ficticias y diez reaperturas concilian
+METRICA_PC_ACTUAL_100_COMMIT_MS=1650 P95_MS=13 MAX_MS=352
+PASS formulario propio inicializa sin apertura comercial
+PASS GUI propia agrega linea ficticia
+PASS GUI bloquea doble confirmacion y edicion durante guardado
+PASS hilo GUI procesa mensajes mientras SQLite espera
+PASS GUI no vacia ni declara guardado ante fallo
+PASS GUI confirma despues de commit y reintenta mismo UUID
+METRICA_PC_ACTUAL_FORM_INIT_MS=377 WORKING_SET=50614272
+NO_ES_BENCHMARK_LENOVO_NI_PRUEBA_VISUAL
+PASS TOTAL 83
+

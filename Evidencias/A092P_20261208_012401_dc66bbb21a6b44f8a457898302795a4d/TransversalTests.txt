@@ -1,0 +1,18 @@
+﻿PASS CashPlan 6-arg calcula Card=Debit+Credit y vuelto sobre efectivo
+PASS CashPlan 5-arg conserva compatibilidad sin desglose
+PASS CashService agrega Debit, Credit y Card total en turno abierto
+PASS Triggers SQLite impiden UPDATE/DELETE en cash_card_breakdown
+PASS CashPlan rechaza debit/credit negativos
+PASS Desglose Debito/Credito persiste tras cierre y reapertura
+PASS CashForm muestra desglose Debito/Credito en UI
+PASS PaymentForm habilita confirmar cuando suma de medios coincide con total
+PASS PaymentForm genera CashPlan exacto con Debito y Credito separados
+PASS Frontera medianoche/fin de mes Chile clasifica 02:30Z en octubre y 03:05Z en noviembre
+PASS ShareableReport genera archivo HTML local
+PASS HTML incluye resumen ejecutivo, cortes Debito/Credito, anuladas, compras y NO DETERMINADO
+PASS ShareableReport escapa payloads XSS/HTML en productos, proveedores y motivos
+PASS ShareableReport rechaza sobrescribir archivo HTML existente
+PASS ReportsForm expone y habilita boton Exportar HTML
+PASS Sin accesos cruzados, NullReference u objetos desechados
+PASS TOTAL 16
+

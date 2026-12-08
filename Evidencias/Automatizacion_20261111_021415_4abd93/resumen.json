@@ -1,0 +1,43 @@
+﻿{
+    "timestamp":  "2026-11-11T02:14:16.8557032-03:00",
+    "screenDeclaredByOperator":  "SIN_CONTEXTO",
+    "targetPid":  20648,
+    "selectedHandle":  2230040,
+    "results":  [
+                    {
+                        "mode":  "native",
+                        "exitCode":  0,
+                        "timeout":  false,
+                        "elapsedMs":  326,
+                        "jsonPresent":  true
+                    },
+                    {
+                        "mode":  "raw",
+                        "exitCode":  0,
+                        "timeout":  false,
+                        "elapsedMs":  281,
+                        "jsonPresent":  true
+                    },
+                    {
+                        "mode":  "control",
+                        "exitCode":  0,
+                        "timeout":  false,
+                        "elapsedMs":  263,
+                        "jsonPresent":  true
+                    },
+                    {
+                        "mode":  "content",
+                        "exitCode":  0,
+                        "timeout":  false,
+                        "elapsedMs":  235,
+                        "jsonPresent":  true
+                    },
+                    {
+                        "mode":  "msaa",
+                        "exitCode":  0,
+                        "timeout":  false,
+                        "elapsedMs":  157,
+                        "jsonPresent":  true
+                    }
+                ]
+}

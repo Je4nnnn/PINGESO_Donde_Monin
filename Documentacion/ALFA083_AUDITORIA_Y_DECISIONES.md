@@ -1,0 +1,13 @@
+# ALFA 0.8.3 — auditoría y decisiones previas
+
+17/11/2026. Continuación aislada de0.8.2. Dependencias existentes: C#WinForms/x86, Framework4.8.1, winsqlite3, Python estándar para central HTTP loopback y Node solo para verificar JS. No instalaciones ni exposición remota.
+
+Se leyeron AGENTS, contexto/continuidades, README e informe0.8.2 y código de Reportes/TaxSnapshot/WinForms/API/proyecciones. SalesReports.Query valida snapshots, agrega por venta/grupo de tasa con AwayFromZero y separa afecta/exenta/desconocida. Precio/caja/inventario/UUID no deben cambiar. ReportsForm carga asíncronamente pero conserva instancias sin refrescar siempre al volver. El panel ofrece totales acumulados, sin selección mensual ni refresco periódico. No existen compras acreditadas, documentos tributarios ni régimen verificado.
+
+Riesgos: confundir subtotal conocido con obligación real; sumar hipótesis a impuesto conocido; reclasificar historia importada; reconocer compras sin respaldo; lectores concurrentes/actualización fuera del hilo UI; diferencias de fecha Chile; duplicar consultas; arranque o cobro bloqueados; mostrar consolidación completa con locales antiguos/desconectados. Preservar snapshots y pruebas anteriores, añadir semántica explícita y consultas acotadas.
+
+Decisiones: crear Alfa083 sin copiar bases. Mantener cálculo histórico y añadir NO_AFECTA solo como clasificación explícita de ventas nuevas, diferenciada de exenta. Configuración de clasificación futura y régimen declarado auditadas, sin modificar sale_tax previo. No habilitar estimaciones aplicables a contribuyente real: falta respaldo de compras, remanentes/ajustes, régimen y revisión documental. Añadir selectores y exportación del resumen, reflejando el alcance real.
+
+Compras: separar implementación persistente como siguiente incremento, autorizado como alternativa por el encargo. Introducirla ahora junto con aprobación documental/crédito y sincronización implicaría riesgo de simular validación inexistente.0.8.3 mostrará compras no informadas, crédito no determinado y pago no determinado. Se entrega contrato/diseño y pruebas del evaluador conservador de compras no validadas, sin crear facturas ni crédito. Esta decisión no bloquea la mejora visual.
+
+Fuentes oficiales consultadas: SII tasa general19% (FAQ001.130.0572, actualizada10/06/2025); requisitos de crédito fiscal (FAQ001.130.0622); proporcionalidad en destinos exentos/gravados (FAQ001.130.0667); formato F29 para aproximación al entero. La regla histórica por venta se conserva como estimación de laboratorio, no se presenta como determinación completa del F29. Informe tributario ampliará fuentes/alcance.

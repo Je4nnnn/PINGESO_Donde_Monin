@@ -1,0 +1,15 @@
+﻿{
+    "timestamp":  "2026-11-11T03:01:47.0136077-03:00",
+    "screenDeclaredByOperator":  "F4_INVENTARIO",
+    "targetPid":  20648,
+    "selectedHandle":  1378186,
+    "results":  [
+                    {
+                        "mode":  "native",
+                        "exitCode":  0,
+                        "timeout":  false,
+                        "elapsedMs":  148,
+                        "jsonPresent":  true
+                    }
+                ]
+}

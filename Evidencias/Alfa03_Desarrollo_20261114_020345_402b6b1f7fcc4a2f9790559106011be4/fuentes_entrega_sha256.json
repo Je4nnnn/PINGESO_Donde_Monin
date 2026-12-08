@@ -1,0 +1,178 @@
+﻿[
+    {
+        "path":  "App.config",
+        "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "IniciarCatalogoMarco.cmd",
+        "sha256":  "0CB9460CF89FCD359B0A178DCEF010C18F95B415ABA86C6CB4C7D930F101E88E"
+    },
+    {
+        "path":  "IniciarLaboratorio.cmd",
+        "sha256":  "AA6FCECE1118C0A4D5ED9C0CFE50B69D97F77BE86AAA9B9246006CDD95DE334E"
+    },
+    {
+        "path":  "README.md",
+        "sha256":  "C57FD84CA306F6C9C35087C17C29CA4A5759129DFA6990D525F5B23F8E8A52F1"
+    },
+    {
+        "path":  "Documentacion\\ALFA03_CAMBIOS_Y_MIGRACIONES.md",
+        "sha256":  "819ACEF234E77F38C8ED6E1C4B91771C4688D758E6E9E960884F86DFD8F80E06"
+    },
+    {
+        "path":  "Documentacion\\ALFA03_CATALOGO_ANALISIS.md",
+        "sha256":  "CCC102F4707EE19F31675B0F0B7C362E7DA0F80E3E7E15B85746252DDFFB212E"
+    },
+    {
+        "path":  "Documentacion\\ALFA03_DECISIONES_PENDIENTES.md",
+        "sha256":  "EC12E7BE14380A3E238E414E2EA68AB127E40649F3464D60142D91D4291D123A"
+    },
+    {
+        "path":  "Documentacion\\ALFA03_GUIA_IMPORTACION.md",
+        "sha256":  "6FABF86B2D9AF99D0163C1EE03376D1AFF97BCD9DE00256B8B1C1CD2426C2DA7"
+    },
+    {
+        "path":  "Documentacion\\ALFA03_IMPORTACION_RESULTADOS.md",
+        "sha256":  "2EA48FDE9E6B981A8907507C1030A14505F639E7FADFE50E01FECE8FCEE4A771"
+    },
+    {
+        "path":  "Documentacion\\ALFA03_PLAN_Y_MODELO.md",
+        "sha256":  "27BC559AFCF75FB261E8600810C64A9AA9660CE3C851BE6D731F8B4BF220E04A"
+    },
+    {
+        "path":  "Documentacion\\ALFA03_PRUEBAS.md",
+        "sha256":  "EC111021209C8516ACB02BD3FC9F79A85DA662AB9652491CD7CF3AB65CF78586"
+    },
+    {
+        "path":  "Scripts\\Compilar.ps1",
+        "sha256":  "8F6E066745ADC0CECA24D12AE860AED7841F622D24872AD1098D9A4B49735791"
+    },
+    {
+        "path":  "Scripts\\Ejecutar.ps1",
+        "sha256":  "81F1FE8D8E2B618BBD525909ABDE1A072BD8B0B4DF4066245A510EF5C85B69FF"
+    },
+    {
+        "path":  "Scripts\\Probar.ps1",
+        "sha256":  "6948505968501F124C7E7F31C6BA7599DA77DEDA9D2DED34F74EA5E6A0E9E8C7"
+    },
+    {
+        "path":  "Scripts\\Restaurar.ps1",
+        "sha256":  "4ADF49B4DC52C1A7415FB378CAD8849D2141BA47091B59E7A67B7F1F4BC53468"
+    },
+    {
+        "path":  "src\\Version.cs",
+        "sha256":  "8346E8D80210ED0B16ADCFB244704D3D17C0295E3B624D90E1DEE5E8CF4003C0"
+    },
+    {
+        "path":  "src\\Application\\Checkout.cs",
+        "sha256":  "9BAB925E87CB165F357F78CFB8C371D4A33C83EAEB1DE813CCEA192C9EA93BB4"
+    },
+    {
+        "path":  "src\\Application\\DraftTicket.cs",
+        "sha256":  "4B9F1C3D05F8686B435AAC8390F158746C5EDEDB7838423C760E10455AE30D3B"
+    },
+    {
+        "path":  "src\\Catalog\\ProductCatalog.cs",
+        "sha256":  "18B21A80E79CA5EC5080ADEC28DCC9FB83DCB2DF4876780E9B814C4CC6F36071"
+    },
+    {
+        "path":  "src\\Catalog\\XlsxImport.cs",
+        "sha256":  "6BF8D4EC5A68332925FAC996EFFB3E229CC4DFA61181CACEA1493E20AC27B676"
+    },
+    {
+        "path":  "src\\Domain\\Sale.cs",
+        "sha256":  "BA90F70A9D081B19B604E3FBBEE8896816BF8B0C06576E6FEFA844B31E6E36DD"
+    },
+    {
+        "path":  "src\\Infrastructure\\Profile.cs",
+        "sha256":  "6DEFD55A52452D4FD122AFEC4F4EAB41A13F28D27E467D8DC2CD7165E958BE65"
+    },
+    {
+        "path":  "src\\Persistence\\CatalogSchema.cs",
+        "sha256":  "F673D1E71A7923564BC58D06B1EACDD71C979D698CEBF2BDC0EAC57460EAE154"
+    },
+    {
+        "path":  "src\\Persistence\\ProfileData.cs",
+        "sha256":  "995C6C7D0A049BEBEA28BB6AEDB17A1EBA5F1B59769EEDE7CB0ACF649E2B809D"
+    },
+    {
+        "path":  "src\\Persistence\\SaleStore.cs",
+        "sha256":  "C81FA5E76D74AAF42BBE3148978D1F81E0CBEC55E0962D392E02E5A1B8F97267"
+    },
+    {
+        "path":  "src\\Persistence\\Sqlite.cs",
+        "sha256":  "F53CD8C8C84548F30E50BE3C89821E71DE5D7503E9FEE3619F1E9A7993687ED8"
+    },
+    {
+        "path":  "src\\Recovery\\SqliteBackup.cs",
+        "sha256":  "39F309CEF24A58E442F374DA5156A591F071FBF948BC208B46A46CF0CA600DE8"
+    },
+    {
+        "path":  "src\\UI\\ImportPreviewForm.cs",
+        "sha256":  "A0D58E30C596250DA9722FA1139126D2801391A4B36E34CC29882E87A457A2A2"
+    },
+    {
+        "path":  "src\\UI\\ProductSearchForm.cs",
+        "sha256":  "F8ECCA027DE6139D00D007C53EA42F5F581EFC7AA38727F0559E02447D080E54"
+    },
+    {
+        "path":  "src\\UI\\ProductsForm.cs",
+        "sha256":  "FA167544252A8BF3205B54D4D614261AB4F9C02F08C77546D35F82E6D9287013"
+    },
+    {
+        "path":  "src\\UI\\Program.cs",
+        "sha256":  "72096844C462D95C15F7628D2D5D3B99A307DD98132E15D1327A3107E3D0F34B"
+    },
+    {
+        "path":  "tests\\AuditRecoveryTests.cs",
+        "sha256":  "E98F3BDDEED0A09A2CFDF3A70B91FD654475869A5689D9FC78316D880A225553"
+    },
+    {
+        "path":  "tests\\CatalogProfileCheck.cs",
+        "sha256":  "F9A37EA35C633A4CB9BE12236D2671BA81C791F68A3277C00AFA79216909C277"
+    },
+    {
+        "path":  "tests\\CatalogTests.cs",
+        "sha256":  "2F1929460926A87DAF29AB807F1A5495ACF8AB5449FCA77070A1339110CFCEE1"
+    },
+    {
+        "path":  "tests\\CatalogUiTests.cs",
+        "sha256":  "3221404750D53C7C51F29D90B151791919E0874A0A424305A658FD6124B62F6B"
+    },
+    {
+        "path":  "tests\\ExecutableSmoke.cs",
+        "sha256":  "5434C8BAF7AA760F773ED2329603ED4A541DF76585A4E15F4E47024F5DDDD94C"
+    },
+    {
+        "path":  "tests\\LegacyUiEntry.cs",
+        "sha256":  "CDED18FE8CAA3E819F597F56FD8F7AD35FA157133F3463AEDCB8E8EAC6B8A6B2"
+    },
+    {
+        "path":  "tests\\ReliabilityTests.cs",
+        "sha256":  "C8D31ADA23A2541B68ED22474AB286AC3920417AAFC8963CF2D654D255DE2C1C"
+    },
+    {
+        "path":  "tests\\SalesUiTests.cs",
+        "sha256":  "E81E7552220F06284F2D60269291E125B9105C73F0A0A28815D3AC238879D93A"
+    },
+    {
+        "path":  "tests\\Fixtures\\Alfa01Program.cs",
+        "sha256":  "38F89FFF3B8F77B473ECB1661817406BA9ABF036D5A4EB517DC167D4D4B9886C"
+    },
+    {
+        "path":  "tests\\Fixtures\\Alfa02\\ProductSearchForm.cs",
+        "sha256":  "27C0CA4093857E292249D8B6A99C66244B94C0019217BAAD928CC5B657DEC73A"
+    },
+    {
+        "path":  "tests\\Fixtures\\Alfa02\\Program.cs",
+        "sha256":  "6DF5D43AAFBCBA4C41D1E23D3C2EE4FCDEEA3737476AF58357E0B9DEC72BCFB0"
+    },
+    {
+        "path":  "tools\\CatalogTools.cs",
+        "sha256":  "3D669289AD61C143D9DF5213751ED81FF0465A2B3B51220213300C21B5577602"
+    },
+    {
+        "path":  "tools\\Maintenance.cs",
+        "sha256":  "5ABD85FFB3D56D931DB216CB288FBC7A746E44A3859AF3FD26847F198B0D8785"
+    }
+]

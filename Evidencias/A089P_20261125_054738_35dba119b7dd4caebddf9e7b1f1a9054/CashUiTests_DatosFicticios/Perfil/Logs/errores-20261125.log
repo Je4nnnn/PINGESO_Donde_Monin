@@ -1,0 +1,4 @@
+2026-11-25T08:48:45.8150236Z caja_consultar DondeMonin.Alfa01.Persistence.StorageException hresult=-2146233088
+2026-11-25T08:48:47.4073581Z caja_guardar System.IO.IOException hresult=-2146232800
+2026-11-25T08:48:47.6166322Z caja_abrir System.IO.InvalidDataException hresult=-2146233087
+2026-11-25T08:48:47.6386622Z confirmar_ui System.IO.InvalidDataException hresult=-2146233087

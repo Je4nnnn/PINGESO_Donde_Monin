@@ -1,0 +1,15 @@
+﻿PASS GET /api/health responde estado D1
+PASS GET / entrega panel.html con CSP hash, HSTS y sal unica
+PASS Bootstrap rechaza secreto invalido (403)
+PASS Bootstrap crea credencial ADMIN con PBKDF2 y sal persistente
+PASS Segundo bootstrap rechazado (409 ALREADY_BOOTSTRAPPED)
+PASS Rate limit D1 bloquea 6to fallo con HTTP 429 y Retry-After
+PASS POST /api/locations/register crea local y entrega token unico de dispositivo
+PASS POST /api/event acepta venta debito/credito y reenvio devuelve mismo receipt (idempotente)
+PASS POST /api/event rechaza desglose inconsistente (409 REVIEW_REQUIRED)
+PASS GET /api/report concilia venta, debito/credito y mantiene SII NO DETERMINADO
+PASS GET /api/monthly.csv exporta resumen autenticado con NO DETERMINADO
+PASS POST /api/locations/status inactiva local conservando historia
+PASS Revocacion bloquea token anterior del dispositivo (401)
+PASS TOTAL 13
+

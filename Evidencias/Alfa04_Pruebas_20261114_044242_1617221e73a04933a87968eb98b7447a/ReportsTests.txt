@@ -1,0 +1,38 @@
+﻿PASS reporte sin ventas
+PASS rechaza rango invertido
+PASS rechaza fechas fuera del presupuesto
+PASS mes Chile excluye fronteras UTC del mes vecino
+PASS bruto afecto neto IVA separados
+PASS exento desconocido reserva y pagadero no se confunden
+PASS conteos mixtos explicitos
+PASS limites inclusivos dia Chile
+PASS antes de medianoche pertenece a mayo
+PASS despues medianoche pertenece a julio
+PASS totales por producto desde lineas historicas
+PASS consultas no alteran bytes de base confirmada
+PASS precio descripcion clasificacion y tasa historicos inmutables por consulta
+PASS reserva configurada se declara como escenario del periodo
+PASS reintento UUID no duplica reportes ni cambia snapshot
+PASS CSV exporta todas las lineas con tasa historica
+PASS CSV no sobrescribe evidencia
+PASS CSV protege codigos largos ceros formulas comillas y saltos
+PASS calculo decimal y AwayFromZero explicitos
+PASS rechaza tasa invalida
+PASS redondea por venta y tasa no cada linea
+PASS interrupcion antes commit visible
+PASS rollback atomico venta lineas y snapshot tributario
+PASS interrupcion despues commit visible
+PASS recupera commit con mismo UUID y snapshot unico
+PASS historico sin metadata queda desconocido
+PASS historico sin metadata no desaparece del reporte
+PASS zona Windows identifica salto chileno de medianoche
+PASS dia con medianoche inexistente consultable
+PASS error consulta SQLite BUSY no se oculta
+PASS consulta recuperable despues de SQLite BUSY
+PASS consultas concurrentes con ventas atomicas
+PASS restauracion real conserva reportes y snapshots tributarios
+PASS nuevo proceso recupera reporte y snapshots IVA
+PASS reapertura en proceso propio nuevo
+PASS integrity_check y foreign_key_check finales
+PASS TOTAL 35
+

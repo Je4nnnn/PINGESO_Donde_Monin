@@ -1,0 +1,7 @@
+﻿Comparador ejecutado previamente: exit code 0; 73 cambios
+Conteo y campos de los 73 cambios recalculados y cotejados: PASS
+Subarbol Inventario: 21 nodos
+Seleccion de capturas mas recientes validas: PASS
+Conservacion SHA256 de 196 archivos de evidencia previos: PASS
+Contenido anterior de los tres informes anexados conservado byte a byte: PASS
+No se ejecuto inspector ni se consulto Eleventa.

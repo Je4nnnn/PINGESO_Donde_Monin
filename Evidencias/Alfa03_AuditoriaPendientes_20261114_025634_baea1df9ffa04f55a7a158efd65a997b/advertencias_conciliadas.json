@@ -1,0 +1,37 @@
+﻿{
+    "warningCount":  101,
+    "groups":  [
+                   {
+                       "Name":  "MAYOREO_CERO",
+                       "Count":  82
+                   },
+                   {
+                       "Name":  "DESCONOCIDO_COLUMNA_7",
+                       "Count":  6
+                   },
+                   {
+                       "Name":  "DESCONOCIDO_COLUMNA_8",
+                       "Count":  6
+                   },
+                   {
+                       "Name":  "DESCONOCIDO_COLUMNA_9",
+                       "Count":  6
+                   },
+                   {
+                       "Name":  "IDENTIFICADOR_NO_GTIN",
+                       "Count":  1
+                   }
+               ],
+    "unknownRows":  [
+                        28,
+                        29,
+                        30,
+                        31,
+                        32,
+                        33
+                    ],
+    "barcodeRows":  [
+                        38
+                    ],
+    "warningsOther":  0
+}

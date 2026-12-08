@@ -1,0 +1,26 @@
+﻿PASS 1000 ventas por Checkout y 2000 lineas
+PASS sumas exactas 4760000
+PASS 1000 UUID y snapshots completos recuperados
+PASS integrity_check y foreign_key_check de 1000 ventas
+PASS reintento en base de 1000 conserva conteo
+PASS restauracion real de 1000 ventas: todos UUID y snapshots iguales
+PASS integridad completa restaurada
+PASS total maximo exacto 1000000000000 persistido
+PASS 100 lineas con precio y cantidad minimos persistidas
+PASS interrupcion propia after-header
+PASS venta previamente confirmada intacta tras after-header
+PASS conteo previo a reconciliar after-header
+PASS recuperacion en proceso nuevo after-header
+PASS dos ventas integras sin duplicacion tras after-header
+PASS interrupcion propia before-commit
+PASS venta previamente confirmada intacta tras before-commit
+PASS conteo previo a reconciliar before-commit
+PASS recuperacion en proceso nuevo before-commit
+PASS dos ventas integras sin duplicacion tras before-commit
+PASS interrupcion propia after-commit
+PASS venta previamente confirmada intacta tras after-commit
+PASS conteo previo a reconciliar after-commit
+PASS recuperacion en proceso nuevo after-commit
+PASS dos ventas integras sin duplicacion tras after-commit
+PASS TOTAL 24
+

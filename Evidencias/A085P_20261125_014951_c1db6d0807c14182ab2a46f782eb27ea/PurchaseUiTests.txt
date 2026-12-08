@@ -1,0 +1,3 @@
+﻿PASS Navegacion principal conserva exactamente 7 modulos (sin pestana principal Compras)
+PASS Subpestana administrativa de compras integrada dentro de IVA (F9)
+

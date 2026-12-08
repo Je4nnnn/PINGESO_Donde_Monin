@@ -1,0 +1,282 @@
+﻿[
+    {
+        "path":  "Recuperable\\Alfa01\\App.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\README.md",
+        "hash":  "31A56009E0DC44DAA5FB6EABB02625ADC4F812F051AC1B35D063052CB7774F17"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\BuildVerificado\\compilacion_mantenimiento.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\BuildVerificado\\compilacion_tests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\BuildVerificado\\compilacion_ui.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\BuildVerificado\\DondeMonin.Alfa01.exe",
+        "hash":  "7AC2958926DB7C0406BBF497182DEA29224253C23B97DE8AB5237FB23E47309E"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\BuildVerificado\\DondeMonin.Alfa01.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\BuildVerificado\\fuentes.json",
+        "hash":  "D524197717990D6A1E59C597B77CCA71F3CCDC953A29B96103A51F04D5155729"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\BuildVerificado\\Maintenance.exe",
+        "hash":  "63073459DD89663937758FB1EBE5C55FFA95D09D0330798B1013B0E0F63FA60D"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\BuildVerificado\\Maintenance.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\BuildVerificado\\ReliabilityTests.exe",
+        "hash":  "83AF619E4E13A8B2DC920B9C414B58CA439E172203E2284174D64E9315480890"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\BuildVerificado\\ReliabilityTests.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\Scripts\\Compilar.ps1",
+        "hash":  "7CD135BEDCAC1E8587297565C2E2ED75AB5EC2812B81AE987CC93511E8922F12"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\Scripts\\Ejecutar.ps1",
+        "hash":  "DE20EDB710AC8C2AEAB5590F7F3C0B3443C90EE1DEDD1460127F5AC5943184E9"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\Scripts\\MedirHardware.ps1",
+        "hash":  "558662DCF3EF5EE412D961E46F30130A308304F852A150DAA96461900EE08643"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\Scripts\\Probar.ps1",
+        "hash":  "90255A00A9A01EB516390B71F8BB771C89C1521F960454A5E5BDDDF0AD22F8DC"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\Scripts\\Restaurar.ps1",
+        "hash":  "E7247CD6A79B16485428937753C02579BCAAC1498ECC6E759BF23D2D0890449A"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\Scripts\\VerificarEntorno.ps1",
+        "hash":  "69CCC9618D8346605FE5CC090C39E9922294BB23FBCA0062EA0F7F9CA9393A93"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\src\\Version.cs",
+        "hash":  "1AB87325C40A9782D3657A7AEAF8C12A1B865534892F145F43978F5E5BEC67AE"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\src\\Application\\Checkout.cs",
+        "hash":  "9BAB925E87CB165F357F78CFB8C371D4A33C83EAEB1DE813CCEA192C9EA93BB4"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\src\\Domain\\Sale.cs",
+        "hash":  "BA90F70A9D081B19B604E3FBBEE8896816BF8B0C06576E6FEFA844B31E6E36DD"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\src\\Infrastructure\\Profile.cs",
+        "hash":  "6DEFD55A52452D4FD122AFEC4F4EAB41A13F28D27E467D8DC2CD7165E958BE65"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\src\\Persistence\\ProfileData.cs",
+        "hash":  "E52B35FA7C16EBB356B22764D2805C92799B6A6BBE5004D69C839CBA05DD7D19"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\src\\Persistence\\SaleStore.cs",
+        "hash":  "DB007374AEBAE4A8731907C5A9F716515B2F2AB72D9147199951800DDD4A3422"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\src\\Persistence\\Sqlite.cs",
+        "hash":  "F4580E9FBA7628F7D96E7C426119B2445B2CC4A44D45D54B75BEAEC23CF66A9F"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\src\\Recovery\\SqliteBackup.cs",
+        "hash":  "C6923FE435A3D18A8503E080E011631B7636C5F3413624FD2D034C4575D7707F"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\src\\UI\\Program.cs",
+        "hash":  "38F89FFF3B8F77B473ECB1661817406BA9ABF036D5A4EB517DC167D4D4B9886C"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\tests\\AuditRecoveryTests.cs",
+        "hash":  "E98F3BDDEED0A09A2CFDF3A70B91FD654475869A5689D9FC78316D880A225553"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\tests\\Probe.cs",
+        "hash":  "1EFEFAF76565C5AB47AFC2A52F910A71125C0BCE333D6591B4EC16E78C6D147E"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\tests\\ReliabilityTests.cs",
+        "hash":  "C8D31ADA23A2541B68ED22474AB286AC3920417AAFC8963CF2D654D255DE2C1C"
+    },
+    {
+        "path":  "Recuperable\\Alfa01\\tools\\Maintenance.cs",
+        "hash":  "5ABD85FFB3D56D931DB216CB288FBC7A746E44A3859AF3FD26847F198B0D8785"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\App.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\README.md",
+        "hash":  "F8D3A725F6C00BF89982CEA542BAD81321C11A05EDEE46F801E8F89E73ACCCCA"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\AuditRecoveryTests.exe",
+        "hash":  "0184CA7AC75317133B51971FE3B107FA0ACFAAB16BF68DBE1D079DA38C1861A7"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\AuditRecoveryTests.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\compilacion_AuditRecoveryTests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\compilacion_DondeMonin.Alfa02.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\compilacion_Maintenance.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\compilacion_ReliabilityTests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\compilacion_SalesUiTests.txt",
+        "hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\DondeMonin.Alfa02.exe",
+        "hash":  "06DCEABE504D23EBA48F7E6F8AA115F206B4CCE00CDC967E7CC0F84EEC8DFCCB"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\DondeMonin.Alfa02.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\fuentes.json",
+        "hash":  "4F40C292457D29DA6774D837EF3F1E5600FCDEBCECBF57949390C13B8E6CE972"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\Maintenance.exe",
+        "hash":  "73B55DF44C7BA41FFAEC7026FD06511802D4847BFB4470E2DA0BDBA787C84F73"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\Maintenance.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\ReliabilityTests.exe",
+        "hash":  "6268DC8B059E67D2FE506C6284F8BBA9F3A42A9A0D98E533BD0B96B928507D9A"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\ReliabilityTests.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\SalesUiTests.exe",
+        "hash":  "F66FAD502D4FB3D7745072798D6406018BE41B8BB828283528DED98CC1E950AB"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\BuildVerificado\\SalesUiTests.exe.config",
+        "hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\Scripts\\Compilar.ps1",
+        "hash":  "FE3BC74DA4289A8F2CBBB94745595D7B4EF1E094A7883D3364424BD9CAD47EA7"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\Scripts\\Ejecutar.ps1",
+        "hash":  "685883FDB125BE55BC91539D612D83CFE24E1C1A0641270DCC47635FAFA044E4"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\Scripts\\Probar.ps1",
+        "hash":  "4704F3FD4EE71D9930582C6F4780CD46D12FCCAA0A388478EABB05F8F64B6F8E"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\Scripts\\Restaurar.ps1",
+        "hash":  "FBAFC1F46F2DE8909063CA07BC1E49D5CFBC8D7E9E82E109CDB6304B31E1F5CA"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\src\\Version.cs",
+        "hash":  "BF62DF42C21D790D16B05EDE4C15B4E7FBF95A49E2F92EAAA336F57A92382DE9"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\src\\Application\\Checkout.cs",
+        "hash":  "9BAB925E87CB165F357F78CFB8C371D4A33C83EAEB1DE813CCEA192C9EA93BB4"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\src\\Application\\DraftTicket.cs",
+        "hash":  "4B9F1C3D05F8686B435AAC8390F158746C5EDEDB7838423C760E10455AE30D3B"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\src\\Domain\\Sale.cs",
+        "hash":  "BA90F70A9D081B19B604E3FBBEE8896816BF8B0C06576E6FEFA844B31E6E36DD"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\src\\Infrastructure\\Profile.cs",
+        "hash":  "6DEFD55A52452D4FD122AFEC4F4EAB41A13F28D27E467D8DC2CD7165E958BE65"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\src\\Persistence\\ProfileData.cs",
+        "hash":  "E52B35FA7C16EBB356B22764D2805C92799B6A6BBE5004D69C839CBA05DD7D19"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\src\\Persistence\\SaleStore.cs",
+        "hash":  "DB007374AEBAE4A8731907C5A9F716515B2F2AB72D9147199951800DDD4A3422"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\src\\Persistence\\Sqlite.cs",
+        "hash":  "F4580E9FBA7628F7D96E7C426119B2445B2CC4A44D45D54B75BEAEC23CF66A9F"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\src\\Recovery\\SqliteBackup.cs",
+        "hash":  "C6923FE435A3D18A8503E080E011631B7636C5F3413624FD2D034C4575D7707F"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\src\\UI\\ProductSearchForm.cs",
+        "hash":  "27C0CA4093857E292249D8B6A99C66244B94C0019217BAAD928CC5B657DEC73A"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\src\\UI\\Program.cs",
+        "hash":  "6DF5D43AAFBCBA4C41D1E23D3C2EE4FCDEEA3737476AF58357E0B9DEC72BCFB0"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\tests\\AuditRecoveryTests.cs",
+        "hash":  "E98F3BDDEED0A09A2CFDF3A70B91FD654475869A5689D9FC78316D880A225553"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\tests\\ExecutableSmoke.cs",
+        "hash":  "D2C4269FF885E6A9D2E9F22600BFD5B08F1451B378BF1EBBCCC08B9C855F5532"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\tests\\ReliabilityTests.cs",
+        "hash":  "C8D31ADA23A2541B68ED22474AB286AC3920417AAFC8963CF2D654D255DE2C1C"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\tests\\SalesUiTests.cs",
+        "hash":  "F925657C0D2CF141EF785285D67EC0A0B17E3595D5EA7F5E231E721F9A7E8642"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\tests\\Fixtures\\Alfa01Program.cs",
+        "hash":  "38F89FFF3B8F77B473ECB1661817406BA9ABF036D5A4EB517DC167D4D4B9886C"
+    },
+    {
+        "path":  "Recuperable\\Alfa02\\tools\\Maintenance.cs",
+        "hash":  "5ABD85FFB3D56D931DB216CB288FBC7A746E44A3859AF3FD26847F198B0D8785"
+    }
+]

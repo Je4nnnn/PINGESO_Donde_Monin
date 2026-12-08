@@ -1,0 +1,65 @@
+[
+    {
+        "screen":  "F1_VENTAS",
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024544_5b98a9\\native.json",
+        "hash":  "7B9EB08902CB72ED5C60BA75B9CE9C9F1E5ABAF96B0FD65C166D0E3457F185B9",
+        "summary":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024544_5b98a9\\resumen.json",
+        "status":  "TECNICO_OK"
+    },
+    {
+        "screen":  "F3_PRODUCTOS",
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024602_0c9c38\\native.json",
+        "hash":  "8291426A64ABBC8A2364F2622C740AF16EA3E644B57DD0FED36D056C800F2618",
+        "summary":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024602_0c9c38\\resumen.json",
+        "status":  "TECNICO_OK"
+    },
+    {
+        "screen":  "F4_INVENTARIO",
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_030146_973966\\native.json",
+        "hash":  "2F04E3EFB87E14C1466A7256843367B7F4461BA173A0F5FD0B41D8F1EF14A2CA",
+        "summary":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_030146_973966\\resumen.json",
+        "status":  "TECNICO_OK"
+    },
+    {
+        "screen":  "REPORTES",
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_032913_861085\\native.json",
+        "hash":  "F0AFA3BE1B24FEBC50B594D7376F86F3D1B6AE2AC3AE950714B53A14F99E34F2",
+        "summary":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_032913_861085\\resumen.json",
+        "status":  "TECNICO_OK"
+    },
+    {
+        "screen":  "CORTE",
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033059_e1e459\\native.json",
+        "hash":  "199155B124318E2FA005C479407511FF096AFC5168CC7EE0FB875144A772B9EB",
+        "summary":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033059_e1e459\\resumen.json",
+        "status":  "TECNICO_OK"
+    },
+    {
+        "screen":  "F2_CREDITOS",
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033233_fa375c\\native.json",
+        "hash":  "09753F16FE38D13469B5985D37D8738EC50CDA0ABCE1D76A32687D4FE40AE405",
+        "summary":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033233_fa375c\\resumen.json",
+        "status":  "TECNICO_OK"
+    },
+    {
+        "screen":  "CLIENTES",
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033257_a93b3d\\native.json",
+        "hash":  "0F8BD781EFE18A61B74C1830EC7020B2B35FBB436386D1ECC4EEE3FCE36A2E89",
+        "summary":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033257_a93b3d\\resumen.json",
+        "status":  "TECNICO_OK"
+    },
+    {
+        "screen":  "FACTURAS",
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033338_3c396b\\native.json",
+        "hash":  "FB01CA30BAABECD6B5893F7D64CA62BB75A7BC186E8291C796E3ACB64E405740",
+        "summary":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033338_3c396b\\resumen.json",
+        "status":  "TECNICO_OK"
+    },
+    {
+        "screen":  "CONFIGURACION",
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033403_941eed\\native.json",
+        "hash":  "9B1803FE3D182493FC9B8A92B1F9CBD844732538FA0C7C21C0C55742D8E10FFA",
+        "summary":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033403_941eed\\resumen.json",
+        "status":  "TECNICO_OK"
+    }
+]

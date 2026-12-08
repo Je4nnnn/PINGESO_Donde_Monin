@@ -1,0 +1,7 @@
+Fallo ficticio del proceso
+En C:\Users\Yvn\Desktop\DondeMonin_Analisis\Herramientas\InspectorEleventa\ProbarRecorrido.ps1: 78 Carácter: 29
++     if($module -eq 'CORTE'){throw 'Fallo ficticio del proceso'}
++                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Fallo ficticio del proceso:String) [], RuntimeException
+    + FullyQualifiedErrorId : Fallo ficticio del proceso
+ 

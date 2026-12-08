@@ -1,0 +1,27 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9BC221A11E5FB9BA5ADDBD5DA18FFE1F3F8F2DD751EBDC19069DC454421F0D99",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Entrega\\0.6.0-laboratorio\\DondeMonin.Alfa06.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Entrega\\0.6.0-laboratorio\\DondeMonin.Alfa06.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2B3B7021920EEB3A3888CBDF83485D4B72CF6605870D227ADF602D756F4039BE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Entrega\\0.6.0-laboratorio\\Maintenance.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Entrega\\0.6.0-laboratorio\\Maintenance.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "62F0B9C6243E4D61BF3977D96DA06CA3D1DEB1999F8D6732A8CD8E517256011A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Entrega\\0.6.0-laboratorio\\ReleaseProfileCheck.exe"
+    }
+]

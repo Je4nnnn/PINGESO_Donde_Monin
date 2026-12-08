@@ -1,0 +1,16 @@
+{
+    "screen":  "F2_CREDITOS",
+    "timestamp":  "2026-11-11T03:15:59.6724821-03:00",
+    "targetPid":  123,
+    "handle":  456,
+    "status":  "NO_VERIFICADO",
+    "reason":  "RECORRIDO_FINALIZADO_POR_OPERADOR",
+    "confirmed":  false,
+    "evidence":  null,
+    "native":  null,
+    "hash":  null,
+    "exitCode":  null,
+    "structure":  "NO_VERIFICADO",
+    "functionality":  "NO_PROBADA",
+    "logFolder":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031558_22e1b0de1ddf4ec4b436f15bc5883d76\\salida_ficticia\\03_F2_CREDITOS"
+}

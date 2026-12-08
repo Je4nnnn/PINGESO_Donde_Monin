@@ -1,0 +1,5 @@
+2026-12-07T23:24:41.0066437Z stock_consultar DondeMonin.Alfa01.Persistence.StorageException hresult=-2146233088
+2026-12-07T23:24:42.4066014Z stock_guardar System.InvalidOperationException hresult=-2146233079
+2026-12-07T23:24:43.2395152Z stock_guardar System.IO.IOException hresult=-2146232800
+2026-12-07T23:24:43.5393628Z stock_abrir System.IO.InvalidDataException hresult=-2146233087
+2026-12-07T23:24:43.5731110Z confirmar_ui System.IO.InvalidDataException hresult=-2146233087

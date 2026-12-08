@@ -1,0 +1,34 @@
+﻿[
+    {
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa08\\Entrega\\0.8.0-laboratorio\\CatalogTools.exe",
+        "Hash":  "2B9DFBBF252985D3FEE5ADFF8E0DCCB7A891325408524418467F802FAA8A8338"
+    },
+    {
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa08\\Entrega\\0.8.0-laboratorio\\CatalogTools.exe.config",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa08\\Entrega\\0.8.0-laboratorio\\DondeMonin.Alfa08.exe",
+        "Hash":  "A2AB925FA88970728C8B665E305AE9B8D9A805C5F740F42377B5E86A92FB6E3E"
+    },
+    {
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa08\\Entrega\\0.8.0-laboratorio\\DondeMonin.Alfa08.exe.config",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa08\\Entrega\\0.8.0-laboratorio\\Maintenance.exe",
+        "Hash":  "4BC4E9C677F28860112BE01C97C2878A1136477F4B7EC5E3C2C6210683CAFA0F"
+    },
+    {
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa08\\Entrega\\0.8.0-laboratorio\\Maintenance.exe.config",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa08\\Entrega\\0.8.0-laboratorio\\SyncLab.exe",
+        "Hash":  "F3B53DCC76478FD6754706BBAEC0F22A8A238A238124A01DE357E99C1D15F862"
+    },
+    {
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa08\\Entrega\\0.8.0-laboratorio\\SyncLab.exe.config",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    }
+]

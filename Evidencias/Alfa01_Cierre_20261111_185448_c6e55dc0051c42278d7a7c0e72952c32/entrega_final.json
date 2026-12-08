@@ -1,0 +1,15 @@
+﻿{
+    "timestamp":  "2026-11-11T19:00:19.7440089-03:00",
+    "originalFilesChecked":  99,
+    "unchanged":  97,
+    "appendedPreservingBytes":  2,
+    "prototypeUnchanged":  true,
+    "finalBuild":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Builds\\20261111_185855_c2c3344d540440308106a91cc642acfe",
+    "finalTestExitCode":  0,
+    "finalAssertions":  83,
+    "frameworkMin":  "4.8.1",
+    "lenovo":  "NO_MEDIDO",
+    "go":  "DESCARTADO_SIN_REUTILIZACION",
+    "commercial":  "NO_APTO",
+    "networkOrSyncImplemented":  false
+}

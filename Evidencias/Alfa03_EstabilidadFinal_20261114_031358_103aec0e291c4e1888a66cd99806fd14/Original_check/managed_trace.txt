@@ -1,0 +1,206 @@
+2026-11-14T06:16:10.6481625Z pid=8804 tid=1 owner=1 loop=False ctx=null ENTRY mode=check exe=C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa02\Builds\20261114_011004_9a65651521554aeabf7a3627f35d7b57\SalesUiTests.exe
+2026-11-14T06:16:11.3198504Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENTER_MODAL
+2026-11-14T06:16:11.3511199Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext LEAVE_MODAL
+2026-11-14T06:16:11.3667416Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ROWS_ADDED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.3979843Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=RemoveProduct type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.3979843Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=ApplyQuantity type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.3979843Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=LineQuantity type=NumericUpDown invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.3979843Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control= type=UpDownButtons invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.3979843Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control= type=UpDownEdit invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.3979843Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=ClearTicket type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.3979843Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=Checkout type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4136020Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ROWS_REMOVED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4136020Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=RemoveProduct type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4136020Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=ApplyQuantity type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4136020Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=LineQuantity type=NumericUpDown invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4136020Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control= type=UpDownButtons invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4136020Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control= type=UpDownEdit invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4136020Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=ClearTicket type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4136020Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=Checkout type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4136020Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ROWS_ADDED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4292264Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=RemoveProduct type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4292264Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=ApplyQuantity type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4292264Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=LineQuantity type=NumericUpDown invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4292264Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control= type=UpDownButtons invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4292264Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control= type=UpDownEdit invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4292264Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=ClearTicket type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4292264Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=Checkout type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4292264Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ROWS_REMOVED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4292264Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ROWS_ADDED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.4292264Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ROWS_ADDED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.5073053Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext PAINT control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.5229545Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext PAINT control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.6010337Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext PAINT control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.6166547Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext PAINT control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.6947615Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext PAINT control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7103832Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext PAINT control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7416262Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ROWS_REMOVED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7416262Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ROWS_ADDED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7416262Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ROWS_ADDED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7416262Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ROWS_REMOVED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7416262Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ROWS_ADDED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7572470Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ROWS_REMOVED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7572470Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=RemoveProduct type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7572470Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=ApplyQuantity type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7572470Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=LineQuantity type=NumericUpDown invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7572470Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control= type=UpDownButtons invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7572470Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control= type=UpDownEdit invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7572470Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=ClearTicket type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7572470Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=Checkout type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7572470Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ROWS_ADDED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7572470Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=RemoveProduct type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7572470Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=ApplyQuantity type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7572470Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=LineQuantity type=NumericUpDown invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control= type=UpDownButtons invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control= type=UpDownEdit invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=ClearTicket type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=Checkout type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ROWS_REMOVED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ROWS_ADDED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ROWS_ADDED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=SearchProduct type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=AddProduct type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=AddQuantity type=NumericUpDown invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control= type=UpDownButtons invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control= type=UpDownEdit invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=ProductCode type=TextBox invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=RemoveProduct type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7728688Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=ApplyQuantity type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7884896Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=LineQuantity type=NumericUpDown invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7884896Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control= type=UpDownButtons invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7884896Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control= type=UpDownEdit invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7884896Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=ClearTicket type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7884896Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=Checkout type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7884896Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=Backup type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.7884896Z pid=8804 tid=1 owner=1 loop=False ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=RefreshHistory type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.8041114Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext PAINT control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.8509753Z pid=8804 tid=4 owner=1 loop=False ctx=null FIRST_CHANCE System.IO.IOException: Fallo ficticio de escritura
+   en SalesUiTests.GateStore.Commit(SaleRequest request)
+2026-11-14T06:16:11.8509753Z pid=8804 tid=4 owner=1 loop=False ctx=null FIRST_CHANCE System.IO.IOException: Fallo ficticio de escritura
+   en SalesUiTests.GateStore.Commit(SaleRequest request)
+   en DondeMonin.Alfa01.Application.Checkout.Confirm(IEnumerable`1 lines)
+2026-11-14T06:16:11.8666235Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext FIRST_CHANCE System.IO.IOException: Fallo ficticio de escritura
+   en SalesUiTests.GateStore.Commit(SaleRequest request)
+   en DondeMonin.Alfa01.Application.Checkout.Confirm(IEnumerable`1 lines)
+   en DondeMonin.Alfa02.UI.MainForm.<>c__DisplayClass34.<ConfirmSale>b__31()
+   en System.Threading.Tasks.Task`1.InnerInvoke()
+   en System.Threading.Tasks.Task.Execute()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+2026-11-14T06:16:11.8666235Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ROWS_REMOVED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.8666235Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ROWS_ADDED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.8666235Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ROWS_ADDED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.8666235Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=Checkout type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.8666235Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=Backup type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.8666235Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext ENABLED control=RefreshHistory type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.8822163Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext PAINT control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.9134967Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=Checkout type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.9134967Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=Backup type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.9134967Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENABLED control=RefreshHistory type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.9447029Z pid=8804 tid=4 owner=1 loop=False ctx=null FIRST_CHANCE System.InvalidOperationException: Operación no válida a través de subprocesos: Se tuvo acceso al control '' desde un subproceso distinto a aquel en que lo creó.
+   en System.Windows.Forms.Control.get_Handle()
+2026-11-14T06:16:11.9604290Z pid=8804 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext PAINT control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:11.9760495Z pid=8804 tid=4 owner=1 loop=False ctx=null FIRST_CHANCE System.InvalidOperationException: Operación no válida a través de subprocesos: Se tuvo acceso al control 'TicketTotal' desde un subproceso distinto a aquel en que lo creó.
+   en System.Windows.Forms.Control.get_Handle()
+2026-11-14T06:16:11.9760495Z pid=8804 tid=4 owner=1 loop=False ctx=null FIRST_CHANCE System.InvalidOperationException: Operación no válida a través de subprocesos: Se tuvo acceso al control 'SearchProduct' desde un subproceso distinto a aquel en que lo creó.
+   en System.Windows.Forms.Control.get_Handle()
+2026-11-14T06:16:11.9760495Z pid=8804 tid=3 owner=1 loop=False ctx=null FIRST_CHANCE System.InvalidOperationException: Operación no válida a través de subprocesos: Se tuvo acceso al control 'SearchProduct' desde un subproceso distinto a aquel en que lo creó.
+   en System.Windows.Forms.Control.get_Handle()
+   en System.Windows.Forms.Control.OnEnabledChanged(EventArgs e)
+   en System.Windows.Forms.ButtonBase.OnEnabledChanged(EventArgs e)
+   en System.Windows.Forms.Control.set_Enabled(Boolean value)
+   en DondeMonin.Alfa02.UI.MainForm.UpdateControls()
+   en DondeMonin.Alfa02.UI.MainForm.<ConfirmSale>d__36.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.AsyncMethodBuilderCore.<>c.<ThrowAsync>b__6_0(Object state)
+2026-11-14T06:16:11.9760495Z pid=8804 tid=3 owner=1 loop=False ctx=null UNHANDLED terminating=True System.InvalidOperationException: Operación no válida a través de subprocesos: Se tuvo acceso al control 'SearchProduct' desde un subproceso distinto a aquel en que lo creó.
+   en System.Windows.Forms.Control.get_Handle()
+   en System.Windows.Forms.Control.OnEnabledChanged(EventArgs e)
+   en System.Windows.Forms.ButtonBase.OnEnabledChanged(EventArgs e)
+   en System.Windows.Forms.Control.set_Enabled(Boolean value)
+   en DondeMonin.Alfa02.UI.MainForm.UpdateControls()
+   en DondeMonin.Alfa02.UI.MainForm.<ConfirmSale>d__36.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.AsyncMethodBuilderCore.<>c.<ThrowAsync>b__6_0(Object state)
+   en System.Threading.QueueUserWorkItemCallback.WaitCallback_Context(Object state)
+   en System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   en System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   en System.Threading.QueueUserWorkItemCallback.System.Threading.IThreadPoolWorkItem.ExecuteWorkItem()
+   en System.Threading.ThreadPoolWorkQueue.Dispatch()
+   en System.Threading._ThreadPoolWaitCallback.PerformWaitCallback()
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=TestForm invokeRequired=False disposed=False disposing=True handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=SalesLayout type=TableLayoutPanel invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=TableLayoutPanel invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=Label invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=SalesModule type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=Label invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=Label invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=TableLayoutPanel invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=Label invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=Label invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=ProductCode type=TextBox invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=AddQuantity type=NumericUpDown invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=UpDownButtons invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=UpDownEdit invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=AddProduct type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=SearchProduct type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=HScrollBar invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=TableLayoutPanel invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=Label invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=LineQuantity type=NumericUpDown invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=UpDownButtons invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=UpDownEdit invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=ApplyQuantity type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=RemoveProduct type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=ClearTicket type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=TableLayoutPanel invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=TicketTotal type=Label invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=Checkout type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9413494Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=TableLayoutPanel invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=Label invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=StoredSales type=ListBox invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control= type=TableLayoutPanel invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=RefreshHistory type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=Backup type=Button invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext HANDLE_DESTROYED control=Status type=Label invokeRequired=False disposed=False disposing=False handleCreated=True
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=Label invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=SalesModule type=Button invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=Label invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=TableLayoutPanel invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=Label invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=Label invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=Label invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=ProductCode type=TextBox invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=UpDownButtons invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=UpDownEdit invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=AddQuantity type=NumericUpDown invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=AddProduct type=Button invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=SearchProduct type=Button invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=TableLayoutPanel invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=VScrollBar invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=HScrollBar invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=HScrollBar invokeRequired=False disposed=True disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=VScrollBar invokeRequired=False disposed=True disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=Ticket type=DataGridView invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=Label invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=UpDownButtons invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=UpDownEdit invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=LineQuantity type=NumericUpDown invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=ApplyQuantity type=Button invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=RemoveProduct type=Button invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=ClearTicket type=Button invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=TableLayoutPanel invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=TicketTotal type=Label invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=Checkout type=Button invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=TableLayoutPanel invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=Label invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=StoredSales type=ListBox invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=RefreshHistory type=Button invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=Backup type=Button invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=TableLayoutPanel invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=TableLayoutPanel invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=Status type=Label invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control=SalesLayout type=TableLayoutPanel invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext DISPOSED control= type=TestForm invokeRequired=False disposed=False disposing=True handleCreated=False
+2026-11-14T06:16:23.9568751Z pid=8804 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENTRY_RETURN 1

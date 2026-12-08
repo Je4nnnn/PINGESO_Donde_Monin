@@ -1,0 +1,7 @@
+Comparador fallo
+En C:\Users\Yvn\Desktop\DondeMonin_Analisis\Herramientas\InspectorEleventa\RecorridoFunciones.ps1: 160 Carácter: 56
++ ...      if($run.exitCode -ne 0 -or !$run.path){throw 'Comparador fallo'}
++                                                 ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Comparador fallo:String) [], RuntimeException
+    + FullyQualifiedErrorId : Comparador fallo
+ 

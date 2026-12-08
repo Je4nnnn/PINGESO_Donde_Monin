@@ -1,0 +1,2 @@
+EVIDENCIA=C:\Users\Yvn\Desktop\DondeMonin_Analisis\Evidencias\Automatizacion_cambio_20261111_033405_efcc27.json
+CAMBIOS=57

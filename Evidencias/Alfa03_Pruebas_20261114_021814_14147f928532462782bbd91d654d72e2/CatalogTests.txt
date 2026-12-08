@@ -1,0 +1,10 @@
+﻿PASS precio CLP $1.500 exacto 1500
+PASS miles multiples sin punto flotante
+PASS numero XLSX decimal entero exacto
+PASS precio ambiguo rechazado
+PASS grupo de miles invalido rechazado
+PASS fraccion CLP rechazada
+PASS venta cero rechazada
+PASS cero opcional se conserva y ausente no se inventa
+PASS stock historico desconocido y negativo sin operar inventario
+

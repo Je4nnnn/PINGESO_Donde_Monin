@@ -1,0 +1,74 @@
+﻿{
+    "version":  "0.9.2-laboratorio",
+    "build":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa092\\Builds\\20261208_012656_c29d6cc96f7a481284a87ebb777de5cb",
+    "evidence":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\A092P_20261208_012711_5814b55c5d464098a2befd66fb07814a",
+    "utc":  "2026-12-08T04:32:00.6301271Z",
+    "commercialUse":  "NO_APTO_LABORATORIO",
+    "files":  [
+                  {
+                      "file":  "CashOpenPath.exe",
+                      "sha256":  "28D6917476FB810E0A7C4696D7C22E23D58DD79695576FC6D97E17D3DBFC42CA",
+                      "bytes":  497664
+                  },
+                  {
+                      "file":  "CashOpenPath.exe.config",
+                      "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+                      "bytes":  172
+                  },
+                  {
+                      "file":  "CatalogTools.exe",
+                      "sha256":  "AE5DF8E3874CA1CA0671304975AF57365177C06AF633129363FB9DEF9B5A9F15",
+                      "bytes":  482816
+                  },
+                  {
+                      "file":  "CatalogTools.exe.config",
+                      "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+                      "bytes":  172
+                  },
+                  {
+                      "file":  "DondeMonin.Alfa092.exe",
+                      "sha256":  "02EE38FC628EA7EDDC52D35B0EF5EC2FA332FAED41C07BD4E3DBB0C8F517BBD4",
+                      "bytes":  478208
+                  },
+                  {
+                      "file":  "DondeMonin.Alfa092.exe.config",
+                      "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+                      "bytes":  172
+                  },
+                  {
+                      "file":  "fuentes_compiladas.json",
+                      "sha256":  "741AEE97FCD80AAD356F563F9A355CE883CF0266B42E90C2031BEF8F344D6B7B",
+                      "bytes":  21815
+                  },
+                  {
+                      "file":  "Maintenance.exe",
+                      "sha256":  "5AE9030B0241B9D24F68AB16D663659C1B8662120605B47F97D81F3C68BF755A",
+                      "bytes":  478720
+                  },
+                  {
+                      "file":  "Maintenance.exe.config",
+                      "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+                      "bytes":  172
+                  },
+                  {
+                      "file":  "SyncLab.exe",
+                      "sha256":  "060A624BDEA6E90B98C2526AA2F9D8C8EF2F0E443C32A30A52079B067E5B07F1",
+                      "bytes":  488448
+                  },
+                  {
+                      "file":  "SyncLab.exe.config",
+                      "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+                      "bytes":  172
+                  },
+                  {
+                      "file":  "VatFixture.exe",
+                      "sha256":  "7A60EF5BD3A0D735D953E327BA28547DB36598E343700AB8F16C12B82D694F67",
+                      "bytes":  478720
+                  },
+                  {
+                      "file":  "VatFixture.exe.config",
+                      "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+                      "bytes":  172
+                  }
+              ]
+}

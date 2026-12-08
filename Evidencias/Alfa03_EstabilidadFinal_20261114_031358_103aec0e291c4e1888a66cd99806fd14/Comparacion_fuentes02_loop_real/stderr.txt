@@ -1,0 +1,4 @@
+﻿System.Exception: Timeout en UI propia
+   en SalesUiTests.Pump(Func`1 ready)
+   en SalesUiTests.Main(String[] args)
+

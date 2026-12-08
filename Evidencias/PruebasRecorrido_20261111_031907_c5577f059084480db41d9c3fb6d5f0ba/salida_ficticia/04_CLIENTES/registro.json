@@ -1,0 +1,16 @@
+{
+    "screen":  "CLIENTES",
+    "timestamp":  "2026-11-11T03:19:08.4089496-03:00",
+    "targetPid":  123,
+    "handle":  456,
+    "status":  "NO_VERIFICADO",
+    "reason":  "RECORRIDO_FINALIZADO_POR_OPERADOR",
+    "confirmed":  false,
+    "evidence":  null,
+    "native":  null,
+    "hash":  null,
+    "exitCode":  null,
+    "structure":  "NO_VERIFICADO",
+    "functionality":  "NO_PROBADA",
+    "logFolder":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031907_c5577f059084480db41d9c3fb6d5f0ba\\salida_ficticia\\04_CLIENTES"
+}

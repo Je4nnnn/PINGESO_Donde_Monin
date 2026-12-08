@@ -1,0 +1,29 @@
+﻿PASS borrador rechaza exceso agregado
+PASS limite no deja borrador parcialmente modificado
+PASS cantidad invalida rechazada en aplicacion
+PASS edicion invalida conserva cantidad original
+PASS borrador rechaza linea 101
+PASS limite de lineas conserva total valido
+PASS inicio propio vacio sin cobro habilitado
+PASS F1 accede al codigo desde Ventas
+PASS F3 abre busqueda modal y agrega seleccion al ticket
+PASS Enter y F2 agregan varios productos con total exacto 4760
+PASS geometria y seis columnas 1366x768
+PASS geometria y seis columnas 1024x768
+PASS geometria y seis columnas 800x600
+PASS codigo desconocido no modifica ticket
+PASS busqueda por descripcion sin SQL
+PASS busqueda por codigo ignora mayusculas
+PASS seleccion de producto en busqueda
+PASS F4 y Enter actualizan cantidad con total de dominio
+PASS Supr quita solo linea seleccionada
+PASS vaciar solicita confirmacion y No conserva carrito
+PASS cierre de borrador pide confirmacion y No cancela
+PASS Si vacia sin registrar venta
+PASS editar quitar y vaciar no escriben ventas
+PASS guardado bloquea edicion doble cobro y cierre
+PASS F12 repetido durante guardado no inicia otra confirmacion
+PASS UI procesa mensajes durante espera de escritura
+PASS error conserva pendiente y ticket sin anunciar exito
+PASS reintento misma UUID confirma y limpia solo despues de commit
+

@@ -1,0 +1,8 @@
+﻿System.Exception: FAIL consulta inicial completa ciclo 0
+   en ReportsUiTests.Check(Boolean value, String text)
+   en ReportsUiTests.<Run>d__28.MoveNext()
+--- Fin del seguimiento de la pila de la ubicaci�n anterior donde se produjo la excepci�n ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en ReportsUiTests.<>c__DisplayClass3b.<<Main>b__38>d__3d.MoveNext()
+

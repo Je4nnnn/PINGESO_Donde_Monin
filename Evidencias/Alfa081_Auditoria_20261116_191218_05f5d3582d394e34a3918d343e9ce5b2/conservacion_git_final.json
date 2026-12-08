@@ -1,0 +1,14 @@
+{
+  "commit": "87e3fba763b68d9a6caef0fba634119fdcacfe33",
+  "selectedByteVerifiedFiles": 90,
+  "tracked": 93,
+  "remoteCount": 0,
+  "clean": true,
+  "previousFiles": 1026,
+  "previousDifferences": 0,
+  "previousNewFilesInInitialScope": 0,
+  "oldHiddenGitMetadata": "excluded from initial hash scope; commit/status/remotes verified separately",
+  "oldGitCommit": "8c26ecdf9412cb24c744412558adebded1fb8d8e",
+  "rootGitExists": false,
+  "exitCode": 0
+}

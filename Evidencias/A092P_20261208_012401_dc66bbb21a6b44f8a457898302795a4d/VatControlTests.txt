@@ -1,0 +1,21 @@
+﻿PASS Caso 1a: venta $1.000 -> neto $840, IVA $160
+PASS Caso 1b: venta $2.500 -> neto $2.101, IVA $399
+PASS Snapshot inmutable guarda IVA $160 para venta $1.000
+PASS Snapshot inmutable guarda IVA $399 para venta $2.500
+PASS Trigger impide modificar sale_vat_snapshot
+PASS Trigger impide borrar sale_vat_snapshot
+PASS Enero 2026 suma IVA $160 + $399 = $559
+PASS Antes de anular venta $5.000 suma IVA $798
+PASS Caso 2: venta anulada queda fuera del debito IVA del mes
+PASS Caso 3: venta 31-ene 23:30 Chile (01-feb 02:30 UTC) cuenta en enero y no en febrero
+PASS Verificacion monto exacto $626.316 -> IVA $100.000
+PASS Caso 4: debito $100.000 - credito $30.000 -> a pagar $70.000
+PASS Caso 6: gasto BOLETA $10.000 va a costos y no reduce IVA a pagar
+PASS Verificacion monto exacto $125.263 -> IVA $20.000
+PASS Caso 5a: debito $20.000 y credito $50.000 -> a pagar $0 y remanente $30.000
+PASS Verificacion monto exacto $313.158 -> IVA $50.000
+PASS Caso 5b: remanente $30.000 se descuenta automaticamente el mes siguiente
+PASS Fecha limite F29 de abril es el 20 de mayo
+PASS Aviso legal obligatorio F29 presente
+PASS Controles visuales de Control IVA Pro Pyme presentes
+

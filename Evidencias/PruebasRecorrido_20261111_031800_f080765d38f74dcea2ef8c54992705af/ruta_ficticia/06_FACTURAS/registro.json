@@ -1,0 +1,16 @@
+{
+    "screen":  "FACTURAS",
+    "timestamp":  "2026-11-11T03:18:01.1769454-03:00",
+    "targetPid":  123,
+    "handle":  456,
+    "status":  "TECNICO_OK",
+    "reason":  "MODULO_DECLARADO; ASOCIACION_FUNCIONAL_NO_VERIFICADA",
+    "confirmed":  true,
+    "evidence":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031800_f080765d38f74dcea2ef8c54992705af\\ruta_ficticia\\captura_FACTURAS",
+    "native":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031800_f080765d38f74dcea2ef8c54992705af\\ruta_ficticia\\captura_FACTURAS\\native.json",
+    "hash":  "9229A510B81B2ABDA4C135CD67DCB015512179AE695C52C04CFC960BF227DB8E",
+    "exitCode":  0,
+    "structure":  "ESTRUCTURA_REGISTRADA",
+    "functionality":  "NO_PROBADA",
+    "logFolder":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031800_f080765d38f74dcea2ef8c54992705af\\ruta_ficticia\\06_FACTURAS"
+}

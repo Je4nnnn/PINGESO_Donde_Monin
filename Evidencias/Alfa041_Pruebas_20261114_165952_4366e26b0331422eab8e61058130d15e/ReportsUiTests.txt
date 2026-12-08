@@ -1,0 +1,249 @@
+﻿PASS navegacion Reportes IVA integrada sin reemplazar Ventas Productos
+PASS Reportes modeless mantiene Ventas disponible ciclo 0
+PASS consulta inicial completa ciclo 0
+PASS UI reporte sin ventas
+PASS venta confirmada con Reportes abierto; vista anterior explicita
+PASS refresco repetido DataGridView conserva detalle
+PASS Reportes geometria 1366 ciclo 0
+PASS Reportes geometria 800 ciclo 0
+PASS cierre Reportes sin operaciones pendientes ciclo 0
+PASS Reportes modeless mantiene Ventas disponible ciclo 1
+PASS consulta inicial completa ciclo 1
+PASS refresco repetido DataGridView conserva detalle
+PASS cierre pendiente cancelado sin destruir controles ni bloquear Ventas
+PASS SQLite BUSY manejado y loop UI sigue procesando mensajes
+PASS error no deja exportar resultado obsoleto o parcial
+PASS UI recupera consulta tras error controlado
+PASS Reportes geometria 1366 ciclo 1
+PASS Reportes geometria 800 ciclo 1
+PASS cierre Reportes sin operaciones pendientes ciclo 1
+PASS Reportes modeless mantiene Ventas disponible ciclo 2
+PASS consulta inicial completa ciclo 2
+PASS refresco repetido DataGridView conserva detalle
+PASS Reportes geometria 1366 ciclo 2
+PASS Reportes geometria 800 ciclo 2
+PASS cierre Reportes sin operaciones pendientes ciclo 2
+PASS Reportes modeless mantiene Ventas disponible ciclo 3
+PASS consulta inicial completa ciclo 3
+PASS refresco repetido DataGridView conserva detalle
+PASS Reportes geometria 1366 ciclo 3
+PASS Reportes geometria 800 ciclo 3
+PASS cierre Reportes sin operaciones pendientes ciclo 3
+PASS IVA UI muestra bruto persistido
+PASS IVA UI separa estimacion de impuesto definitivo
+PASS supuestos y tratamiento pendiente visibles
+PASS F1 desde IVA regresa a Ventas
+PASS F6 integra Productos en la principal
+PASS F1 desde Productos vuelve sin cerrar modulo
+PASS F7 abre Reportes integrado
+PASS Esc desde Reportes regresa inmediato a Ventas
+PASS F9 abre IVA preservando instancia
+PASS regreso inmediato Ventas 0
+PASS IVA reutiliza instancia 0
+PASS regreso inmediato Ventas 1
+PASS IVA reutiliza instancia 1
+PASS regreso inmediato Ventas 2
+PASS IVA reutiliza instancia 2
+PASS regreso inmediato Ventas 3
+PASS IVA reutiliza instancia 3
+PASS regreso inmediato Ventas 4
+PASS IVA reutiliza instancia 4
+PASS regreso inmediato Ventas 5
+PASS IVA reutiliza instancia 5
+PASS regreso inmediato Ventas 6
+PASS IVA reutiliza instancia 6
+PASS regreso inmediato Ventas 7
+PASS IVA reutiliza instancia 7
+PASS regreso inmediato Ventas 8
+PASS IVA reutiliza instancia 8
+PASS regreso inmediato Ventas 9
+PASS IVA reutiliza instancia 9
+PASS regreso inmediato Ventas 10
+PASS IVA reutiliza instancia 10
+PASS regreso inmediato Ventas 11
+PASS IVA reutiliza instancia 11
+PASS regreso inmediato Ventas 12
+PASS IVA reutiliza instancia 12
+PASS regreso inmediato Ventas 13
+PASS IVA reutiliza instancia 13
+PASS regreso inmediato Ventas 14
+PASS IVA reutiliza instancia 14
+PASS regreso inmediato Ventas 15
+PASS IVA reutiliza instancia 15
+PASS regreso inmediato Ventas 16
+PASS IVA reutiliza instancia 16
+PASS regreso inmediato Ventas 17
+PASS IVA reutiliza instancia 17
+PASS regreso inmediato Ventas 18
+PASS IVA reutiliza instancia 18
+PASS regreso inmediato Ventas 19
+PASS IVA reutiliza instancia 19
+PASS regreso inmediato Ventas 20
+PASS IVA reutiliza instancia 20
+PASS regreso inmediato Ventas 21
+PASS IVA reutiliza instancia 21
+PASS regreso inmediato Ventas 22
+PASS IVA reutiliza instancia 22
+PASS regreso inmediato Ventas 23
+PASS IVA reutiliza instancia 23
+PASS regreso inmediato Ventas 24
+PASS IVA reutiliza instancia 24
+PASS regreso inmediato Ventas 25
+PASS IVA reutiliza instancia 25
+PASS regreso inmediato Ventas 26
+PASS IVA reutiliza instancia 26
+PASS regreso inmediato Ventas 27
+PASS IVA reutiliza instancia 27
+PASS regreso inmediato Ventas 28
+PASS IVA reutiliza instancia 28
+PASS regreso inmediato Ventas 29
+PASS IVA reutiliza instancia 29
+PASS regreso inmediato Ventas 30
+PASS IVA reutiliza instancia 30
+PASS regreso inmediato Ventas 31
+PASS IVA reutiliza instancia 31
+PASS regreso inmediato Ventas 32
+PASS IVA reutiliza instancia 32
+PASS regreso inmediato Ventas 33
+PASS IVA reutiliza instancia 33
+PASS regreso inmediato Ventas 34
+PASS IVA reutiliza instancia 34
+PASS regreso inmediato Ventas 35
+PASS IVA reutiliza instancia 35
+PASS regreso inmediato Ventas 36
+PASS IVA reutiliza instancia 36
+PASS regreso inmediato Ventas 37
+PASS IVA reutiliza instancia 37
+PASS regreso inmediato Ventas 38
+PASS IVA reutiliza instancia 38
+PASS regreso inmediato Ventas 39
+PASS IVA reutiliza instancia 39
+PASS regreso inmediato Ventas 40
+PASS IVA reutiliza instancia 40
+PASS regreso inmediato Ventas 41
+PASS IVA reutiliza instancia 41
+PASS regreso inmediato Ventas 42
+PASS IVA reutiliza instancia 42
+PASS regreso inmediato Ventas 43
+PASS IVA reutiliza instancia 43
+PASS regreso inmediato Ventas 44
+PASS IVA reutiliza instancia 44
+PASS regreso inmediato Ventas 45
+PASS IVA reutiliza instancia 45
+PASS regreso inmediato Ventas 46
+PASS IVA reutiliza instancia 46
+PASS regreso inmediato Ventas 47
+PASS IVA reutiliza instancia 47
+PASS regreso inmediato Ventas 48
+PASS IVA reutiliza instancia 48
+PASS regreso inmediato Ventas 49
+PASS IVA reutiliza instancia 49
+PASS regreso inmediato Ventas 50
+PASS IVA reutiliza instancia 50
+PASS regreso inmediato Ventas 51
+PASS IVA reutiliza instancia 51
+PASS regreso inmediato Ventas 52
+PASS IVA reutiliza instancia 52
+PASS regreso inmediato Ventas 53
+PASS IVA reutiliza instancia 53
+PASS regreso inmediato Ventas 54
+PASS IVA reutiliza instancia 54
+PASS regreso inmediato Ventas 55
+PASS IVA reutiliza instancia 55
+PASS regreso inmediato Ventas 56
+PASS IVA reutiliza instancia 56
+PASS regreso inmediato Ventas 57
+PASS IVA reutiliza instancia 57
+PASS regreso inmediato Ventas 58
+PASS IVA reutiliza instancia 58
+PASS regreso inmediato Ventas 59
+PASS IVA reutiliza instancia 59
+PASS regreso inmediato Ventas 60
+PASS IVA reutiliza instancia 60
+PASS regreso inmediato Ventas 61
+PASS IVA reutiliza instancia 61
+PASS regreso inmediato Ventas 62
+PASS IVA reutiliza instancia 62
+PASS regreso inmediato Ventas 63
+PASS IVA reutiliza instancia 63
+PASS regreso inmediato Ventas 64
+PASS IVA reutiliza instancia 64
+PASS regreso inmediato Ventas 65
+PASS IVA reutiliza instancia 65
+PASS regreso inmediato Ventas 66
+PASS IVA reutiliza instancia 66
+PASS regreso inmediato Ventas 67
+PASS IVA reutiliza instancia 67
+PASS regreso inmediato Ventas 68
+PASS IVA reutiliza instancia 68
+PASS regreso inmediato Ventas 69
+PASS IVA reutiliza instancia 69
+PASS regreso inmediato Ventas 70
+PASS IVA reutiliza instancia 70
+PASS regreso inmediato Ventas 71
+PASS IVA reutiliza instancia 71
+PASS regreso inmediato Ventas 72
+PASS IVA reutiliza instancia 72
+PASS regreso inmediato Ventas 73
+PASS IVA reutiliza instancia 73
+PASS regreso inmediato Ventas 74
+PASS IVA reutiliza instancia 74
+PASS regreso inmediato Ventas 75
+PASS IVA reutiliza instancia 75
+PASS regreso inmediato Ventas 76
+PASS IVA reutiliza instancia 76
+PASS regreso inmediato Ventas 77
+PASS IVA reutiliza instancia 77
+PASS regreso inmediato Ventas 78
+PASS IVA reutiliza instancia 78
+PASS regreso inmediato Ventas 79
+PASS IVA reutiliza instancia 79
+PASS regreso inmediato Ventas 80
+PASS IVA reutiliza instancia 80
+PASS regreso inmediato Ventas 81
+PASS IVA reutiliza instancia 81
+PASS regreso inmediato Ventas 82
+PASS IVA reutiliza instancia 82
+PASS regreso inmediato Ventas 83
+PASS IVA reutiliza instancia 83
+PASS regreso inmediato Ventas 84
+PASS IVA reutiliza instancia 84
+PASS regreso inmediato Ventas 85
+PASS IVA reutiliza instancia 85
+PASS regreso inmediato Ventas 86
+PASS IVA reutiliza instancia 86
+PASS regreso inmediato Ventas 87
+PASS IVA reutiliza instancia 87
+PASS regreso inmediato Ventas 88
+PASS IVA reutiliza instancia 88
+PASS regreso inmediato Ventas 89
+PASS IVA reutiliza instancia 89
+PASS regreso inmediato Ventas 90
+PASS IVA reutiliza instancia 90
+PASS regreso inmediato Ventas 91
+PASS IVA reutiliza instancia 91
+PASS regreso inmediato Ventas 92
+PASS IVA reutiliza instancia 92
+PASS regreso inmediato Ventas 93
+PASS IVA reutiliza instancia 93
+PASS regreso inmediato Ventas 94
+PASS IVA reutiliza instancia 94
+PASS regreso inmediato Ventas 95
+PASS IVA reutiliza instancia 95
+PASS regreso inmediato Ventas 96
+PASS IVA reutiliza instancia 96
+PASS regreso inmediato Ventas 97
+PASS IVA reutiliza instancia 97
+PASS regreso inmediato Ventas 98
+PASS IVA reutiliza instancia 98
+PASS regreso inmediato Ventas 99
+PASS IVA reutiliza instancia 99
+PASS navegacion repetida no acumula formularios
+METRICA_200_CAMBIOS_MS=1128 WORKING_SET_ANTES=54824960 DESPUES=55328768 HANDLES=514
+PASS IVA integrado al contenedor principal
+PASS cierre principal tras consultas
+PASS reapertura conserva venta y reporte IVA
+PASS regresion DataGridView sin accesos cruzados ni excepcion critica; eventos=341
+PASS error de consulta registrado localmente
+PASS TOTAL 246
+

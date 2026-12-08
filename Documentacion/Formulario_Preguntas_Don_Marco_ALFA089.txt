@@ -1,0 +1,265 @@
+================================================================================
+              DONDE MONIN - FORMULARIO DE REUNION CON DON MARCO
+           Levantamiento de decisiones para pasar de laboratorio a piloto
+================================================================================
+
+  Version demostrada : ALFA 0.8.9 (solo laboratorio, datos ficticios)
+  Fecha de reunion   : ____ / ____ / 2026
+  Participantes      : ________________________________________________________
+
+  RECORDATORIO ANTES DE EMPEZAR:
+  - Aclarar que esta version es de LABORATORIO (no emite boletas SII ni F29).
+  - Anotar las respuestas tal como las diga Don Marco (sin suponer acuerdos).
+  - En la demo de IVA, pedirle que explique las cifras con sus palabras ANTES
+    de explicarselas nosotros.
+
+================================================================================
+  SECCION 1: IVA, IMPUESTOS, BOLETAS Y "DINERO A RESERVAR" (PRIORIDAD ALTA)
+================================================================================
+
+  01. Regimen tributario y declaracion mensual (F29)
+      (Antecedente: revisa facturas, IVA credito y debito en el SII para F29).
+      - Bajo que regimen tributario opera exactamente el negocio?
+        [ ] Pro Pyme General   [ ] Pro Pyme Transparente   [ ] Otro: __________
+      - El F29 lo declara usted directamente o alguien lo revisa?
+        Respuesta: ____________________________________________________________
+
+  02. Precios con IVA incluido y productos especiales
+      - Todos los precios de venta en el POS ya incluyen el 19% de IVA?
+        [ ] Si, todos incluyen IVA   [ ] No / Hay excepciones
+      - Hay productos exentos, no afectos o con tasa distinta? Cuales?
+        Respuesta: ____________________________________________________________
+
+  03. Boletas electronicas por venta
+      - Hoy como emite la boleta electronica al cliente en los carros?
+        [ ] Maquina Getnet / Mercado Pago   [ ] App e-Boleta SII   [ ] Otro
+      - El POS solo registra la venta interna o necesita anotar/vincular algo
+        de la boleta?
+        Respuesta: ____________________________________________________________
+
+  04. Que significa exactamente "dinero que debo reservar" para el IVA
+      - Al mirar el modulo de IVA, prefiere apartar:
+        [ ] El 100% del IVA de las ventas (mas conservador)
+        [ ] IVA de ventas menos IVA de compras con factura validada
+        [ ] Otro criterio: ____________________________________________________
+      - Le quedo clara la pantalla de IVA? Que palabras o titulos cambiaria?
+        Respuesta: ____________________________________________________________
+
+  05. Contraste con el SII y cierre del mes
+      - Que pantalla o archivo del SII mira al final del mes para comparar?
+        [ ] Registro de Compras y Ventas (RCV)   [ ] Propuesta F29   [ ] Otro
+      - Su corte mensual es siempre del dia 1 al ultimo dia del mes?
+        [ ] Si   [ ] No, uso otro rango: ______________________________________
+      - Necesita arrastrar remanente de credito fiscal de meses anteriores?
+        [ ] Si   [ ] No   [ ] No estoy seguro
+      - Quiere ver solo el IVA acumulado real o tambien una proyeccion a fin
+        de mes?
+        [ ] Solo acumulado real   [ ] Acumulado + proyeccion
+
+================================================================================
+  SECCION 2: COMPRAS, FACTURAS Y CREDITO FISCAL
+================================================================================
+
+  06. Como y con que frecuencia ingresara las compras
+      (Antecedente: hoy anota compras por proveedor en Excel).
+      - Quien registrara las compras en el sistema? ___________________________
+      - Cada cuanto las ingresaria?
+        [ ] Cada vez que compra   [ ] Semanal   [ ] A fin de mes
+      - Como le resulta mas comodo cargarlas?
+        [ ] Una por una en el programa
+        [ ] Importando su planilla Excel / CSV
+        [ ] Importando el archivo del Registro de Compras del SII
+
+  07. Compras compartidas entre los 2 carros (PREGUNTA CLAVE)
+      (Antecedente: compra insumos al por mayor, prepara en casa y abastece
+      ambos food trucks).
+      - Cuando una factura sirve para los DOS carros, como quiere verla?
+        [ ] Como "COMPARTIDO / Negocio general" (suma al IVA global)
+        [ ] Dividida o asignada a un carro especifico
+        Comentarios: __________________________________________________________
+
+  08. Tipos de documentos y lugar de ingreso
+      - Ademas de facturas afectas, registra notas de credito, notas de debito,
+        facturas exentas o gastos generales (arriendo, luz, bencina, eventos)?
+        Respuesta: ____________________________________________________________
+      - Donde prefiere ingresar y revisar las compras?
+        [ ] En el PC Windows   [ ] En el panel web desde el Mac   [ ] En ambos
+
+================================================================================
+  SECCION 3: SINCRONIZACION, SERVIDOR WEB, MAC Y LOCALES VARIABLES
+================================================================================
+  (Situacion confirmada: los PCs quedan fijos en los carros y reciben red
+  ocasional con el celular; el Mac esta en casa y se enciende solo a ratos).
+
+  09. Opcion de servidor / panel web para ver desde el Mac o celular
+      (Explicar: como carros y Mac no coinciden en la misma red ni encendidos
+      a la misma hora, se necesita un "buzon central" siempre despierto).
+      - Cual alternativa prefiere para comenzar?
+        [ ] Opcion 1 ($0/mes inicial): Capa gratuita siempre activa en Internet
+            con HTTPS (ej. Cloudflare Workers + D1). Sirve para Mac y celular
+            a cualquier hora; migrable a servidor propio despues sin cambiar
+            el POS.
+        [ ] Opcion 2 (bajo costo mensual): Servidor privado economico (VPS /
+            PostgreSQL administrado, pocos dolares/mes) con control total y
+            respaldos programados.
+        [ ] Otra preferencia / comentarios sobre presupuesto mensual maximo:
+            ___________________________________________________________________
+
+  10. Nombres de carros y politica para locales inactivos
+      - Como quiere que se llamen oficialmente los 2 carros hoy en el sistema?
+        Carro 1: _______________________   Carro 2: _______________________
+      - Contempla sumar un 3er carro o punto temporal (eventos/bodega)?
+        Respuesta: ____________________________________________________________
+      - Si un carro queda INACTIVO (fuera de temporada o vendido), al ver el
+        total del mes/ano en el Mac, prefiere que por defecto:
+        [ ] Incluya las ventas historicas de ese carro
+        [ ] Lo excluya por defecto (con casilla opcional para incluirlo)
+
+  11. Rutina en el Mac / celular y conectividad real en terreno
+      - Que modelo de Mac y navegador usa? (ej. Safari / Brave / Chrome)
+        Respuesta: ____________________________________________________________
+      - Que 3 o 4 cifras quiere ver primero apenas abre el panel?
+        Respuesta: ____________________________________________________________
+      - En los eventos masivos, cuanto rato puede pasar un carro sin senal?
+        Y cada cuanto espera ver las ventas reflejadas en el Mac?
+        Respuesta: ____________________________________________________________
+      - Le quedo claro el aviso de "puede haber ventas pendientes de envio /
+        no es tiempo real"?
+        [ ] Si   [ ] Prefiero otro texto: _____________________________________
+
+================================================================================
+  SECCION 4: OPERACION DIARIA EN CAJA, PAGOS, ANULACIONES Y PERMISOS
+================================================================================
+
+  12. Medios de pago y maquinas de tarjeta
+      (Antecedente: efectivo, debito, credito, transferencias ocasionales;
+      menciono Getnet, Mercado Pago y un tercero parecido a "SumUp").
+      - El tercer terminal es SumUp? [ ] Si   [ ] No, es: _____________________
+      - Le basta separar Efectivo / Debito / Credito / Transferencia, o
+        necesita separar tambien por maquina (Getnet vs Mercado Pago vs SumUp)?
+        [ ] Basta por medio de pago   [ ] Necesita separar por maquina
+      - Se hacen pagos combinados (ej. mitad efectivo, mitad tarjeta)?
+        [ ] Si, seguido   [ ] A veces   [ ] Nunca
+
+  13. Descuentos, promociones y precios manuales
+      - Todo se vende por unidad y precio fijo, o necesita aplicar descuentos,
+        promociones, combos o cambiar un precio al momento de cobrar?
+        Respuesta: ____________________________________________________________
+
+  14. Corte de caja, errores y anulaciones
+      - El fondo inicial de la manana es siempre fijo o cambia cada dia?
+        Respuesta: ____________________________________________________________
+      - Si alguien se equivoca al digitar una venta o el cliente pide cambio:
+        Quien puede anularla?  [ ] Solo Don Marco   [ ] Tambien el cajero
+      - Si el turno ya estaba cerrado, como manejan la devolucion de dinero?
+        Respuesta: ____________________________________________________________
+
+  15. Cuentas de usuario y permisos para trabajadores / familiares
+      Marcar que SI puede hacer un Operador/Cajero (sin clave de Don Marco):
+        [ ] Vender                    [ ] Abrir y cerrar su turno
+        [ ] Ver total vendido del dia [ ] Anular ventas
+        [ ] Cambiar precios           [ ] Modificar stock / registrar mermas
+        [ ] Ver pantalla de IVA       [ ] Ver costos o compras
+      Comentarios sobre perfiles: _____________________________________________
+
+  16. Impresora de tickets y lector de codigo de barras
+      - Usan impresora termica de tickets en los carros?
+        [ ] No   [ ] Si -> Modelo / conexion (USB/BT): ________________________
+      - Usan lector de codigo de barras?
+        [ ] No   [ ] Si -> Modelo / conexion: _________________________________
+
+================================================================================
+  SECCION 5: CATALOGO REAL, INVENTARIO, MERMAS Y PACKS / COMBOS
+================================================================================
+
+  17. Catalogo vigente de productos
+      (Antecedente: existe una exportacion previa de 82 productos).
+      - Tiene un Excel actualizado con los productos y precios vigentes hoy?
+        [ ] Si   [ ] No, habria que actualizarlo
+      - Nos autoriza a recibir una copia para preparar la importacion segura?
+        [ ] Si   [ ] Mas adelante
+
+  18. Reglas exactas de PACKS / productos compuestos (NO INVENTAR)
+      (Antecedente: packs como producto + vaso + cuchara + bombilla, donde
+      algunos componentes controlan stock y otros no).
+      - Que productos exactos son packs o combos hoy?
+        _______________________________________________________________________
+      - Que insumos deben descontarse automaticamente al vender cada pack?
+        _______________________________________________________________________
+      - Si un componente controlado llega a 0 (ej. vasos), que debe pasar?
+        [ ] Bloquear la venta   [ ] Permitir vender mostrando advertencia
+
+  19. Stock negativo, minimos, transferencias y mermas
+      - En productos normales, si el stock llega a 0:
+        [ ] Bloquear venta   [ ] Permitir stock negativo con aviso
+      - Quiere alertas de stock minimo? Donde?
+        [ ] En el POS   [ ] En el panel del Mac   [ ] En ambos   [ ] No
+      - Cuando mueve mercaderia de un carro a otro, necesita una pantalla de
+        "Transferencia entre carros" o le basta salida en uno y entrada en otro?
+        Respuesta: ____________________________________________________________
+      - Le sirve el registro de Mermas (ej. barquillos rotos)? Necesita
+        separar merma/dano de consumo interno?
+        Respuesta: ____________________________________________________________
+
+================================================================================
+  SECCION 6: REPORTES, EQUIPOS FISICOS, RESPALDOS Y CRITERIOS DE EXITO
+================================================================================
+
+  20. Reportes que descarga y comparte
+      (Antecedente: hoy arregla reportes en Excel; le gusta comparar con el
+      ano anterior).
+      - Que le parecio el resumen HTML imprimible a PDF y el CSV mostrados?
+        Respuesta: ____________________________________________________________
+      - Que formato prefiere compartir y con quien?
+        [ ] PDF   [ ] Excel / CSV   [ ] Imagen/captura   Con quien: ___________
+      - Que dato o comparativa (ej. mes actual vs ano anterior) considera
+        indispensable agregar?
+        Respuesta: ____________________________________________________________
+
+  21. Computadores reales de los carros y velocidad exigida
+      (Antecedente: un PC identificado es Lenovo C225, AMD E-450, 4 GB RAM).
+      - Que computador tiene exactamente cada carro hoy?
+        Carro 1: ______________________________________________________________
+        Carro 2: ______________________________________________________________
+      - En un evento masivo (dia pico), cuantas ventas hace aprox. por carro
+        y cuantos segundos maximo puede demorar un cobro?
+        Ventas dia pico: _________   Tiempo max. por venta: _________ segundos
+
+  22. Respaldos ante fallas de computador o corte de luz
+      - Tiene un pendrive o disco externo para guardar respaldos locales?
+        [ ] Si   [ ] No
+      - Quien haria el respaldo y cada cuanto (diario / semanal)?
+        Respuesta: ____________________________________________________________
+
+  23. Top 3 prioridades y condiciones para dejar Eleventa
+      - De todo lo que vio hoy, cuales son las 3 cosas MAS importantes que
+        tienen que quedar impecables primero?
+        1) ____________________________________________________________________
+        2) ____________________________________________________________________
+        3) ____________________________________________________________________
+      - Que necesita comprobar funcionando en terreno (ej. una jornada piloto
+        en paralelo) para sentirse tranquilo de pasar a usar DONDE MONIN?
+        Respuesta: ____________________________________________________________
+
+================================================================================
+  CIERRE DE REUNION - COMPROMISOS Y MATERIALES A RECIBIR
+================================================================================
+
+  Comprension de la pantalla IVA (antes de explicarle):
+  [ ] Entendio todo sin ayuda   [ ] Hubo dudas en: ____________________________
+
+  Materiales que Don Marco autoriza a compartir (marcar los acordados):
+  [ ] Excel con catalogo y precios vigentes
+  [ ] Ejemplo anonimizado de su planilla actual de compras / reportes
+  [ ] Lista de packs / combos con componentes controlados
+  [ ] Ejemplo anonimizado de pantalla/archivo SII de fin de mes
+
+  Fechas tentativas para pruebas fisicas (con datos ficticios):
+  - Prueba presencial en PC Lenovo : ____ / ____ / 2026
+  - Prueba del panel en su Mac     : ____ / ____ / 2026
+
+  Notas libres / cambios de interfaz o texto solicitados por Don Marco:
+  ______________________________________________________________________________
+  ______________________________________________________________________________
+  ______________________________________________________________________________
+================================================================================

@@ -1,0 +1,12 @@
+﻿Traceback (most recent call last):
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa081\Integracion\test_sync081.py", line 191, in <module>
+    if __name__=='__main__': main()
+                             ~~~~^^
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa081\Integracion\test_sync081.py", line 66, in main
+    check(sql(local(label),'SELECT sum(attempts) FROM sync_outbox')==attempts,'Backoff no reintenta antes de plazo '+label)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa081\Integracion\test_sync081.py", line 25, in check
+    if not ok: raise AssertionError(name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Backoff no reintenta antes de plazo FoodTruck01
+

@@ -1,0 +1,6 @@
+﻿DondeMonin.Alfa01.Persistence.StorageException: Almacenamiento: preparar (SQLite 5)
+   en DondeMonin.Alfa01.Persistence.Statement..ctor(Db db, String sql, Object[] args)
+   en DondeMonin.Alfa04.Reports.TaxSnapshot.ReadSettings(Db db)
+   en DondeMonin.Alfa04.Reports.SalesReports.Query(DateTime start, DateTime end)
+   en ReportsTests.Main(String[] args)
+

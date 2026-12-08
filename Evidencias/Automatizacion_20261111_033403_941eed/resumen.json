@@ -1,0 +1,15 @@
+﻿{
+    "timestamp":  "2026-11-11T03:34:03.7831677-03:00",
+    "screenDeclaredByOperator":  "CONFIGURACION",
+    "targetPid":  20648,
+    "selectedHandle":  1378186,
+    "results":  [
+                    {
+                        "mode":  "native",
+                        "exitCode":  0,
+                        "timeout":  false,
+                        "elapsedMs":  147,
+                        "jsonPresent":  true
+                    }
+                ]
+}

@@ -1,0 +1,20 @@
+﻿Campo;Valor
+GeneradoUTC;2026-11-25T04:54:24.7448702Z
+Desde;2026-11-01
+Hasta;2026-11-30
+Alcance;SQLite local - operaciones confirmadas y compras locales, no consolidado
+VentasCLP;23800
+AfectasCLP;23800
+ExentasCLP;0
+NoAfectasCLP;0
+SinClasificarCLP;0
+IVAConocidoParcialCLP;3800
+HipoteticoSoloSinClasificar19CLP;0
+ComprasActivasCantidad;4
+ComprasValidadasRespaldoLabCantidad;2
+ComprasPendientesRevisionCantidad;0
+IVAComprasRespaldoLabCLP;1520
+IVAComprasPendienteRevisionCLP;0
+CreditoComprasSII;NO DETERMINADO
+IVAAproximadoAPagar;NO DETERMINADO
+Advertencia;Crédito de compras corresponde solo a respaldo de laboratorio, sin validación SII ni remanentes previos. IVA a pagar NO DETERMINADO. Esta reserva es orientativa, no el monto definitivo del SII.

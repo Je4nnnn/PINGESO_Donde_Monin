@@ -1,0 +1,7 @@
+2026-11-14T07:43:26.6569843Z tid=1 System.Exception: FAIL consulta inicial completa ciclo 0
+   en ReportsUiTests.Check(Boolean value, String text)
+2026-11-14T07:43:26.6810410Z tid=1 System.Exception: FAIL consulta inicial completa ciclo 0
+   en ReportsUiTests.Check(Boolean value, String text)
+   en ReportsUiTests.<Run>d__28.MoveNext()
+--- Fin del seguimiento de la pila de la ubicación anterior donde se produjo la excepción ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)

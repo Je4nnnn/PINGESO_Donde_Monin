@@ -1,0 +1,14 @@
+{
+  "exitCode": 0,
+  "commit": "44ae081e72304e52f51e309968e71e8bfeed69c6",
+  "selectedFilesByteVerified": 93,
+  "source081FilesUnchanged": 96,
+  "affectedProfilesUnchanged": true,
+  "originalPendingPreserved": true,
+  "archivedCopyBytesIdentical": true,
+  "manualPreparedCopyUntestedAndInitial": true,
+  "buildInputsUnchanged": true,
+  "releaseMatchesBuild": true,
+  "remotes": 0,
+  "gitClean": true
+}

@@ -1,0 +1,64 @@
+﻿{
+    "timestamp":  "2026-11-11T02:21:17.0808590-03:00",
+    "before":  ".\\Evidencias\\Automatizacion_20261111_021441_a9299b\\native.json",
+    "after":  ".\\Evidencias\\Automatizacion_20261111_022044_37bf4c\\native.json",
+    "selectedStateBefore":  {
+                                "handle":  1378186,
+                                "parent":  2230040,
+                                "visible":  false,
+                                "enabled":  true,
+                                "minimized":  false,
+                                "maximized":  true,
+                                "class":  "TfrmPrin",
+                                "bounds":  [
+                                               0,
+                                               0,
+                                               1920,
+                                               1080
+                                           ],
+                                "title":  "[omitido: puede contener informacion privada]"
+                            },
+    "selectedStateAfter":  {
+                               "handle":  1378186,
+                               "parent":  2230040,
+                               "visible":  false,
+                               "enabled":  true,
+                               "minimized":  false,
+                               "maximized":  true,
+                               "class":  "TfrmPrin",
+                               "bounds":  [
+                                              0,
+                                              0,
+                                              1920,
+                                              1080
+                                          ],
+                               "title":  "[omitido: puede contener informacion privada]"
+                           },
+    "changes":  [
+                    {
+                        "handle":  "395562",
+                        "change":  "changed",
+                        "class":  "TFourthHintPanel",
+                        "fields":  [
+                                       "bounds"
+                                   ]
+                    },
+                    {
+                        "handle":  "395396",
+                        "change":  "changed",
+                        "class":  "TFlatPanel",
+                        "fields":  [
+                                       "bounds"
+                                   ]
+                    },
+                    {
+                        "handle":  "395312",
+                        "change":  "changed",
+                        "class":  "TFlatPanel",
+                        "fields":  [
+                                       "bounds"
+                                   ]
+                    }
+                ],
+    "scope":  "Geometria y estructura; no detecta texto/pixeles. Handles reutilizables; comparar sesiones continuas."
+}

@@ -1,0 +1,1 @@
+InvalidOperationException: Ejecutable no verificado

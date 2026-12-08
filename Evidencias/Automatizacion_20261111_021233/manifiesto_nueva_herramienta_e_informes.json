@@ -1,0 +1,58 @@
+﻿[
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\DIAGNOSTICO_AUTOMATIZACION_ELEVENTA.md",
+        "sha256":  "875BC30489D9D4C1C14FE3FB00F7EE07F3F71818DF718AF69D437BD158E63E2D"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\RESULTADOS_INSPECCION_INTERACTIVA.md",
+        "sha256":  "41F037D561EDCECD0A91CC208AC1834C955BF10AD6F5AF0EA21EFB45D3CD032F"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\PLAN_ANALISIS_MODULOS.md",
+        "sha256":  "A17E917ACA5F6DCB5243D0A0EF3B122904811C1FDD1C63187FF45B4E38720CAA"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\README.md",
+        "sha256":  "BD7F98FC73E299BE09C42688E96CA818158DC3DC49D78806BE98FD682F629FF9"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\CompararCapturas.ps1",
+        "sha256":  "C82761F3D7ED7D125EC14B55896D50E7E067FE9D022501AFAA3DFBA234D6E461"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\EjecutarDiagnostico.ps1",
+        "sha256":  "E0103BF0F929FEEF5CD03189296AFBBD06D71E9BDD40071C8227B85A2D77C874"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-330df3d4.exe",
+        "sha256":  "45DB9424D5C419C57EF955D7B1CB2D37E1B269F0241BE6C7DB2DFCA3A09F5647"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-3d00014c.exe",
+        "sha256":  "886FFA9C76B6E227D66F291D7ED519FCA26B4E3673477531C305F2C10AC3AC3A"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-416cf118.exe",
+        "sha256":  "4AD688632F21B04B0061A93E976FE9F1D24D06D08F79975CE9059B8DE808EA33"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-7e151e17.exe",
+        "sha256":  "CF79696189A97D7AA306A4D66A034DB3B6E70112BBED2C9EEB4F7E61EF000F34"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-911c51b5.exe",
+        "sha256":  "35ED818AB39EC581ADCC75FAC389E8F5AE05C87304897767621B103D7A048EFC"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-dd66cc27.exe",
+        "sha256":  "4DE2E5FC68C633B93E047270172D81EEDF8C5BA2216551F4D811260D307C8D1C"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\InspectorAvanzado.cs",
+        "sha256":  "CDCFC3ADBB6387A487143F66BBDB217279FBB9F265200EAE314580A1276973CD"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\README.md",
+        "sha256":  "BD7F98FC73E299BE09C42688E96CA818158DC3DC49D78806BE98FD682F629FF9"
+    }
+]

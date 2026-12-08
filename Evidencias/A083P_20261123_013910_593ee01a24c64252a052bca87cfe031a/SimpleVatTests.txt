@@ -1,0 +1,23 @@
+﻿PASS Periodo vacio sin ventas, pago sigue no determinado
+PASS Venta de 15000 confirmada y reintento sin duplicar
+PASS Sin clasificar no se interpreta como exenta ni IVA cero definitivo
+PASS Hipotesis 15000 x19/119 =2395, separada del conocido
+PASS Cambiar catalogo futuro no reclasifica venta anterior
+PASS Periodo mixto separa cuatro tratamientos
+PASS Precios UUID y fingerprint historico intactos
+PASS Hipotesis redondea por venta, no sobre bruto mensual agregado
+PASS Regimen declarado no habilita un impuesto real
+PASS Tratamiento invalido rechazado
+PASS Producto inexistente rechazado
+PASS Regimen exige documentacion
+PASS Compra sin documento validado no crea credito
+PASS Potencial no equivale a credito fiscal respaldado
+PASS Compra no acreditable excluida
+PASS Compra con montos inconsistentes rechazada
+PASS CSV identifica fecha alcance hipotesis y advertencias
+PASS CSV no sobrescribe evidencia anterior
+PASS Bloqueo de escritura no confirma clasificacion
+PASS Escritura fallida conserva clasificacion y ventas
+PASS Reinicio conserva historial y calculo
+PASS TOTAL 21
+

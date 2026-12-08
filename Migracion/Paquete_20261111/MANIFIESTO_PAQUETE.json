@@ -1,0 +1,227 @@
+﻿[
+    {
+        "path":  ".vscode\\settings.json",
+        "bytes":  147,
+        "sha256":  "3A0A6983277C165AB69C2D20051913A12F14383CED321BA4BAF595F38ABB25DA"
+    },
+    {
+        "path":  ".vscode\\tasks.json",
+        "bytes":  627,
+        "sha256":  "F4DA049CCADB27DC73624ED2C3B89B7E988B4D15409108DA6B253A9F7998AE2D"
+    },
+    {
+        "path":  "00_DIAGNOSTICO_ENTORNO.md",
+        "bytes":  4200,
+        "sha256":  "4656D5238E6F8704A5B48689651FA32A18C42350672E217DBE18C3CCE6D371DF"
+    },
+    {
+        "path":  "01_CONFIGURACION_VSCODE.md",
+        "bytes":  1295,
+        "sha256":  "C2EB27EA35C5C72A89038DD5A7DD46D3D39B07BB17E4ACD9D3C496370B41EDB0"
+    },
+    {
+        "path":  "02_INFORME_TECNICO_ELEVENTA.md",
+        "bytes":  2993,
+        "sha256":  "9CEFE8FBC2BD1083B6A7A1120F0C13F577B9F6FF199F91E2A98155C6C823E2CF"
+    },
+    {
+        "path":  "03_ESTRUCTURA_INSTALACION.md",
+        "bytes":  1431,
+        "sha256":  "9CB8E5EA8E04166C0B4C0B9DFF9D92008C1A2541D94E3B40CD205E0169E9EA88"
+    },
+    {
+        "path":  "04_MAPA_INTERFAZ.md",
+        "bytes":  1338,
+        "sha256":  "553B3867C8C0037E509B3E042C969032FE0B4461FE1B8AECB1784E49A4222A8E"
+    },
+    {
+        "path":  "05_MODULOS_FUNCIONALES.md",
+        "bytes":  716,
+        "sha256":  "115952424465E127C70ED6B26524C9FD0175A5CB918C651C460E4981B9058E4C"
+    },
+    {
+        "path":  "06_LIMITACIONES_INSPECCION.md",
+        "bytes":  1698,
+        "sha256":  "C1BCCA013E38342C658A4B863C45FADC374310AA69A9692366E39BB299AF0D15"
+    },
+    {
+        "path":  "07_REQUERIMIENTOS.md",
+        "bytes":  4207,
+        "sha256":  "119B14B08E168F785F7D151DB2E42AE068C48D621C52CF67429FA30004EB6D63"
+    },
+    {
+        "path":  "08_MATRIZ_COMPARATIVA.md",
+        "bytes":  1575,
+        "sha256":  "5CCB03A9B8DDEDC043B8824F89C1DECE75F17A82E206FE9218854CF6313E7460"
+    },
+    {
+        "path":  "09_ARQUITECTURA_PROPUESTA.md",
+        "bytes":  4857,
+        "sha256":  "5A11EDD515836A7D6092787CC71C7E92BF9E6EB2CE2B57E2859BB97C3562DF40"
+    },
+    {
+        "path":  "10_PRUEBAS_EJECUCION.md",
+        "bytes":  4164,
+        "sha256":  "26D5FDF7B6E955E2A3FF0FF045F25381DD8FEE15E20BCF9ACF07B9550159C955"
+    },
+    {
+        "path":  "11_GUIA_EJECUCION_VSCODE.md",
+        "bytes":  2482,
+        "sha256":  "306FBEFA37472AF68513DE06B49742A5CE364C0BE5C9A9C8FCB60167CF6B8831"
+    },
+    {
+        "path":  "AGENTS.md",
+        "bytes":  6198,
+        "sha256":  "CA155DB993A6050540854A6A73111EFF46FBBA5BFE96EC8B78B24B09F2BB371F"
+    },
+    {
+        "path":  "AUDITORIA_DIRECTORIO_MIGRACION.md",
+        "bytes":  5019,
+        "sha256":  "6F8945BC274DBDE0471B581CDE538D83884B3146B34B9BFCF4373599213C4F06"
+    },
+    {
+        "path":  "CONTEXTO_COMPLETO_PROYECTO.md",
+        "bytes":  8061,
+        "sha256":  "40D60714CC18BDA61085C955D89C2954E76D37E0F61A3E528B185BFE1E8C251A"
+    },
+    {
+        "path":  "ESTADO_DESARROLLO.md",
+        "bytes":  3148,
+        "sha256":  "5DE7B847C6EB295B497D6641B87942DFC9A71EB394A9F6FD29547BDE478B644E"
+    },
+    {
+        "path":  "Evidencias\\Continuidad_20261111\\pruebas_dominio.txt",
+        "bytes":  908,
+        "sha256":  "B903CC35EC965FC547C1E7FCA75F50AE06B1A87247B756BC289ACDA4C0D3B243"
+    },
+    {
+        "path":  "Evidencias\\gui.txt",
+        "bytes":  156,
+        "sha256":  "BDC212F55F56EF65F818ED6879146BCD70C9D8ED3BAECAE2F24AA51856C74F37"
+    },
+    {
+        "path":  "Evidencias\\gui-exit.txt",
+        "bytes":  3,
+        "sha256":  "13BF7B3039C63BF5A50491FA3CFD8EB4E699D1BA1436315AEF9CBE5711530354"
+    },
+    {
+        "path":  "Evidencias\\pruebas.txt",
+        "bytes":  908,
+        "sha256":  "B903CC35EC965FC547C1E7FCA75F50AE06B1A87247B756BC289ACDA4C0D3B243"
+    },
+    {
+        "path":  "GUIA_MIGRACION_PC.md",
+        "bytes":  5374,
+        "sha256":  "2E23EF5F6FCEED3C104EB216A6C169021BC78F46B92A1240CFB75D34AA8BD796"
+    },
+    {
+        "path":  "Herramientas\\InspectorUI\\Continuidad\\ConsultaWindows.cs",
+        "bytes":  10740,
+        "sha256":  "9D0FC2A123AC624E391D4624F7B06BEA71947D184E75FAEA524A4E1199E341D3"
+    },
+    {
+        "path":  "Herramientas\\InspectorUI\\Continuidad\\EjecutarConsulta.ps1",
+        "bytes":  1728,
+        "sha256":  "64EFAAB4CCFA3C2BC4CBFCF7B5E46F987AE522C2BEA0F39C6BB2EAA6442ADC73"
+    },
+    {
+        "path":  "Herramientas\\InspectorUI\\Continuidad\\ProbarConsulta.ps1",
+        "bytes":  1671,
+        "sha256":  "BA811092A2F3BCEC97035AF4A03945B52D9D96126DE43EC34DC314D2015E43E2"
+    },
+    {
+        "path":  "Herramientas\\InspectorUI\\Continuidad\\README.md",
+        "bytes":  2185,
+        "sha256":  "8FE9426B1625D9ADE7827638B4C5D5B45943766E885C2FC455830F09B8C43C79"
+    },
+    {
+        "path":  "Herramientas\\InspectorUI\\Inspeccionar.ps1",
+        "bytes":  3345,
+        "sha256":  "7E71CB096E1C32613E1446AFC7C44E6C17A8C5F3D002777C93D587B978156B7F"
+    },
+    {
+        "path":  "Herramientas\\InspectorUI\\README.md",
+        "bytes":  1520,
+        "sha256":  "39778A594A80C8B54157A30D3DAB6B73B24477B764CE6C877C6C1F8EB3A371E7"
+    },
+    {
+        "path":  "INVENTARIO_FUNCIONAL_ELEVENTA.md",
+        "bytes":  9828,
+        "sha256":  "5B6BBAF7B7736FB82992CDADC8C8381A5B0C065A490FF35AF3E585256385DBC8"
+    },
+    {
+        "path":  "NOTA_PAQUETE.md",
+        "bytes":  1141,
+        "sha256":  "E2C263D2A6B43354AAA8BE9459B2405A71CBBF2A49E6F28F2677FE4400139730"
+    },
+    {
+        "path":  "Prototipo\\src\\Core.cs",
+        "bytes":  2386,
+        "sha256":  "777F31B227693E859F5199E17F627001D2C226E82EC32184C9B7EB7C3DE0B820"
+    },
+    {
+        "path":  "Prototipo\\src\\Program.cs",
+        "bytes":  4122,
+        "sha256":  "556A546886750F8A604BA739883D10B55DA07C58DAFB114F595FD006752C2380"
+    },
+    {
+        "path":  "Prototipo\\tests\\GuiSmoke.cs",
+        "bytes":  1953,
+        "sha256":  "F9476594DAA6D047E9E03F3D44AB83854B258ED58801C889FBA0CABE61E77D0F"
+    },
+    {
+        "path":  "Prototipo\\tests\\Tests.cs",
+        "bytes":  1860,
+        "sha256":  "5D0ADCDEE735E326717DABA2B19AB5F10E12E1533E3079FD8214A5CA9422ABEB"
+    },
+    {
+        "path":  "README.md",
+        "bytes":  155,
+        "sha256":  "952AC528E712EBC560DB6F55C5C0E375D61A0EA5F99C7B7C1F923C54244228E0"
+    },
+    {
+        "path":  "README_PROYECTO.md",
+        "bytes":  1425,
+        "sha256":  "56B6CFC4BF5602C7361A0DAD5054481AA86943F0177155BB2C031EF3D9F2DCDE"
+    },
+    {
+        "path":  "RESULTADOS_INSPECCION_UI.md",
+        "bytes":  7361,
+        "sha256":  "3851CCEA6D06F1EB913C070CC14089D15F794B995611539937E7D4E6F2A7E5E0"
+    },
+    {
+        "path":  "Scripts\\Compilar.ps1",
+        "bytes":  816,
+        "sha256":  "2E793DD2F441116BBC6CFB364E4500F3CABDDF8CA5A5459E648082103C9910A7"
+    },
+    {
+        "path":  "Scripts\\Diagnosticar.ps1",
+        "bytes":  2057,
+        "sha256":  "069AD00AF1634EAF52658641C677C7149781E37062F780ACDE102F1663C2983C"
+    },
+    {
+        "path":  "Scripts\\Ejecutar.ps1",
+        "bytes":  133,
+        "sha256":  "53EBE6E1CFF632DC89EA13D88ED9D9332B5ECA1B84897760B8712D20EBF882C6"
+    },
+    {
+        "path":  "Scripts\\PrepararMigracion.ps1",
+        "bytes":  6125,
+        "sha256":  "347BA9DCC470A348A6A7316531952EEC1EFD82D10B1E747795981C8D54300071"
+    },
+    {
+        "path":  "Scripts\\Probar.ps1",
+        "bytes":  156,
+        "sha256":  "F5CE2E1D273634738712B27268EC645B00FDDD9463E09D46CD93305F5329AAD7"
+    },
+    {
+        "path":  "Scripts\\ProbarGUI.ps1",
+        "bytes":  1437,
+        "sha256":  "9EF46225D7EAAD0C79374F3B4144EF28E79D68B9CC6317385716EA05994C8347"
+    },
+    {
+        "path":  "SIGUIENTES_PASOS.md",
+        "bytes":  1830,
+        "sha256":  "B59F4AD2FFFD7367863F7C0722588087B09B18C34123614E1767B6F44C9775A7"
+    }
+]

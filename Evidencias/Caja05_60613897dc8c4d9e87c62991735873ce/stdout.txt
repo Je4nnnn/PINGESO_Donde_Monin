@@ -1,0 +1,45 @@
+﻿PASS migracion preserva venta historica sin inventar pagos
+PASS nuevo perfil sin turno implicito
+PASS apertura UUID e idempotencia
+PASS rechaza dos turnos activos en un perfil
+PASS UUID apertura con contenido diferente rechazado
+PASS efectivo recibido insuficiente rechazado
+PASS suma de pagos diferente al total rechazada
+PASS pagos negativos rechazados
+PASS efectivo cambio y datos recuperados
+PASS reintento no duplica venta ni pago
+PASS mismo UUID no cambia recibido ni cambio
+PASS corte medios mixtos concilia operaciones confirmadas
+PASS fondo entradas salidas y efectivo esperado
+PASS cierre contado diferencia e idempotencia
+PASS turno cerrado no puede cerrarse con otro UUID
+PASS turno cerrado no admite movimientos
+PASS venta contra turno cerrado se revierte completa
+PASS fallo de pago no deja cabecera linea ni impuesto parcial
+PASS corte inmutable protegido por trigger
+PASS pagos no borrables por SQL accidental
+PASS backup restore nativo incluye pagos y corte
+PASS Reportes incluye legado mientras corte solo suma pagos vinculados
+PASS CSV historico conserva venta con pagos
+PASS fallo previo commit conserva pendiente y revierte pago
+PASS pendiente contiene recibido y ningun pago parcial
+PASS cierre bloqueado ante venta con pago pendiente
+PASS reapertura y reintento recuperan pago original
+PASS respuesta perdida despues de commit caja
+PASS reintento durable de caja no duplica entrada
+PASS fallo de caja antes de commit no deja movimiento
+PASS rollback completo de movimiento
+PASS consulta BUSY informa error sin mutacion
+PASS escritura BUSY no confirma movimiento
+PASS caja recupera tras liberar SQLite
+PASS ventas concurrentes ficticias conservan suma y pago unico
+PASS integrity_check foreign keys y conciliacion de cortes
+PASS migracion fallida no se oculta
+PASS DDL caja fallido revierte y preserva ventas
+PASS reintento migracion nunca fabrica pagos historicos
+PASS journal durable de pago tras interrupcion before-commit
+PASS nuevo proceso recupera venta y pago atomicos before-commit
+PASS journal durable de pago tras interrupcion after-commit
+PASS nuevo proceso recupera venta y pago atomicos after-commit
+PASS TOTAL 43
+

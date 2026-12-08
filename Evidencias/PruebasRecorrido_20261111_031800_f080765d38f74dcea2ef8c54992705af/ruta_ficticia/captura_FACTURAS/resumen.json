@@ -1,0 +1,14 @@
+{
+    "timestamp":  "2026-01-01T12:00:00Z",
+    "screenDeclaredByOperator":  "FACTURAS",
+    "targetPid":  123,
+    "selectedHandle":  456,
+    "results":  [
+                    {
+                        "mode":  "native",
+                        "exitCode":  0,
+                        "timeout":  false,
+                        "jsonPresent":  true
+                    }
+                ]
+}

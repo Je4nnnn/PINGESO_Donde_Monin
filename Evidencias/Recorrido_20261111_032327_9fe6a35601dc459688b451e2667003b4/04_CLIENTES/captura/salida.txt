@@ -1,0 +1,7 @@
+
+mode   exitCode timeout elapsedMs jsonPresent
+----   -------- ------- --------- -----------
+native        0   False       142        True
+
+
+EVIDENCIA=C:\Users\Yvn\Desktop\DondeMonin_Analisis\Evidencias\Automatizacion_20261111_033257_a93b3d

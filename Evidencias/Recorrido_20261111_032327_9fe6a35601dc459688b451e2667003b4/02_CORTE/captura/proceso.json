@@ -1,0 +1,11 @@
+{
+    "exitCode":  0,
+    "timestamp":  "2026-11-11T03:30:59.7234235-03:00",
+    "script":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\EjecutarDiagnostico.ps1",
+    "arguments":  {
+                      "WindowHandle":  1378186,
+                      "TargetProcessId":  20648,
+                      "Screen":  "CORTE",
+                      "Mode":  "native"
+                  }
+}

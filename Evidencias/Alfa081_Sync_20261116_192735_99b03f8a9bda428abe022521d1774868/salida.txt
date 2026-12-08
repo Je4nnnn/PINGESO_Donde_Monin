@@ -1,0 +1,9 @@
+﻿PASS Driver C#: 54 comprobaciones atomicidad, POS reiniciado y cinco entidades
+PASS Seis ventas offline con reinicios FoodTruck01
+PASS 29 eventos at�micos persistentes FoodTruck01
+PASS Seis ventas offline con reinicios FoodTruck02
+PASS 29 eventos at�micos persistentes FoodTruck02
+PASS Seis ventas offline con reinicios FoodTruck03
+PASS 29 eventos at�micos persistentes FoodTruck03
+PASS Desconexion conserva todas las entidades FoodTruck01
+

@@ -1,0 +1,26 @@
+﻿[
+    {
+        "case":  "original",
+        "wrongThreadUi":  14,
+        "nullReference":  2,
+        "paintPrivate":  2,
+        "unhandled":  0,
+        "entryReturn0":  false
+    },
+    {
+        "case":  "corregido",
+        "wrongThreadUi":  0,
+        "nullReference":  0,
+        "paintPrivate":  0,
+        "unhandled":  0,
+        "entryReturn0":  true
+    },
+    {
+        "case":  "fuentes02_loop_corto",
+        "wrongThreadUi":  0,
+        "nullReference":  0,
+        "paintPrivate":  0,
+        "unhandled":  0,
+        "entryReturn0":  true
+    }
+]

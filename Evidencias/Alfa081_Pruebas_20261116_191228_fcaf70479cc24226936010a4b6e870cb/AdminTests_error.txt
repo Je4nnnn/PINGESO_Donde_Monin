@@ -1,0 +1,6 @@
+﻿System.ArgumentException: Sin red ni rutas demasiado largas
+   en DondeMonin.Alfa07.Admin.BackupPaths.Check(String path)
+   en DondeMonin.Alfa01.Recovery.SqliteBackup.RestoreCore(String backup, String destination, Boolean external)
+   en DondeMonin.Alfa07.Admin.AdminService.Restore(String backup, String profileName, Boolean external)
+   en AdminTests.Main(String[] args)
+

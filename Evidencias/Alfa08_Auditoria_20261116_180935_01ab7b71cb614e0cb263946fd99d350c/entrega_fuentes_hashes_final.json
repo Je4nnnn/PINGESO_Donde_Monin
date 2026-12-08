@@ -1,0 +1,370 @@
+﻿[
+    {
+        "path":  "Alfa08\\src\\Version.cs",
+        "sha256":  "9534E4206E659684F4C6645BD0E20875FBEA75306C2083F593E17AF66F67632C"
+    },
+    {
+        "path":  "Alfa08\\src\\Admin\\AdminService.cs",
+        "sha256":  "F9DAAE54F4A4769DBBEFFA32B33656ED826D8FD9F2E5F5BE93BD67EFF075475D"
+    },
+    {
+        "path":  "Alfa08\\src\\Admin\\BackupPaths.cs",
+        "sha256":  "33F2B0BD42B93A0EBB62110C5C97CABC38502E90DB5283DD95FB5FECC359D69E"
+    },
+    {
+        "path":  "Alfa08\\src\\Application\\Checkout.cs",
+        "sha256":  "B00662B67F6247B891544B8DFB71E9DAFF31E82A373A357975CF7C7B0D855494"
+    },
+    {
+        "path":  "Alfa08\\src\\Application\\DraftTicket.cs",
+        "sha256":  "4B9F1C3D05F8686B435AAC8390F158746C5EDEDB7838423C760E10455AE30D3B"
+    },
+    {
+        "path":  "Alfa08\\src\\Cash\\CashModel.cs",
+        "sha256":  "2B984D382BAD138F85E7BC046F47ECF2CDC03E7F249D5A98B6805A917733FD3D"
+    },
+    {
+        "path":  "Alfa08\\src\\Cash\\CashSchema.cs",
+        "sha256":  "BFE195DE16E5DD38D20B5B9ADB1B389B3A02C907B1738CE3F6D1F74D53494E02"
+    },
+    {
+        "path":  "Alfa08\\src\\Cash\\CashService.cs",
+        "sha256":  "8A26D8A7A5F219B44EFA6997A7C1DFFC614275397F462FDDB8D862A84439CA92"
+    },
+    {
+        "path":  "Alfa08\\src\\Catalog\\ProductCatalog.cs",
+        "sha256":  "84E9B51A533D16183ED0ED59F8BF4FE62CD3F6A8079343C8E769CC6CFEE6AA6F"
+    },
+    {
+        "path":  "Alfa08\\src\\Catalog\\XlsxImport.cs",
+        "sha256":  "BFD00391CB5FA6E74A337548F51E1B81D52D81D5129F6374040C59382F27F698"
+    },
+    {
+        "path":  "Alfa08\\src\\Domain\\Sale.cs",
+        "sha256":  "749ED52E6F67DF9D42983410B7DE5CCACD0BC7E241DA8C1C5C1DDE147A3554F3"
+    },
+    {
+        "path":  "Alfa08\\src\\Infrastructure\\Profile.cs",
+        "sha256":  "FBAA12D8EFAD27192E39F0E1C5AE308051C5FE26857C81C562A056E6B8F5E81D"
+    },
+    {
+        "path":  "Alfa08\\src\\Inventory\\StockModel.cs",
+        "sha256":  "CF94D30396A2A2C9C74F75B97199BEADEDAAEA8011F19A73596AE7595B601960"
+    },
+    {
+        "path":  "Alfa08\\src\\Inventory\\StockSchema.cs",
+        "sha256":  "09755A722CD637CF180F4984E57AE2BEEE324F97BF2BFC84A5BD14F536172D74"
+    },
+    {
+        "path":  "Alfa08\\src\\Inventory\\StockService.cs",
+        "sha256":  "BDFD8674DD8AEB038191625F9CEEE6E8B43FD1DAF495CEDFA8B7AF6F47C2FE7E"
+    },
+    {
+        "path":  "Alfa08\\src\\Persistence\\CatalogSchema.cs",
+        "sha256":  "F673D1E71A7923564BC58D06B1EACDD71C979D698CEBF2BDC0EAC57460EAE154"
+    },
+    {
+        "path":  "Alfa08\\src\\Persistence\\ProfileData.cs",
+        "sha256":  "995C6C7D0A049BEBEA28BB6AEDB17A1EBA5F1B59769EEDE7CB0ACF649E2B809D"
+    },
+    {
+        "path":  "Alfa08\\src\\Persistence\\SaleStore.cs",
+        "sha256":  "328F028062B6071C1FD734DB372A3F845BF859E4F50D4623F5499A4CBCB7CF06"
+    },
+    {
+        "path":  "Alfa08\\src\\Persistence\\Sqlite.cs",
+        "sha256":  "F53CD8C8C84548F30E50BE3C89821E71DE5D7503E9FEE3619F1E9A7993687ED8"
+    },
+    {
+        "path":  "Alfa08\\src\\Recovery\\SqliteBackup.cs",
+        "sha256":  "729D1E3E7F1B28DA0E33AD0B016553A5CE5EC778AB2510300FD5FE26BCA427B2"
+    },
+    {
+        "path":  "Alfa08\\src\\Reports\\SalesReports.cs",
+        "sha256":  "CE456A1E6A016BD8CFB78846CA943D415554290FD6A970EFD1E94FE74CDE41D8"
+    },
+    {
+        "path":  "Alfa08\\src\\Reports\\TaxSnapshot.cs",
+        "sha256":  "5BF983E7C8F362C7EB1297A817B84C74F0563A52DCCB560C314CD4E64B3F0BD3"
+    },
+    {
+        "path":  "Alfa08\\src\\Sync\\Outbox.cs",
+        "sha256":  "C4C029D9BB3E28ED0DEAF27BB852B46463F16BFF4C05FE3B3A471B28D720A386"
+    },
+    {
+        "path":  "Alfa08\\src\\UI\\CashForm.cs",
+        "sha256":  "8523E352837B407BC0CF4E966A5FAF26765F096BB4EE63199C501F64CF19CE0E"
+    },
+    {
+        "path":  "Alfa08\\src\\UI\\ClassicTheme.cs",
+        "sha256":  "2FF3AE11823584400549E062ADE4F8CA29F081B9003B27DF46A812894FD6C724"
+    },
+    {
+        "path":  "Alfa08\\src\\UI\\ConfigurationForm.cs",
+        "sha256":  "65B9F6D1AB72DA135F48D78E02F0656745A4B2CBC6786850A53AB18619B8FB0A"
+    },
+    {
+        "path":  "Alfa08\\src\\UI\\ImportPreviewForm.cs",
+        "sha256":  "2FE8B38A4DCF947AACDBD1E076163460CE5EE3390C7FDA4A26478256CE399734"
+    },
+    {
+        "path":  "Alfa08\\src\\UI\\InventoryForm.cs",
+        "sha256":  "719EA3912699E9B6FD61880A23122734D0F5E05EFA096F9D4191CC0C80C4717B"
+    },
+    {
+        "path":  "Alfa08\\src\\UI\\PaymentForm.cs",
+        "sha256":  "677A8452D8689C3F606888BA5442CC0E6E9BFAF03062661D72461136AF486760"
+    },
+    {
+        "path":  "Alfa08\\src\\UI\\ProductSearchForm.cs",
+        "sha256":  "E581920079E5C79C49498C5F0A5E43412ABD69AF205675401049FE60C33118EA"
+    },
+    {
+        "path":  "Alfa08\\src\\UI\\ProductsForm.cs",
+        "sha256":  "E269811987102E2D74614528E9873A240CD868F3905BB60CC4C0F38F65F6087F"
+    },
+    {
+        "path":  "Alfa08\\src\\UI\\Program.cs",
+        "sha256":  "6CAC9680EE26E19AC2DEE548A7567FD33072E9D75FDF4468EB369382EB4BE526"
+    },
+    {
+        "path":  "Alfa08\\src\\UI\\ReportsForm.cs",
+        "sha256":  "8ADAD8D76D91ACBEBA8AB5B73A8254F76D97F0B8B377D9C05A1D13C79625B6F0"
+    },
+    {
+        "path":  "Alfa08\\tests\\AccessibilityLifecycleProbe.cs",
+        "sha256":  "CB17CF2D6A5725B08510AF3B8EA9EB9AC4467CD9250B3736203DA6AAE2530772"
+    },
+    {
+        "path":  "Alfa08\\tests\\AdminTests.cs",
+        "sha256":  "0912E948E233A092F9F45E626315954FC020312D42FA5E3C6C3C97E633E18CE5"
+    },
+    {
+        "path":  "Alfa08\\tests\\AdminUiTests.cs",
+        "sha256":  "487506F44BF07B7556E441240298BD798AB6A3AD202339118288407A7E34444E"
+    },
+    {
+        "path":  "Alfa08\\tests\\AuditRecoveryTests.cs",
+        "sha256":  "E98F3BDDEED0A09A2CFDF3A70B91FD654475869A5689D9FC78316D880A225553"
+    },
+    {
+        "path":  "Alfa08\\tests\\CashTests.cs",
+        "sha256":  "436F3DBA6D4CF099769DFF21B9D910E45AF1DCB2A1BFBEBB238F655C2FEFBA68"
+    },
+    {
+        "path":  "Alfa08\\tests\\CashUiTests.cs",
+        "sha256":  "466B987CC3BD610951A76444F604F2A40251D4B63E758ADF9C59344F0E1043F3"
+    },
+    {
+        "path":  "Alfa08\\tests\\CatalogProfileCheck.cs",
+        "sha256":  "F9A37EA35C633A4CB9BE12236D2671BA81C791F68A3277C00AFA79216909C277"
+    },
+    {
+        "path":  "Alfa08\\tests\\CatalogTests.cs",
+        "sha256":  "2F1929460926A87DAF29AB807F1A5495ACF8AB5449FCA77070A1339110CFCEE1"
+    },
+    {
+        "path":  "Alfa08\\tests\\CatalogUiTests.cs",
+        "sha256":  "B452215D62F36AB1F3AB8711AADBD17C58A6DE9053A32C970118916796B021E5"
+    },
+    {
+        "path":  "Alfa08\\tests\\ExecutableSmoke.cs",
+        "sha256":  "03D3C71775877CBAAC4742AC298EC0D9113F44DEB9991EA20C70DF2C6E4EE3A2"
+    },
+    {
+        "path":  "Alfa08\\tests\\LegacyUiEntry.cs",
+        "sha256":  "CDED18FE8CAA3E819F597F56FD8F7AD35FA157133F3463AEDCB8E8EAC6B8A6B2"
+    },
+    {
+        "path":  "Alfa08\\tests\\ReleaseProfileCheck.cs",
+        "sha256":  "256E5E9979DEA1AC6754B004F6D4FA0AA8057345AF7A9D59A6EB674F80AB8AEF"
+    },
+    {
+        "path":  "Alfa08\\tests\\ReliabilityTests.cs",
+        "sha256":  "C8D31ADA23A2541B68ED22474AB286AC3920417AAFC8963CF2D654D255DE2C1C"
+    },
+    {
+        "path":  "Alfa08\\tests\\ReportsTests.cs",
+        "sha256":  "71DDA6D816FCACDED3BBEE4A8BC03A71E3C683BFD837EE34F407BA7260043241"
+    },
+    {
+        "path":  "Alfa08\\tests\\ReportsUiTests.cs",
+        "sha256":  "626FBD740124E4A6F9ABF41C9B009C1C5959E05A37F710439C38B96680F5E7B1"
+    },
+    {
+        "path":  "Alfa08\\tests\\SalesUiTests.cs",
+        "sha256":  "E81E7552220F06284F2D60269291E125B9105C73F0A0A28815D3AC238879D93A"
+    },
+    {
+        "path":  "Alfa08\\tests\\StockTests.cs",
+        "sha256":  "3E3A2D2C1034C6C9E3EC14C35B9E437B3D5D533E5F9C365DE292671D5C4B212F"
+    },
+    {
+        "path":  "Alfa08\\tests\\StockUiTests.cs",
+        "sha256":  "9252B8532FE0FE54EB43CC197865A559AA58BF5EBD78B03EF02287B1740C4906"
+    },
+    {
+        "path":  "Alfa08\\tests\\Fixtures\\Alfa01Program.cs",
+        "sha256":  "38F89FFF3B8F77B473ECB1661817406BA9ABF036D5A4EB517DC167D4D4B9886C"
+    },
+    {
+        "path":  "Alfa08\\tests\\Fixtures\\Alfa02\\ProductSearchForm.cs",
+        "sha256":  "27C0CA4093857E292249D8B6A99C66244B94C0019217BAAD928CC5B657DEC73A"
+    },
+    {
+        "path":  "Alfa08\\tests\\Fixtures\\Alfa02\\Program.cs",
+        "sha256":  "6DF5D43AAFBCBA4C41D1E23D3C2EE4FCDEEA3737476AF58357E0B9DEC72BCFB0"
+    },
+    {
+        "path":  "Alfa08\\tools\\CatalogTools.cs",
+        "sha256":  "3D669289AD61C143D9DF5213751ED81FF0465A2B3B51220213300C21B5577602"
+    },
+    {
+        "path":  "Alfa08\\tools\\Maintenance.cs",
+        "sha256":  "5ABD85FFB3D56D931DB216CB288FBC7A746E44A3859AF3FD26847F198B0D8785"
+    },
+    {
+        "path":  "Alfa08\\tools\\SyncLab.cs",
+        "sha256":  "2304323A3547C6CD1FB9020A9BE8A34F04E0F08879623A0C31E95D5861BC1759"
+    },
+    {
+        "path":  "Alfa08\\tools\\Diagnostico\\LabDataTools.cs",
+        "sha256":  "AE6D5985E2CD9C6FADD6028285779D1365A832BF033FBAC576FAE0049C3BF412"
+    },
+    {
+        "path":  "Alfa08\\tools\\Diagnostico\\ManagedObservation.cs",
+        "sha256":  "5767A1EC1645A5305041ECA1AEEDD0BF6BDAF5FBA32F2A3BA488D31BE9E27AD9"
+    },
+    {
+        "path":  "Alfa08\\tools\\Diagnostico\\PrincipalDriver.cs",
+        "sha256":  "F926EAD9808D39902F7D8F8A666CEA957F5E6A5C457C90D4BB4B4CBC2ED90DF8"
+    },
+    {
+        "path":  "Alfa08\\Scripts\\AnalizarTrazas.ps1",
+        "sha256":  "72E84E5206338B257916D60D62C3BC6C1D0B8FCC8032F5CFE209957F5621035A"
+    },
+    {
+        "path":  "Alfa08\\Scripts\\Compilar.ps1",
+        "sha256":  "6B49245555340135A91FF55B375648ED6E8F001A07D29B0717D6C935C64908AB"
+    },
+    {
+        "path":  "Alfa08\\Scripts\\Ejecutar.ps1",
+        "sha256":  "9D905D4E55812052D15D575AD766B78A59D29105C93DD7C6C9EB6A71FE0D3D34"
+    },
+    {
+        "path":  "Alfa08\\Scripts\\GuardarVersionLocal.ps1",
+        "sha256":  "2679A38EE9CDD48AF431982E4640709314241B915ED738B216E17208EE5E7752"
+    },
+    {
+        "path":  "Alfa08\\Scripts\\IniciarFoodTruck.ps1",
+        "sha256":  "F7282FF3EC970B5D9D51BAFB1B92A7D7D5D5836E9A0FBC67642406AFFC2E3EF3"
+    },
+    {
+        "path":  "Alfa08\\Scripts\\IniciarIntegracion.ps1",
+        "sha256":  "A56452487BF9A309427F2B1B52F5D3F79530C498F82725BFB74E754F243B57E6"
+    },
+    {
+        "path":  "Alfa08\\Scripts\\Probar.ps1",
+        "sha256":  "9B238A6BD6FDD2397332CFF738B628E02D1BD42CD5A274C9951E767DF30A2CFF"
+    },
+    {
+        "path":  "Alfa08\\Scripts\\ProbarCaja.ps1",
+        "sha256":  "8753113DE765953D7AFBED9D6AD6B8DF487307EAA8E10523C8BE231DCE31EEBC"
+    },
+    {
+        "path":  "Alfa08\\Scripts\\ProbarSincronizacion.ps1",
+        "sha256":  "CA68FE57A933FC3D0938D53A0CD7A2AF399C81847D59F9F0DCE46441FE62E2E9"
+    },
+    {
+        "path":  "Alfa08\\Scripts\\Restaurar.ps1",
+        "sha256":  "A2C1773925679B6028812917E89A80682FCE5275F1C7746E0652DD8DCCFD1D29"
+    },
+    {
+        "path":  "Alfa08\\Scripts\\VerificarUI.ps1",
+        "sha256":  "022DE7EC3B713B61A885EA01C91978498E5D9F2ED0F9ED2168B3D356F916D9F0"
+    },
+    {
+        "path":  "Alfa08\\Integracion\\lab.py",
+        "sha256":  "85FE9940A263EA0868469325F83BA0895B71470078730294F94F1C99708977FC"
+    },
+    {
+        "path":  "Alfa08\\Integracion\\test_lab.py",
+        "sha256":  "72860B70923A2192E772273DE4D2B570D097E5272BC89002F2EDA68D330E4D9C"
+    },
+    {
+        "path":  "Alfa08\\Entrega\\0.8.0-laboratorio\\CatalogTools.exe",
+        "sha256":  "2B9DFBBF252985D3FEE5ADFF8E0DCCB7A891325408524418467F802FAA8A8338"
+    },
+    {
+        "path":  "Alfa08\\Entrega\\0.8.0-laboratorio\\CatalogTools.exe.config",
+        "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa08\\Entrega\\0.8.0-laboratorio\\DondeMonin.Alfa08.exe",
+        "sha256":  "A2AB925FA88970728C8B665E305AE9B8D9A805C5F740F42377B5E86A92FB6E3E"
+    },
+    {
+        "path":  "Alfa08\\Entrega\\0.8.0-laboratorio\\DondeMonin.Alfa08.exe.config",
+        "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa08\\Entrega\\0.8.0-laboratorio\\ExecutableSmoke.exe",
+        "sha256":  "0EFD268CBCCEAA4046F7A5B6F0BCA8B0732C4F6FC0CD1C029AA9E453E13EDF39"
+    },
+    {
+        "path":  "Alfa08\\Entrega\\0.8.0-laboratorio\\Maintenance.exe",
+        "sha256":  "4BC4E9C677F28860112BE01C97C2878A1136477F4B7EC5E3C2C6210683CAFA0F"
+    },
+    {
+        "path":  "Alfa08\\Entrega\\0.8.0-laboratorio\\Maintenance.exe.config",
+        "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa08\\Entrega\\0.8.0-laboratorio\\SyncLab.exe",
+        "sha256":  "F3B53DCC76478FD6754706BBAEC0F22A8A238A238124A01DE357E99C1D15F862"
+    },
+    {
+        "path":  "Alfa08\\Entrega\\0.8.0-laboratorio\\SyncLab.exe.config",
+        "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Documentacion\\ALFA08_ALOJAMIENTO.md",
+        "sha256":  "B02228CA754A6EABBA38F59AC0EB0FD0417AF81F52AFA70C4F57BC384987C7B9"
+    },
+    {
+        "path":  "Documentacion\\ALFA08_ARQUITECTURA_Y_SEGURIDAD.md",
+        "sha256":  "1A798DA03CB534D2505972FBA6407295F588A3BCB3692C8B3D26ECD9EA503F89"
+    },
+    {
+        "path":  "Documentacion\\ALFA08_DISENO_SINCRONIZACION_DIFERIDA_R1.md",
+        "sha256":  "F9B14BEC7BBEABFD16E07816F056F601B9379BE00AEE91B448408173F1C20310"
+    },
+    {
+        "path":  "Documentacion\\ALFA08_DISENO_SINCRONIZACION_DIFERIDA_R2.md",
+        "sha256":  "36C1A4823833FD0C0162B79C6469AB57377B9D0EAC052B05D7F0DFFEC555BFF2"
+    },
+    {
+        "path":  "Documentacion\\ALFA08_ENTREGA_Y_PRUEBAS.md",
+        "sha256":  "5547BC7CFEA8FB6326C786849EC47C8B4921AB796A45964DFFF997FF24B8A05B"
+    },
+    {
+        "path":  "Documentacion\\ALFA08_VERIFICACION_FINAL.md",
+        "sha256":  "6600F8FE7BDB865F6CB74FDCB3DCC996F777EBDBA93001E73C359E13EBB9DC3E"
+    },
+    {
+        "path":  "Documentacion\\CONTINUIDAD_ALFA08.md",
+        "sha256":  "090122E5531616929D34ED2F443CC007B9A77A94B23D734EAEA67086F145E2FD"
+    },
+    {
+        "path":  "Alfa08\\README.md",
+        "sha256":  "82144F5A0C4189FF74B63BB045BFE47970F1F65219D6DA33908A069762D14247"
+    },
+    {
+        "path":  "Alfa08\\App.config",
+        "sha256":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC"
+    },
+    {
+        "path":  "Alfa08\\IniciarLaboratorio.cmd",
+        "sha256":  "D0061B018B914FDC8D78F91A3B00F8753235BDE826E24EEFDF950D1F72CEECF4"
+    }
+]

@@ -1,0 +1,11 @@
+﻿PASS SyncStatus informa perfil sin sincronizacion habilitada
+PASS SyncStatus cuenta identidad y eventos pendientes en outbox (3 productos + 1 venta = 4)
+PASS OPERATOR puede leer estado de sincronizacion local
+PASS RBAC: OPERATOR bloqueado para consultar historial de auditoria
+PASS ADMIN consulta historial de auditoria ordenado mas reciente primero
+PASS Configuracion integra 5ta pestana Sincronizacion y auditoria
+PASS SyncStatusBox muestra pendientes exactos en UI
+PASS AuditHistoryGrid muestra registros de auditoria en UI
+PASS Sin accesos cruzados, NullReference u objetos desechados
+PASS TOTAL 9
+

@@ -1,0 +1,4 @@
+﻿System.InvalidOperationException: SetCompatibleTextRenderingDefault se debe llamar antes de crear el primer objeto IWin32Window en la aplicaci�n.
+   en System.Windows.Forms.Application.SetCompatibleTextRenderingDefault(Boolean defaultValue)
+   en SalesUiTests.Main(String[] args)
+

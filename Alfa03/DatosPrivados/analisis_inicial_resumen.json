@@ -1,0 +1,85 @@
+﻿{
+    "sheets":  1,
+    "products":  82,
+    "uniqueCodes":  82,
+    "duplicateCodes":  0,
+    "emptyCodes":  0,
+    "emptyDescriptions":  0,
+    "departments":  [
+                        {
+                            "Name":  "Insumos",
+                            "Count":  24
+                        },
+                        {
+                            "Name":  "Helados",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "Cabritas",
+                            "Count":  2
+                        },
+                        {
+                            "Name":  "Jugos Naturales",
+                            "Count":  5
+                        },
+                        {
+                            "Name":  "Mote con Huesillos",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "empanadas",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "Bebidas",
+                            "Count":  48
+                        }
+                    ],
+    "saleTypes":  [
+                      {
+                          "Name":  "UNIDAD",
+                          "Count":  82
+                      }
+                  ],
+    "zeroStock":  19,
+    "negativeStock":  6,
+    "missingCells":  [
+
+                     ],
+    "codeLengths":  [
+                        {
+                            "Name":  "3",
+                            "Count":  24
+                        },
+                        {
+                            "Name":  "2",
+                            "Count":  10
+                        },
+                        {
+                            "Name":  "13",
+                            "Count":  41
+                        },
+                        {
+                            "Name":  "11",
+                            "Count":  1
+                        },
+                        {
+                            "Name":  "12",
+                            "Count":  6
+                        }
+                    ],
+    "nonDigitCodes":  0,
+    "leadingZeroCodes":  0,
+    "priceFormats":  [
+                         "$0.000",
+                         "$00",
+                         "$000"
+                     ],
+    "inventoryFormats":  [
+                             "-",
+                             "0",
+                             "00",
+                             "000",
+                             "0000"
+                         ]
+}

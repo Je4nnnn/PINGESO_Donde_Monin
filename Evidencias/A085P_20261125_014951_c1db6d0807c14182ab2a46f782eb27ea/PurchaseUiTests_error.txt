@@ -1,0 +1,12 @@
+﻿System.Exception: Timeout PurchaseUI
+   en PurchaseUiTests.<Wait>d__0.MoveNext()
+--- Fin del seguimiento de la pila de la ubicaci�n anterior donde se produjo la excepci�n ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.ValidateEnd(Task task)
+   en PurchaseUiTests.<Run>d__12.MoveNext()
+--- Fin del seguimiento de la pila de la ubicaci�n anterior donde se produjo la excepci�n ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en PurchaseUiTests.<>c__DisplayClass20.<<Main>b__1e>d__22.MoveNext()
+

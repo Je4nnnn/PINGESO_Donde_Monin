@@ -1,0 +1,27 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E0103BF0F929FEEF5CD03189296AFBBD06D71E9BDD40071C8227B85A2D77C874",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\EjecutarDiagnostico.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BD7F98FC73E299BE09C42688E96CA818158DC3DC49D78806BE98FD682F629FF9",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\README.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8C8815B832AFF38F9FAAC88AF0514E497D876415AF72725865AE21C8A760193C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\README.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CDCFC3ADBB6387A487143F66BBDB217279FBB9F265200EAE314580A1276973CD",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\InspectorAvanzado.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9D0FC2A123AC624E391D4624F7B06BEA71947D184E75FAEA524A4E1199E341D3",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Continuidad\\ConsultaWindows.cs"
+    }
+]

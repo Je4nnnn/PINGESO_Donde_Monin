@@ -1,0 +1,43 @@
+﻿PASS migracion no inicializa stock ni descuenta ventas historicas
+PASS UUID historico y local desconocido preservados
+PASS no mezcla un segundo local en el mismo perfil
+PASS inicializacion explicita idempotente
+PASS segunda carga inicial rechazada sin reescribir saldo
+PASS motivo de ajuste obligatorio
+PASS entradas salidas y ajuste concilian kardex
+PASS venta pago e inventario atomicos sin duplicar al reintentar
+PASS lectura conserva origen de venta
+PASS UUID existente no pierde origen por reintento legado
+PASS insuficiencia revierte venta y pagos
+PASS rollback de stock no deja transaccion comercial parcial
+PASS salida manual insuficiente conserva pendiente
+PASS cancelacion auditada impide reaplicar comando sin efecto
+PASS no cancela inicializacion ya confirmada
+PASS politica negativa explicita y alertas sin stock
+PASS producto sin seguimiento no descuenta
+PASS entrada puede reponer saldo negativo bajo politica REJECT
+PASS fallo de escritura conserva pendiente con local
+PASS pendiente durable y rollback de saldo
+PASS reglas no cambian durante venta pendiente
+PASS reintento con reposicion conserva origen y descuenta una vez
+PASS historico inmutable y busqueda por descripcion vigente
+PASS ventas simultaneas serializan descuentos sin perder saldo
+PASS reporte CSV con origen referencia y proteccion de texto
+PASS CSV no sobrescribe
+PASS restauracion conserva inventario y local
+PASS movimiento con origen de otro local rechazado
+PASS inventarios de dos locales no se mezclan
+PASS caja no puede adoptar etiqueta ajena a inventario
+PASS BUSY de consulta no se oculta
+PASS BUSY de escritura no aplica stock
+PASS recuperacion despues de BUSY sin cambios
+PASS respuesta perdida de movimiento
+PASS journal de stock reintenta sin duplicar
+PASS integridad SQLite conciliacion de saldos y cada fila kardex
+PASS conflicto de migracion bloquea sin regenerar
+PASS DDL parcial de stock revertido
+PASS migracion repetida no inventa origen ni stock
+PASS proceso nuevo reconcilia stock y venta before-commit
+PASS proceso nuevo reconcilia stock y venta after-commit
+PASS TOTAL 41
+

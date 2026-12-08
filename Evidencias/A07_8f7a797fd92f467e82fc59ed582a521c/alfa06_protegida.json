@@ -1,0 +1,1572 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\App.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "88312C2EC535CB9A5DB6CAE022F43FE2DF89C22EB549C190091464F558026E3A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\IniciarLaboratorio.cmd"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "29E4A119A3F118691AEC81893DBC352F7202DD071B31850CAB49362A88C07227",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\README.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A988A878AEDBCF279FA612BCA971B1D9D996A663E88D6306B7F69BACF1912A43",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\AuditRecoveryTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\AuditRecoveryTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "6D68A7F3BD7D295721A246CA677497B56E03AFD9BB4D16086701670C46CD08A0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\CashTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\CashTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "805BF0BE35E769A93AB14A9BF5B219CBFCE8C09CC53F6576117E4937DBB62761",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\CashUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\CashUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "81BCC377FA09CC4A97668308CB9BDF5B61F774829204D1007F78D136373932E2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\CatalogTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\CatalogTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "531CF2202B4B17691339BCCF90B1C9A1CF416E46A5F353CC9571644C75182BAF",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\CatalogTools.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\CatalogTools.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8F0AA0EF77D6E07E80AF2944F00BC4C7750F2C87F6B9625D38A4D605B0F15D7A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\CatalogUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\CatalogUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\compilacion_AuditRecoveryTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\compilacion_CashTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\compilacion_CashUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\compilacion_CatalogTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\compilacion_CatalogTools.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\compilacion_CatalogUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\compilacion_DondeMonin.Alfa06.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\compilacion_Maintenance.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\compilacion_ReliabilityTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\compilacion_ReportsTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\compilacion_ReportsUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\compilacion_SalesUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1E8431EA22F7FE1F1D8AA58ADAB0CB79239C1C3D1C29C19E7499A3E79842C0E1",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\DondeMonin.Alfa06.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\DondeMonin.Alfa06.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "183B2230DF143544637A9CB8A66F5FE6EE5683BA8EF8068A99CEB3080809BCAF",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\fuentes.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A713879EB8A3DDA4BF3B1CF97A6C51FCDED66DCE52DD214E6B63D4B11EC7CF10",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\Maintenance.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\Maintenance.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5FD255059FCC43C64C83D9FE040A69DBF29FBC497196833799975C12D9BCD826",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\ReliabilityTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\ReliabilityTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "008E1E3C33842AE91A306B68E6058DB8AF7CA1BB9E82272FD1A76F56C5473DDA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\ReportsTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\ReportsTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "FAFB2DE2DC965DB89081519D14D79130C99AAB8A1D22D23980F72FD371CFCA84",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\ReportsUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\ReportsUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "3179293FA54EFEA5A880384D83F475C1972728E0D28250263975BB014D6C0409",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\SalesUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214017_0375abfaa7f34799b7bff2605fadd7fd\\SalesUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8C9EC86EC516AA688691A3C617B15FD339623FDE02D46DCED5B9EF226AB10FC2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214244_4c1d5ba699544149b8a4cfa1a7b8f9e5\\compilacion_CashTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "64592335880C7D39FD4AB5AAD325741670F7F38347FD8380E1CB4EFBC4A89D8E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\AuditRecoveryTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\AuditRecoveryTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C36C79BD47DAFE8EAA6D21BB5D741310AD2F6525DCC21D27C710E3BE097DFDB1",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\CashTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\CashTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CBB339E2DAD1D11AA05D91906C6C61FB10C7EA553596AAEB8AC51D26ED5A8185",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\CashUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\CashUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "6196FE1F58755EEBA3055C269BF6E73957A72A58AC76F0E5048877E71DD0213C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\CatalogTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\CatalogTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "53C9FC033A45976F6E5A37A35D09AE4332928160C13F1E86096BA41CF6BCE483",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\CatalogTools.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\CatalogTools.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "3B15E396147FFE0727417A73241E6444D7EB36A1348E7B1091855A7AB92E17E0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\CatalogUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\CatalogUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\compilacion_AuditRecoveryTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\compilacion_CashTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\compilacion_CashUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\compilacion_CatalogTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\compilacion_CatalogTools.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\compilacion_CatalogUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\compilacion_DondeMonin.Alfa06.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\compilacion_Maintenance.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\compilacion_ReliabilityTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\compilacion_ReportsTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\compilacion_ReportsUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\compilacion_SalesUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CC79D76FE4C593596F37C8C16EB2D73377F1E8ED76597309432B0A7172BED19B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\DondeMonin.Alfa06.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\DondeMonin.Alfa06.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8E4ECA16EE6B361253FA5C58ECB2D6D0AB1A1BA5F92F2F9C78C63522D4FBCA9A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\fuentes.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "34521900E5EB345D75D4AA2D82CAB1080AC32AC890DA70B6F51CB4A5071750D7",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\Maintenance.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\Maintenance.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BE2CBE0E1F8DA35416ED50EEA689D9AD00E2DCA5D3F61DA8339EED60BEB93DB1",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\ReliabilityTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\ReliabilityTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DF06DC1E13B0EEB43CFF507432FAF114288BD7E329E889040F9F5528F3608A16",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\ReportsTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\ReportsTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9D1E5261A8AB758228BD32044CEEC2D1AA4FDA0B3D42928204855B0F909A8409",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\ReportsUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\ReportsUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "08FCDDE5081E8B70B2B78063D04C18E43EDA91D4EAEF4EE7FE09CE7FF43448CE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\SalesUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214259_91a75ab6afcc44f6ac98c6cbd1779570\\SalesUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "890052A3F71F46B72AFCB624347F8773F069F452E85D1F5DDB100DFDFEF48CA5",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\AuditRecoveryTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\AuditRecoveryTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "0D7985B2BEDAFF1C17A312374BB5438E3E959E5621C76E907661350D607F0E86",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\CashTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\CashTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "7A796FF743EA0C28A2FE1540767F701FA8776C656046E2BCA678600C6CDDF145",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\CashUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\CashUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "D3F46EB98713DFD834251063471E090AD2E7F3E2794262CE6EA82C11E4E19664",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\CatalogTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\CatalogTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "D18A934A609E99BAC558FB7A90223EDAE0C0E7EBEA30F4D567B2564174C67732",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\CatalogTools.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\CatalogTools.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DF91C83402A22E5247BBD4638FCEDA723C1A5355FFF7B7BC83BD05B164B5B77D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\CatalogUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\CatalogUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\compilacion_AuditRecoveryTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\compilacion_CashTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\compilacion_CashUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\compilacion_CatalogTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\compilacion_CatalogTools.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\compilacion_CatalogUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\compilacion_DondeMonin.Alfa06.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\compilacion_Maintenance.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\compilacion_ReliabilityTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\compilacion_ReportsTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\compilacion_ReportsUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\compilacion_SalesUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\compilacion_StockTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "10395FC3FFD8164A3EFB159800A83F8F87E4B451BB4CE26BED0DAC41A60AA489",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\DondeMonin.Alfa06.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\DondeMonin.Alfa06.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "7E502650AB1E01CDA3438CD857EB7C6402B3825021D7DFC891CBBB2FB4287CA7",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\fuentes.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "617496033DF95DFB44F0D01C437802BDDCDAB5307A98372EB8BCCC0A0ADC6F85",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\Maintenance.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\Maintenance.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "18AE1F397D59F2F9A3FD539FE26244275FCEBC5B01733C030801C84CAB98A8DA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\ReliabilityTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\ReliabilityTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "EDE3D255955EEED55EE8CA250E8114D6636CC98D024D35ECBE7D2D18C5E6CD42",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\ReportsTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\ReportsTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CDF7C60812FAA92C27838CFC39CB057D2164C64FD40ACA465E6B236A68424288",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\ReportsUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\ReportsUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "FFB445A5095C685872C2CD2A7A88AFA0F17208607EB4FC251B28D98C8E046177",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\SalesUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\SalesUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "002AD313E950AD6A9994F8918F0E0BED774CA14377F8E91708848F9E6607E2AF",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\StockTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214438_7f73adaac4b446e087e83e2730c988eb\\StockTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2402239ACD5195AC78F0C2DC39F627D18248859F1EB190460A4368A26F63A259",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\AuditRecoveryTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\AuditRecoveryTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C73515A385E8182BC389418E8A72285B9343E35E5FED6D4F33425DBE0F27A0F5",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\CashTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\CashTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "805935C1D164CC29D1B20904228321CBA49A2225F99A4EF826069438543F2A0B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\CashUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\CashUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "7420FC34E81B134A47386F361F57F8C5EDCCB6F481734E785A3E374F95A682CF",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\CatalogTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\CatalogTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5EF3A2368B061944831DC8F55116D45FCD647EE0578A9F57724BFF6FA5C93179",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\CatalogTools.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\CatalogTools.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9735E8C87493FBE8D93BBEE45CB9AEFB210A0A0E9E549A14C7631C07EC5B1B79",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\CatalogUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\CatalogUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\compilacion_AuditRecoveryTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\compilacion_CashTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\compilacion_CashUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\compilacion_CatalogTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\compilacion_CatalogTools.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\compilacion_CatalogUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\compilacion_DondeMonin.Alfa06.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\compilacion_Maintenance.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\compilacion_ReliabilityTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\compilacion_ReportsTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\compilacion_ReportsUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\compilacion_SalesUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\compilacion_StockTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\compilacion_StockUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "6B9B5D8CC8ED26AC80E9AC75E1866D7477E417EBE084DED88D0980D6743BA877",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\DondeMonin.Alfa06.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\DondeMonin.Alfa06.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4E0A0821541AAA10A2C6219D511BAB2056F61EC72F3C4D907BA25C3E4827E221",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\fuentes.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "7B23F0EE5E80BDE8870A323619E184DF962A89248F0B335558F3CFFE520A43DC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\Maintenance.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\Maintenance.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "AF100CE6588371B8064C8128F91BDA044FFFE873E4E9F8313B4BE364FE6DCA8A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\ReliabilityTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\ReliabilityTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "771A533F927EFB0B801604526E2AB1369AE74F6D940448C75DE3D8D1A4633AE7",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\ReportsTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\ReportsTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "FAE550D665A89CBB99CDEEAD4D91A226BC2EADA1D641BC773B705A81F6F5C166",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\ReportsUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\ReportsUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "99B8FCF1910AA33496AFFD0EC714FD71EDEC32DF0EDB806F17B40C5BD4AAE6EA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\SalesUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\SalesUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "14FB9C47B53DFF9A36C340AA33E67FB419BBF3C3CFD1944409A03BFA03B63FDC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\StockTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\StockTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "AF5A159E6943C7495CA2E9DC9BDBFEE0B37EFFC390E8F3BCBB7C106CB8CDBCCB",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\StockUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214708_b473e527bf5d4a02aff314372434715d\\StockUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2D5EEF8B23E71DC9F7AACF8CB0EA5B4A8364BB16F11D5386BF34AF0713A53D3C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\AuditRecoveryTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\AuditRecoveryTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "6367EF1DF919A728358CC9E74EC963BCB198613D5EEF16634A3D42582DB3B6DD",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\CashTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\CashTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "72A3F5F78342BE0BD25D1C91330C76764284D036A1CA7CF85B8BDA8206DC80D3",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\CashUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\CashUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B1E41B8AB9D2F3DC8BD7952162E93C581C034AAF5CE4A38EDDA2E755B3E83A84",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\CatalogTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\CatalogTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "3D9008ACFF55CD839282CD63027BE37A71EB8A4E189B930B0E076BB8ACF0B2F5",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\CatalogTools.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\CatalogTools.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "06EF7225923C4025E793EA302DB0A69B3B4144F2211093A0E3929A945AB935D1",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\CatalogUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\CatalogUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\compilacion_AuditRecoveryTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\compilacion_CashTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\compilacion_CashUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\compilacion_CatalogTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\compilacion_CatalogTools.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\compilacion_CatalogUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\compilacion_DondeMonin.Alfa06.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\compilacion_Maintenance.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\compilacion_ReliabilityTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\compilacion_ReportsTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\compilacion_ReportsUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\compilacion_SalesUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\compilacion_StockTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\compilacion_StockUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "031EF0C4748498E8E1F5DD93CAC0B771EF60328816411C506F64E7D5951CD7FA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\DondeMonin.Alfa06.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\DondeMonin.Alfa06.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4E0A0821541AAA10A2C6219D511BAB2056F61EC72F3C4D907BA25C3E4827E221",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\fuentes.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2BA8BC65E2C0274BA612C441369C1B34C79470931CF786EFFE6EB9F4882D54F3",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\Maintenance.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\Maintenance.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E6BFA98036A947E93835458BEFCE91FC2490FABFF634DDAC78F59F80758F8611",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\ReliabilityTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\ReliabilityTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5E9712CDF3F79B481D1BB51E12A899B9AA23EE2F353439E4A2B810F623B03775",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\ReportsTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\ReportsTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "244F4AA5824CD0F4AE803C0DF63D9F19BEAB3F589AE101E48FBC45C223B1290F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\ReportsUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\ReportsUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "92D061A5825583D4A90B4D82C248DEC4A40B0814A75C687AC98D175D11C5A8EE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\SalesUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\SalesUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1DBFE00EA87ED64080A274DD8ABF0B91CB45B05CD1881BE90081CDBA2D42965D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\StockTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\StockTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "25F8EEF0C513702966D265771A3AE1AB28B2297850768FCE24876CA324630762",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\StockUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214739_6fc4441973a74fadb7a79c9d1c054b5c\\StockUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A94C45CD47033D2E5AADD101DB67D7FB53B46F1888069B1012EDF2FD86ABCCC0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\AuditRecoveryTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\AuditRecoveryTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F524F74E807C6D383A41AB15EBE704C4EB470EDC4FAA7DF42FF98DE2847A6458",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\CashTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\CashTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CB9102EFE91374CA5840CFCF08D9654D454AC3B2A4C7EEF44C1065738301B58C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\CashUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\CashUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1B6E9F8BCF5A612CD4F6E6211E8B791207F98E7956FBE1717EE9F3DD2B9C2D1A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\CatalogTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\CatalogTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4C4F5A0A3CCB15A7299B1D25208F37B1FD6B3072BC4FAD5376558148A6BA5E3E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\CatalogTools.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\CatalogTools.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "091B56D6D5E65B92A073A0A3442257AF8B3804CEADAED886D5EE5A2E8E1CD0AA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\CatalogUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\CatalogUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\compilacion_AuditRecoveryTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\compilacion_CashTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\compilacion_CashUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\compilacion_CatalogTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\compilacion_CatalogTools.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\compilacion_CatalogUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\compilacion_DondeMonin.Alfa06.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\compilacion_Maintenance.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\compilacion_ReliabilityTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\compilacion_ReportsTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\compilacion_ReportsUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\compilacion_SalesUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\compilacion_StockTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\compilacion_StockUiTests.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9BC221A11E5FB9BA5ADDBD5DA18FFE1F3F8F2DD751EBDC19069DC454421F0D99",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\DondeMonin.Alfa06.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\DondeMonin.Alfa06.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "08A57C65CAD49674DF8BA191CFBD2C72432BE6B44B9D59AA2BFDDF44A53C18E9",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\fuentes.json"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2B3B7021920EEB3A3888CBDF83485D4B72CF6605870D227ADF602D756F4039BE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\Maintenance.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\Maintenance.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "18DFA04910986DF3C777262A89CF44DC9E5BAD0E043A49E46840AC1264BBA511",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\ReliabilityTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\ReliabilityTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "232265C30871DE8B14C3051D49B0FB528A6E48F20930C25EE31CE1DDB7157E91",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\ReportsTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\ReportsTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "811CB13779F3FC51E3B66985AC957B7CF264D2B0159C5BA40931D65340F885AB",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\ReportsUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\ReportsUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "38521CDAA941475B561E0D96789EDA24B84A6966AF852B7AAA957AA48BBAE25F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\SalesUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\SalesUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "12431C23F4F7143A7CB942E1590E4670789347222AA32E6B745A2C9A4273E70A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\StockTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\StockTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "AF6041F2C603B56E705E105AE4FBF902614F23C9853177EFC8E4414D6C01CE6E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\StockUiTests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Builds\\20261115_214902_8881a315459d494a98cd65694ae55829\\StockUiTests.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9BC221A11E5FB9BA5ADDBD5DA18FFE1F3F8F2DD751EBDC19069DC454421F0D99",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Entrega\\0.6.0-laboratorio\\DondeMonin.Alfa06.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Entrega\\0.6.0-laboratorio\\DondeMonin.Alfa06.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2B3B7021920EEB3A3888CBDF83485D4B72CF6605870D227ADF602D756F4039BE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Entrega\\0.6.0-laboratorio\\Maintenance.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "82910D991CD3E4C425E7282E5277C40902066E24900DC017E929E163DABCD9BC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Entrega\\0.6.0-laboratorio\\Maintenance.exe.config"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "62F0B9C6243E4D61BF3977D96DA06CA3D1DEB1999F8D6732A8CD8E517256011A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Entrega\\0.6.0-laboratorio\\ReleaseProfileCheck.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A10F2D69808C25D68637FC75F9744C1A023D14A3BCF1E9A4BE7A89E887F1305F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Perfiles\\Ficticio\\alfa01.sqlite"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CE7D03D607675F98009C2FC4463A499C0EBF7698E94E9F2B5BD0646819A66631",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Perfiles\\Ficticio\\perfil-inicializado.txt"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "01B625EA713140FB5472F35BDAEB1ACE82A5C657B9B93BE98033008B16262050",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Scripts\\AnalizarTrazas.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A883476698C0697C076147F50B3882EB183C2AD7924E393A7ED8C73B5030EEE6",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Scripts\\Compilar.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8FCF8DC2A0308197C60AD6AEF273846A48952AE155AAAFAF9D302CB2064C50C5",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Scripts\\Ejecutar.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "ED440B64421958DEBC719DED50B8D7C5D2D471FB7C4F10436AF4720161993922",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Scripts\\Probar.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C63E93D89B508071E6C03B4CB1156ED223813346FBD53F6CCD61CE8DE55DA6E2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Scripts\\ProbarCaja.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "D3DB1C240FFE866CCB03FE8B3F6C196B8857C1869F39DAE52EEB3738C6F9A62D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Scripts\\Restaurar.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "32FD95FF6B626EF61CCA638CA1375B984BE206B0310312B301C1E78ABF33B772",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\Scripts\\VerificarUI.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "278E11019CCA46577C92291005B9D5DE3DB0C101573191419D2457CA01E168C1",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Version.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B00662B67F6247B891544B8DFB71E9DAFF31E82A373A357975CF7C7B0D855494",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Application\\Checkout.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4B9F1C3D05F8686B435AAC8390F158746C5EDEDB7838423C760E10455AE30D3B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Application\\DraftTicket.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2B984D382BAD138F85E7BC046F47ECF2CDC03E7F249D5A98B6805A917733FD3D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Cash\\CashModel.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BFE195DE16E5DD38D20B5B9ADB1B389B3A02C907B1738CE3F6D1F74D53494E02",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Cash\\CashSchema.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "AED12ED5BA3A21F9A5A31B7CF00FF5D8FDBB32B657BAC3B9D875536AD662BAB0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Cash\\CashService.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "18B21A80E79CA5EC5080ADEC28DCC9FB83DCB2DF4876780E9B814C4CC6F36071",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Catalog\\ProductCatalog.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "6BF8D4EC5A68332925FAC996EFFB3E229CC4DFA61181CACEA1493E20AC27B676",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Catalog\\XlsxImport.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "749ED52E6F67DF9D42983410B7DE5CCACD0BC7E241DA8C1C5C1DDE147A3554F3",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Domain\\Sale.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A3C57D6217D6D0590ED04FDACC00393C442847908993F67A78719811562C9A65",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Infrastructure\\Profile.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CF94D30396A2A2C9C74F75B97199BEADEDAAEA8011F19A73596AE7595B601960",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Inventory\\StockModel.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "09755A722CD637CF180F4984E57AE2BEEE324F97BF2BFC84A5BD14F536172D74",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Inventory\\StockSchema.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "FE20D01BD421FA2FBDBF7B3AA0C82DF690C8F0BB7A8DCB70560D08BD43233910",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Inventory\\StockService.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F673D1E71A7923564BC58D06B1EACDD71C979D698CEBF2BDC0EAC57460EAE154",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Persistence\\CatalogSchema.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "995C6C7D0A049BEBEA28BB6AEDB17A1EBA5F1B59769EEDE7CB0ACF649E2B809D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Persistence\\ProfileData.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E0BBCEFCA2299BCE6F68D4231B1D317A285828BEBE21A59117527FD6E19DE6B2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Persistence\\SaleStore.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F53CD8C8C84548F30E50BE3C89821E71DE5D7503E9FEE3619F1E9A7993687ED8",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Persistence\\Sqlite.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "39F309CEF24A58E442F374DA5156A591F071FBF948BC208B46A46CF0CA600DE8",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Recovery\\SqliteBackup.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CE456A1E6A016BD8CFB78846CA943D415554290FD6A970EFD1E94FE74CDE41D8",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Reports\\SalesReports.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5BF983E7C8F362C7EB1297A817B84C74F0563A52DCCB560C314CD4E64B3F0BD3",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\Reports\\TaxSnapshot.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A4CA922326089C61E1DF70DA1AD2B53BCA6F12FCDF2A7D04810A07B5C2565DB3",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\UI\\CashForm.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CE52C355F974C944B2EB083F1B2ABB15CBDD0045DD93C2AADEE9B4903AB54101",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\UI\\ClassicTheme.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "3501F902C42612219B4917CB87ACD11E6F79003EFAEF871AEBA33C50F492DA6B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\UI\\ImportPreviewForm.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E977B2DF285A68787A109DDC525438ED35DB374186FEB49878D9E7B7B4A85344",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\UI\\InventoryForm.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8BA9F9C67A79903E4AF34820AE4C7F9ED733A6A8D7CB27F3ED239D50D6C4BC2F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\UI\\PaymentForm.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "52C1CA2A4A6ABEA6DCF3CC53730E108AF4AD87814F241E33117210E2A235C26D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\UI\\ProductSearchForm.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5432EF864EE0ED04CC2239E22EB701B0376170DF84D4D8D4F57B44D0196B827F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\UI\\ProductsForm.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DB2AFB6F78D945BEA582A94390AD94B13B5D8D1D59B11DA88336C6FCFA53EB98",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\UI\\Program.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "11309A6148E89A5C88CBF3668128F5D4486D11DC4277A21DD094166D85DFBA1F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\src\\UI\\ReportsForm.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CB17CF2D6A5725B08510AF3B8EA9EB9AC4467CD9250B3736203DA6AAE2530772",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\AccessibilityLifecycleProbe.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E98F3BDDEED0A09A2CFDF3A70B91FD654475869A5689D9FC78316D880A225553",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\AuditRecoveryTests.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "436F3DBA6D4CF099769DFF21B9D910E45AF1DCB2A1BFBEBB238F655C2FEFBA68",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\CashTests.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "466B987CC3BD610951A76444F604F2A40251D4B63E758ADF9C59344F0E1043F3",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\CashUiTests.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F9A37EA35C633A4CB9BE12236D2671BA81C791F68A3277C00AFA79216909C277",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\CatalogProfileCheck.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2F1929460926A87DAF29AB807F1A5495ACF8AB5449FCA77070A1339110CFCEE1",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\CatalogTests.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5CFE5EE52BC3B554ADB0A319C3A21D4BEE2CAA2D7FF867B9A5F30F4F422B55EA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\CatalogUiTests.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "159C11FF6DC72D4D3A0F0B0D311AACE759007F1870CD07067385D85422A5C062",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\ExecutableSmoke.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CDED18FE8CAA3E819F597F56FD8F7AD35FA157133F3463AEDCB8E8EAC6B8A6B2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\LegacyUiEntry.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "D119CFBA37FF64B65CD9F5C5ACBF3782EB800F943E54A47B117D60AF03845341",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\ReleaseProfileCheck.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C8D31ADA23A2541B68ED22474AB286AC3920417AAFC8963CF2D654D255DE2C1C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\ReliabilityTests.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "AE5DBF79FD5C88B4EA02FFD4C1B1483CA865D8DD7BD789205C4C0294021D5C3F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\ReportsTests.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4B4A75AF44ADEBB528268119D6F497E830EF239DFB0F5ABE2FC6AD938880D533",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\ReportsUiTests.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E81E7552220F06284F2D60269291E125B9105C73F0A0A28815D3AC238879D93A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\SalesUiTests.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "AB74375B2B22FC1F697847A9085DD215F72DAF8C5C7B91D0494D5FFB3029F13C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\StockTests.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9252B8532FE0FE54EB43CC197865A559AA58BF5EBD78B03EF02287B1740C4906",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\StockUiTests.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "38F89FFF3B8F77B473ECB1661817406BA9ABF036D5A4EB517DC167D4D4B9886C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\Fixtures\\Alfa01Program.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "27C0CA4093857E292249D8B6A99C66244B94C0019217BAAD928CC5B657DEC73A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\Fixtures\\Alfa02\\ProductSearchForm.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "6DF5D43AAFBCBA4C41D1E23D3C2EE4FCDEEA3737476AF58357E0B9DEC72BCFB0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tests\\Fixtures\\Alfa02\\Program.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "3D669289AD61C143D9DF5213751ED81FF0465A2B3B51220213300C21B5577602",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tools\\CatalogTools.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5ABD85FFB3D56D931DB216CB288FBC7A746E44A3859AF3FD26847F198B0D8785",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tools\\Maintenance.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "AE6D5985E2CD9C6FADD6028285779D1365A832BF033FBAC576FAE0049C3BF412",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tools\\Diagnostico\\LabDataTools.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5767A1EC1645A5305041ECA1AEEDD0BF6BDAF5FBA32F2A3BA488D31BE9E27AD9",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tools\\Diagnostico\\ManagedObservation.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F926EAD9808D39902F7D8F8A666CEA957F5E6A5C457C90D4BB4B4CBC2ED90DF8",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa06\\tools\\Diagnostico\\PrincipalDriver.cs"
+    }
+]

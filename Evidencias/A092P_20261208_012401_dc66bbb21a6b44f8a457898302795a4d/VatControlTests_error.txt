@@ -1,0 +1,8 @@
+﻿System.Exception: FAIL Disclaimer visible en SimpleVatView
+   en VatControlTests.Check(Boolean ok, String name)
+   en VatControlTests.<Run>d__18.MoveNext()
+--- Fin del seguimiento de la pila de la ubicaci�n anterior donde se produjo la excepci�n ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en VatControlTests.<>c__DisplayClass36.<<Main>b__35>d__38.MoveNext()
+

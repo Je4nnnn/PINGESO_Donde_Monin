@@ -1,0 +1,21 @@
+﻿PASS configuracion integrada sin cuentas ni claves implicitas
+PASS bootstrap UI y borrado de campo clave
+PASS nombre comercial se guarda y actualiza cabecera
+PASS alta de operador sin exponer hash ni clave
+PASS preferencias prellenan nueva ficha sin cambiar stock existente
+PASS regla turno obligatorio preserva borrador sin crear venta pendiente
+PASS operador no habilita cambios administrativos
+PASS operador no abre modificaciones de inventario por navegacion
+PASS operador confirma venta y pago autorizado
+PASS auditoria financiera usa identidad autenticada
+PASS respaldo desde Ventas conserva autorizacion y verificacion
+PASS diagnostico local no simula hardware ni macOS nativo
+PASS consulta de errores tecnicos no expone payload
+PASS configuracion geometria 1366
+PASS configuracion geometria 1024
+PASS configuracion geometria 800
+PASS cerrar sesion bloquea escritura sin crear nueva pendiente
+PASS reinicio conserva configuracion y no inventa sesion
+PASS configuracion sin NRE ObjectDisposed ni acceso UI cruzado detectados
+PASS TOTAL 19
+

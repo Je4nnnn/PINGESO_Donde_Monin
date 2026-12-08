@@ -1,0 +1,72 @@
+﻿[
+    {
+        "row":  28,
+        "codeLength":  2,
+        "codeTextType":  "s",
+        "stock":  "-",
+        "minimum":  "-",
+        "maximum":  "-",
+        "wholesaleZero":  true,
+        "saleType":  "UNIDAD"
+    },
+    {
+        "row":  29,
+        "codeLength":  2,
+        "codeTextType":  "s",
+        "stock":  "-",
+        "minimum":  "-",
+        "maximum":  "-",
+        "wholesaleZero":  true,
+        "saleType":  "UNIDAD"
+    },
+    {
+        "row":  30,
+        "codeLength":  2,
+        "codeTextType":  "s",
+        "stock":  "-",
+        "minimum":  "-",
+        "maximum":  "-",
+        "wholesaleZero":  true,
+        "saleType":  "UNIDAD"
+    },
+    {
+        "row":  31,
+        "codeLength":  2,
+        "codeTextType":  "s",
+        "stock":  "-",
+        "minimum":  "-",
+        "maximum":  "-",
+        "wholesaleZero":  true,
+        "saleType":  "UNIDAD"
+    },
+    {
+        "row":  32,
+        "codeLength":  2,
+        "codeTextType":  "s",
+        "stock":  "-",
+        "minimum":  "-",
+        "maximum":  "-",
+        "wholesaleZero":  true,
+        "saleType":  "UNIDAD"
+    },
+    {
+        "row":  33,
+        "codeLength":  2,
+        "codeTextType":  "s",
+        "stock":  "-",
+        "minimum":  "-",
+        "maximum":  "-",
+        "wholesaleZero":  true,
+        "saleType":  "UNIDAD"
+    },
+    {
+        "row":  38,
+        "codeLength":  11,
+        "codeTextType":  "s",
+        "stock":  "11",
+        "minimum":  "0",
+        "maximum":  "0",
+        "wholesaleZero":  true,
+        "saleType":  "UNIDAD"
+    }
+]

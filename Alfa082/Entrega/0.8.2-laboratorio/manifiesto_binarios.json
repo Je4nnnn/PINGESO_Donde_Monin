@@ -1,0 +1,46 @@
+[
+  {
+    "path": "Alfa082\\Entrega\\0.8.2-laboratorio\\CashOpenPath.exe",
+    "sha256": "1feec1006184209d0d73d3f0a0c9720aa6ee09f79a55b98d5aafd6d90f47af6a"
+  },
+  {
+    "path": "Alfa082\\Entrega\\0.8.2-laboratorio\\CashOpenPath.exe.config",
+    "sha256": "82910d991cd3e4c425e7282e5277c40902066e24900dc017e929e163dabcd9bc"
+  },
+  {
+    "path": "Alfa082\\Entrega\\0.8.2-laboratorio\\CatalogTools.exe",
+    "sha256": "b1927d74d52d50cbccda60207de14b8347bcf01dfc33c91033d4a9432a76953b"
+  },
+  {
+    "path": "Alfa082\\Entrega\\0.8.2-laboratorio\\CatalogTools.exe.config",
+    "sha256": "82910d991cd3e4c425e7282e5277c40902066e24900dc017e929e163dabcd9bc"
+  },
+  {
+    "path": "Alfa082\\Entrega\\0.8.2-laboratorio\\DondeMonin.Alfa082.exe",
+    "sha256": "193e5075d92c24bd81fcd3599b5fa40d2f3cbe98190ee3a9b736925d2f0bcc5a"
+  },
+  {
+    "path": "Alfa082\\Entrega\\0.8.2-laboratorio\\DondeMonin.Alfa082.exe.config",
+    "sha256": "82910d991cd3e4c425e7282e5277c40902066e24900dc017e929e163dabcd9bc"
+  },
+  {
+    "path": "Alfa082\\Entrega\\0.8.2-laboratorio\\ExecutableSmoke.exe",
+    "sha256": "0c9b7ac18beba74a5290f53bfa6a8a054855439a8a3dbc2eec808af505b6af8f"
+  },
+  {
+    "path": "Alfa082\\Entrega\\0.8.2-laboratorio\\Maintenance.exe",
+    "sha256": "87a698a195bee61bf00be0c68045625a5a4faf4ede8ce6a36d8a90a108d677e7"
+  },
+  {
+    "path": "Alfa082\\Entrega\\0.8.2-laboratorio\\Maintenance.exe.config",
+    "sha256": "82910d991cd3e4c425e7282e5277c40902066e24900dc017e929e163dabcd9bc"
+  },
+  {
+    "path": "Alfa082\\Entrega\\0.8.2-laboratorio\\SyncLab.exe",
+    "sha256": "e2c14622d4fd5611ab2f11a49fe7a73283b04ecd8da9ee0497eaa3d9ea9c3a5d"
+  },
+  {
+    "path": "Alfa082\\Entrega\\0.8.2-laboratorio\\SyncLab.exe.config",
+    "sha256": "82910d991cd3e4c425e7282e5277c40902066e24900dc017e929e163dabcd9bc"
+  }
+]

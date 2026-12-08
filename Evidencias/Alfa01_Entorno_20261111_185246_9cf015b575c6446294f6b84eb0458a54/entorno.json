@@ -1,0 +1,20 @@
+﻿{
+    "timestamp":  "2026-11-11T18:52:47.0320585-03:00",
+    "os":  {
+               "ProductName":  "Windows 10 Pro",
+               "DisplayVersion":  "22H2",
+               "CurrentBuildNumber":  "19045",
+               "UBR":  6466,
+               "EditionID":  "Professional"
+           },
+    "framework":  {
+                      "Release":  533325,
+                      "Version":  "4.8.09037"
+                  },
+    "processor":  "Intel64 Family 6 Model 165 Stepping 3, GenuineIntel",
+    "sqlite":  {
+                   "FullName":  "C:\\Windows\\SysWOW64\\winsqlite3.dll",
+                   "Length":  838984,
+                   "Version":  "3.43.2"
+               }
+}

@@ -1,0 +1,13 @@
+﻿PASS Perfil completo inicialmente integro
+PASS Rechaza fixture inconsistente: sale_missing
+PASS Rechaza fixture inconsistente: stock_missing
+PASS Rechaza fixture inconsistente: cash_missing
+PASS Rechaza fixture inconsistente: payload_hash
+PASS No migra silenciosamente transporte anterior o marcador ausente
+PASS Identidad inmutable
+PASS Payload inmutable
+PASS Eventos no se borran
+PASS ACK exige recibo y fecha persistentes
+PASS Fuente permanece integra tras rechazos
+PASS TOTAL 11
+

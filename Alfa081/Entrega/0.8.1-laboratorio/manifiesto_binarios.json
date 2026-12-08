@@ -1,0 +1,38 @@
+[
+  {
+    "path": "Alfa081/Entrega/0.8.1-laboratorio/CatalogTools.exe",
+    "sha256": "30b4edfca46a92494c426c73ce1da647cc02a9113d093cd3ce6e1eecd9ab11aa"
+  },
+  {
+    "path": "Alfa081/Entrega/0.8.1-laboratorio/CatalogTools.exe.config",
+    "sha256": "82910d991cd3e4c425e7282e5277c40902066e24900dc017e929e163dabcd9bc"
+  },
+  {
+    "path": "Alfa081/Entrega/0.8.1-laboratorio/DondeMonin.Alfa081.exe",
+    "sha256": "024e4b8dec2971c077b31646b4a5e55b125ef27bbadcaf89daaee89362e5871b"
+  },
+  {
+    "path": "Alfa081/Entrega/0.8.1-laboratorio/DondeMonin.Alfa081.exe.config",
+    "sha256": "82910d991cd3e4c425e7282e5277c40902066e24900dc017e929e163dabcd9bc"
+  },
+  {
+    "path": "Alfa081/Entrega/0.8.1-laboratorio/ExecutableSmoke.exe",
+    "sha256": "9ab79e3a118d3fd2056840e2872923ebdf4b4f56965d04fbe3a4155cfe776ee3"
+  },
+  {
+    "path": "Alfa081/Entrega/0.8.1-laboratorio/Maintenance.exe",
+    "sha256": "fb44575285a4959894aebc0d46855c46a9656c2f2fb48c8a57c4ed723662e524"
+  },
+  {
+    "path": "Alfa081/Entrega/0.8.1-laboratorio/Maintenance.exe.config",
+    "sha256": "82910d991cd3e4c425e7282e5277c40902066e24900dc017e929e163dabcd9bc"
+  },
+  {
+    "path": "Alfa081/Entrega/0.8.1-laboratorio/SyncLab.exe",
+    "sha256": "fd97845d395bd9d17407468121df776275dbcecca4b48d1a7599c8648815f38b"
+  },
+  {
+    "path": "Alfa081/Entrega/0.8.1-laboratorio/SyncLab.exe.config",
+    "sha256": "82910d991cd3e4c425e7282e5277c40902066e24900dc017e929e163dabcd9bc"
+  }
+]

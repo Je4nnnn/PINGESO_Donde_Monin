@@ -1,0 +1,15 @@
+﻿{
+    "timestamp":  "2026-11-11T02:35:24.7731696-03:00",
+    "screenDeclaredByOperator":  "SIN_CONTEXTO",
+    "targetPid":  20648,
+    "selectedHandle":  1378186,
+    "results":  [
+                    {
+                        "mode":  "native",
+                        "exitCode":  0,
+                        "timeout":  false,
+                        "elapsedMs":  162,
+                        "jsonPresent":  true
+                    }
+                ]
+}

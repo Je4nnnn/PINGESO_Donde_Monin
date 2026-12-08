@@ -1,0 +1,21 @@
+﻿PASS Perfil completo inicialmente integro
+PASS Rechaza fixture inconsistente: sale_missing
+PASS Rechaza fixture inconsistente: stock_missing
+PASS Rechaza fixture inconsistente: cash_missing
+PASS Rechaza fixture inconsistente: payload_hash
+PASS No migra silenciosamente transporte anterior o marcador ausente
+PASS Identidad inmutable
+PASS Payload inmutable
+PASS Eventos no se borran
+PASS ACK exige recibo y fecha persistentes
+PASS Fuente permanece integra tras rechazos
+PASS Habilita codigo dinamico fuera de lista fija con UUID propios
+PASS Rechaza codigo de local invalido: 
+PASS Rechaza codigo de local invalido: ../mal
+PASS Rechaza codigo de local invalido: con espacio
+PASS Rechaza codigo de local invalido: -guion
+PASS Rechaza codigo de local invalido: largo
+PASS Rechaza truck_id igual a device_id
+PASS Rechaza perfil sync_schema v2 (0.8.3) sin migracion silenciosa
+PASS TOTAL 19
+

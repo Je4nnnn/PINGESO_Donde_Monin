@@ -1,0 +1,15 @@
+﻿{
+    "timestamp":  "2026-11-11T02:46:02.6188800-03:00",
+    "screenDeclaredByOperator":  "F3_PRODUCTOS",
+    "targetPid":  20648,
+    "selectedHandle":  1378186,
+    "results":  [
+                    {
+                        "mode":  "native",
+                        "exitCode":  0,
+                        "timeout":  false,
+                        "elapsedMs":  133,
+                        "jsonPresent":  true
+                    }
+                ]
+}

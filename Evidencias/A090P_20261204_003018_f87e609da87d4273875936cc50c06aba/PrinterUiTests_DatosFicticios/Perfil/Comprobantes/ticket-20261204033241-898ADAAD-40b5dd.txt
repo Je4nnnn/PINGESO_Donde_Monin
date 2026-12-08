@@ -1,0 +1,27 @@
+                  DONDE MONIN
+                  CARRO NORTE
+           NO VALIDO COMO BOLETA SII
+        *** PRUEBA IMPRESORA XP-80U ***
+================================================
+Local:                                    Perfil
+Fecha Chile:                 04-12-2026 00:32:41
+Comprobante:                           #898ADAAD
+Operador:                       Prueba Impresora
+------------------------------------------------
+DETALLE                                  IMPORTE
+------------------------------------------------
+1x Producto ficticio prueba 80mm         $ 1.190
+2x Combo ficticio con tildes y N         $ 3.380
+================================================
+TOTAL CLP                                $ 4.570
+================================================
+MEDIOS DE PAGO:
+  Efectivo aplicado                      $ 2.000
+  Tarjeta Debito                         $ 1.570
+  Tarjeta Credito                        $ 1.000
+  Efectivo recibido                      $ 5.000
+  Vuelto                                 $ 3.000
+------------------------------------------------
+ID: 898adaad-e150-4295-bbcd-37a2cf91e208
+                 Hasta pronto!
+       SOLO LABORATORIO - SIN VALIDEZ SII

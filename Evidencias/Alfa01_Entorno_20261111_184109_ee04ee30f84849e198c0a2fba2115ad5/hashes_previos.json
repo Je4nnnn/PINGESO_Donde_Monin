@@ -1,0 +1,497 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A7D3C9D92A871F866F9BB0FCA09A0ECC37D1FE7E89AD1C206F0ACA94EA704F47",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Prototipo\\bin\\DondeMonin.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A8367EB4F3C5F77B38F0BFD3B7D5CF3C68211A6F1327D21F92BE7D5A79008C1E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Prototipo\\bin\\GuiSmoke.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "807B3489D46D489684D5B2D3EEA0EB33B3BB9382AA43D308485C7F2EEBC5CDAF",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Prototipo\\bin\\Tests.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "777F31B227693E859F5199E17F627001D2C226E82EC32184C9B7EB7C3DE0B820",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Prototipo\\src\\Core.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "556A546886750F8A604BA739883D10B55DA07C58DAFB114F595FD006752C2380",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Prototipo\\src\\Program.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F9476594DAA6D047E9E03F3D44AB83854B258ED58801C889FBA0CABE61E77D0F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Prototipo\\tests\\GuiSmoke.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5D0ADCDEE735E326717DABA2B19AB5F10E12E1533E3079FD8214A5CA9422ABEB",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Prototipo\\tests\\Tests.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9D51CB51DFF09FB885F05CA9D5BDF3D1E7AFD5963FE4D390549D97549B16625F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ALFA01_CONFIABILIDAD_Y_ACEPTACION.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "90C781B22D7EAF26F7E274D9FF3C32793D28658F60D8E0DD6BF88F9FCC6A1305",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ALFA01_DECISION_TECNOLOGICA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "96BCFBC0F196498D80EA5BDC6DB3C40269540505A8A0A3C3BC1D09B1E17C4BC0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ANALISIS_COMPARACION_F1_F3.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "61F6AC9A744B2B1B549E0FA2AA50B6C1580E1C8B2609A70D2D128296F882FFF9",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ANALISIS_COMPARACION_F3_F4.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "ACC2BC85BF040E8D86CB1DA65A7F5F6C86DCDA03F91CA105FE972B7B01F2C83D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ANEXO_CAMBIOS_ESTRUCTURALES_20261111.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "35836EA81D5371CA1B78597D24C7F637644AA9F9A8E432D64DCDA2D09104A4EE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ANEXO_OBSERVACIONES_Y_CIERRE.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B33A512AAE6C8FA7C68E9611E5FA386447B96E83E6A26C5A566EBCB57CA83C52",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ARQUITECTURA_OBJETIVO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DF85BA4F8F3F1B56EE2176A12777FF0BE5C97EF123403C811A3CD3CC9BD3C169",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\AUDITORIA_PROYECTO_EXISTENTE.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2241EBB700470D0D1A211C1EC9B644223490F765F7D0F9AA7C6E16D675FA296F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\BACKLOG_DESARROLLO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1F13A730F74FA0E8F06D9C6AF7F1F2ECC3F156498CD8A82E50FA7AFB792447D8",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\CASOS_USO_DONDE_MONIN.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "73BA906647C8112EA09DF86389813ECD61128DFCDD8715C280B50F81CB78B54C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\COBERTURA_INSPECCION.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "53A0B1E275C2B7CE6C1DD82E6C10EE99F3BCC2D7F5EEC6685C86591E1342B064",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\CONTEXTO_MAESTRO_DONDE_MONIN.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C5071DD1F10D3F06276ACFFB56C085D22BBD3F141E20816BA9A003F2C8C8A05B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\CONTINUIDAD_CODEX.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "875BC30489D9D4C1C14FE3FB00F7EE07F3F71818DF718AF69D437BD158E63E2D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\DIAGNOSTICO_AUTOMATIZACION_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "81CF4FE7C31247EDC006599EECDB6CA19E3BC76860235FF4361408B95E3CB21E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\DIAGNOSTICO_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B71BEEBB7EA5A5A1EA201A932D36CCFE7A7D4FE2D7AA5353DEF62ADE78EBAE75",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\Documentacion.rar"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2056EF3C811544E3542F55B74A866D719AEA947449783A3F251BA4986A4D36E2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ESPECIFICACION_UI_DONDE_MONIN.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8CF3FC124A970325F1F4A1896A9896771F7F128792216AB850CB8B0A1AFE4966",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ESTADO_DESARROLLO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "0DD99CBDFDC76CBA832DE3B951FB564002B55A78524788BA96588E756684B9B8",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ESTADO_INSPECCION_FUNCIONAL.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "80258E7D71DAEC0BD61B08055699567B569EA1EF5D8F04AB01AA1F328F58A8E3",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ESTADO_MODULOS_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "70BEB24357E64CFE836EBF9D3FBB7E0AA28C59904BD695619D10B5E5E0D9EA8A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\ESTADO_PROTOTIPO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B7530DFFF1F0EBF3A8710D651C69EA8F1E85BFD9A720CE96A5A54826728616E6",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\FLUJOS_FUNCIONALES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4F56DD964BE7C4EBB0A3E5CD676C9D4B454C827AA75EC6FDA384439BDACB9C1F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\FUENTES_Y_EVIDENCIAS.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "D2411DB2A11F0A4FCE4C83D3B1463BFF5F28E67214F577A3F4F805B2B78CC643",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\INFORME_ESTRUCTURAL_CONSOLIDADO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "92F2E021470A2CB98A8399E1F47A6DB519E2638A8F3CC2DCCEA67132870BEB50",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\INFORME_FINAL_ANALISIS_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "34A57A2ED1339883418E918CBC8761B5F9300F9ACAB587F6DCC3EBCFB056EFEE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\INVENTARIO_CONTROLES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "00BA5AC2DC47A674119AADD69D8B5BE3D87F7994AB17B1223992733681AEFDB2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\MAPA_COMPLETO_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2D7B3C31E2B8437B31C32618F1C3B2B635351AB9657767F4E88183795E56CAB0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\MAPA_CONTROLES_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E2B74F17C5238147270955C5EE3D747C586E6DC1DD2DF551FB4D6614A2408647",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\MAPA_ESTRUCTURAL_COMPLETO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4DAC28F97C2B645778B6DF5D54652318442AC793CDEFE7AD7E5F3DAE14A41025",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\MAPA_GENERAL_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BF7323B7A14EF38B5AA1FE784AFEA9AED111DAE6D3DE738FC00D5ADB94608129",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\MAPA_INVENTARIO_ELEVENTA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "830AA0997D7B954BB932AF5FBAD0EBA739BBACFEE794F1A3C515F5FFCC04CF33",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\MATRIZ_DECISIONES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A9BF09C56FC95BA84F47395EABB78E65B0C51BFEFA55B1FF99FD95C18FF58425",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\MATRIZ_ELEVENTA_DONDE_MONIN.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "8F871F73D9DD2314D2CA93A8F7B098D441E6771BEC47D1789CFA51D1CA6DE512",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\MODULOS_Y_SUBMODULOS.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "860A036DA80C4B9EB13D5662CE8454895EFC7D8AF47E981554791C7C61F1CC91",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\PENDIENTES_FUNCIONALES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9BC2720095D08893BEAC203C49DCCE3A34AF80FFF5E2E251136FB4E76CAB7108",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\PLAN_ANALISIS_MODULOS.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "963344D0AB55823C1D15CEC50B26C91B38AF199A58F358B4928893BD3B94C04D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\PLAN_PRUEBAS_FUNCIONALES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E4D41992ABD285E3395F88DAF3C10AB73A6FBCB49F56CD4E1D1762B203F26AF6",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\REQUERIMIENTOS_FUNCIONALES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "EF72BDAAB740DD469D8007FDAFD976F8419565CAC9EFBDEC31D1725CBF280FFA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\REQUERIMIENTOS_NO_FUNCIONALES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "41F037D561EDCECD0A91CC208AC1834C955BF10AD6F5AF0EA21EFB45D3CD032F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\RESULTADOS_INSPECCION_INTERACTIVA.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "3EC22B15F04058220E9E5162C0D0466979A45200345F6973E7D3139CFE12861D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\RESULTADOS_RECORRIDO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E443294E3B40845E74531E0C91DCAD3D7F49496ED1E37845CD3A192DD1DFA15C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\VALIDACION_RECORRIDO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A6C5F27C7145F6090AE9E594A73EF899B1A526EC7A2BD44EDCBEFF043475D5E5",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\Recorridos\\Recorrido_20261111_031904_ddb954237db3492c817ce9a4d5407e93\\INVENTARIO_CONTROLES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "06CD0C0D3C331A10E3DDA6114DC6208ABE4C9B455007201EFC8C685EA1CB440C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\Recorridos\\Recorrido_20261111_031904_ddb954237db3492c817ce9a4d5407e93\\MAPA_ESTRUCTURAL_COMPLETO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "860A036DA80C4B9EB13D5662CE8454895EFC7D8AF47E981554791C7C61F1CC91",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\Recorridos\\Recorrido_20261111_031904_ddb954237db3492c817ce9a4d5407e93\\PENDIENTES_FUNCIONALES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "7D2953A40514B70CC766C4B79136BBB917B3D94BD0690902D12B872371EAE4A5",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\Recorridos\\Recorrido_20261111_031904_ddb954237db3492c817ce9a4d5407e93\\RESULTADOS_RECORRIDO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2BB9138F523C4340D4A27B1276EA0F9794D24C7D873DC42257D35A880CB69F7C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\Recorridos\\Recorrido_20261111_032327_9fe6a35601dc459688b451e2667003b4\\INVENTARIO_CONTROLES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1336B2362B4A9B21A68E0002BC14D3FB50E187205743A6DCE81D441F774F6E8A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\Recorridos\\Recorrido_20261111_032327_9fe6a35601dc459688b451e2667003b4\\MAPA_ESTRUCTURAL_COMPLETO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "860A036DA80C4B9EB13D5662CE8454895EFC7D8AF47E981554791C7C61F1CC91",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\Recorridos\\Recorrido_20261111_032327_9fe6a35601dc459688b451e2667003b4\\PENDIENTES_FUNCIONALES.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1E3BA597AA6F5D68459E35729BD888429C8BA222E7A3EFC4D55DE7AAAD5452BA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\Recorridos\\Recorrido_20261111_032327_9fe6a35601dc459688b451e2667003b4\\RESULTADOS_RECORRIDO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9AF51954A2FC3FA3AABA501C6E7F27D29B0B305245ACFCEFBE62B76234AD5285",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\ProbarRecorrido.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CC4E7220C020FF72CB2CBB3367FA98A503C76FA2BED740A1DB03026A513D39FA",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\README.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "342A224020F6030D8210C6F18E98EBA24B483FF79FD289FCBF94B2D9598C3517",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\README_RECORRIDO.md"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1F033035E1A5676DD908E4ADFC16B1C6DF7FF9E771ACBE022223699FA7731AC2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\RecorrerModulos.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "77AE9B531434667E12EA110ECE1808677E426490F90E8DB0B72ABB5F0C383D88",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\RecorridoFunciones.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9D0FC2A123AC624E391D4624F7B06BEA71947D184E75FAEA524A4E1199E341D3",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Continuidad\\ConsultaWindows.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "728A69637838644E8B2AA0D135B10770CC7866EAAC09B0B8254260BF16A33A76",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Continuidad\\ConsultaWindows.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "64EFAAB4CCFA3C2BC4CBFCF7B5E46F987AE522C2BEA0F39C6BB2EAA6442ADC73",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Continuidad\\EjecutarConsulta.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BA811092A2F3BCEC97035AF4A03945B52D9D96126DE43EC34DC314D2015E43E2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Continuidad\\ProbarConsulta.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C82761F3D7ED7D125EC14B55896D50E7E067FE9D022501AFAA3DFBA234D6E461",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\CompararCapturas.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "5B50EC3516205E2D4071BF9FF690FCE42E0C5EC84424F1D2D548570BC570A198",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\EjecutarDiagnostico.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DCFB538E0BFCD112ECE5FADE9661DC8228812413E4993AB7EB78D3B13A36DA5E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-1bfd70f2.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "049C244A9F8256F1CB572E81B32A00B47410F246441409E02EDE0F5B7ECD1D6C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-1fe389c8.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C2516FC225373C2FF8C5AF501DC180E9DBC9E4AFDB7F1DE6C6A563D286AC4050",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-3153c62f.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "45DB9424D5C419C57EF955D7B1CB2D37E1B269F0241BE6C7DB2DFCA3A09F5647",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-330df3d4.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "39720A3C5349B5FA649F0B36E0BA2B354D50A7B53CF581B1515D4597FD2C2AEE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-34599551.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F741E12DBA6465F2EDFCCF3318EA5386A76D4225AF4A017116CFF2370C272E24",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-3a4006cd.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "886FFA9C76B6E227D66F291D7ED519FCA26B4E3673477531C305F2C10AC3AC3A",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-3d00014c.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4AD688632F21B04B0061A93E976FE9F1D24D06D08F79975CE9059B8DE808EA33",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-416cf118.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "333450187F8D0A8BBA709A5E7049D0A89F32E0B3ECD319AFEB2881A5037FE530",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-4e2d91de.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A5257369064812B91DFF712216BACEF198D951137433C3A5BF2124068CEE4500",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-5618ac3a.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "97126797B73C90D8353A7FA6EF4568FF36B764DE503CAAD2CE18FCCDE43E40AE",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-5c6f96f3.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "ADB8F2A690BD62916E0B3E3BFD724F8A08CBD15C52632D0527CAC5DBEB11111E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-61e1d2cb.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "F1B284743BD63D7C5A1979E1C0500AC65E10A09E849A7073DC7A992B7F40031B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-6656ab76.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BA65B70D2A7F873F8A9CE08782331D715FDF51F419B3E047B879803B60D7AAAC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-724991ac.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "0C51EFF871B2D49710A27B27DBC7174986502E4EE2ED411891F21D566FD4C68D",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-7486cd4a.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A3C5DFF7C7D8456B5E7286F35C9A94E72B52DBE4A9B8D9A99143695AF5FDF413",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-778bced9.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "68758A1B1365A65CBBC541917E4A6AE4928D0EF4F434E4A00EA2FD0C809AABD5",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-7b0694e7.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CF79696189A97D7AA306A4D66A034DB3B6E70112BBED2C9EEB4F7E61EF000F34",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-7e151e17.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9CF994F06BCA8B5287B2E807935157CC220CF87FB38E30870E77E7E40E048A06",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-85a2fdef.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "35ED818AB39EC581ADCC75FAC389E8F5AE05C87304897767621B103D7A048EFC",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-911c51b5.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "E74350C3EDFEDF8D036A671D83E2E4809E7DE697ED7423C6920E9A1C8BE5F3B0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-983180f2.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "D4BCFAF9782D256A38906E77C07E1AC35356E6AE27F477D84262E4D4A436AD51",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-aa30fe98.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "FEC610A62432BD2D02E3C8BF3FA84C3A07C20A06E53FAABEAA4FED9F6A9E9442",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-b0ab2b49.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "FC1F7B50502D69AB11FEC394071986E9C1AC915B89C37F17FCE66EA997C5989B",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-c880c8fb.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9B9AF896D52E15D5DB65B2BEC67A38C30468E0EC9E382C0828DA6F9562C0FD5F",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-d25c2273.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "4DE2E5FC68C633B93E047270172D81EEDF8C5BA2216551F4D811260D307C8D1C",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-dd66cc27.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "0E7F8981F7F904813093D6001F2E8ACC49CFA947967C7FC673C97EACA87B444E",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-e7fe1e02.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "53CBC03E4CA1495D776545C3FC9E411A0E8CD1DDC84F759A2431F3DCE93341DF",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\Inspector-fddc943f.exe"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CDCFC3ADBB6387A487143F66BBDB217279FBB9F265200EAE314580A1276973CD",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\InspectorAvanzado.cs"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BEB7E820FECE2C19842FA118E237A4CCF0A0BBE480CBE2F394E2622D1F8DA3B0",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\ProbarParametros.ps1"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "BBABD3E8C0CA4AC566AB13D1ABDB5A094A7C004AD99F9D9491B786BC57D346F2",
+        "Path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\README.md"
+    }
+]

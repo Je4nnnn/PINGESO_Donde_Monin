@@ -1,0 +1,168 @@
+{
+    "timestamp":  "2026-11-11T03:19:06.7686001-03:00",
+    "origin":  "SOLO_INFORMES_HISTORICOS; siete modulos restantes NO EJECUTADOS",
+    "reports":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Documentacion\\Recorridos\\Recorrido_20261111_031904_ddb954237db3492c817ce9a4d5407e93",
+    "steps":  [
+                  {
+                      "screen":  "F1_VENTAS",
+                      "timestamp":  "2026-11-11T02:45:45.2701157-03:00",
+                      "targetPid":  20648,
+                      "handle":  1378186,
+                      "status":  "TECNICO_OK",
+                      "structure":  "ESTRUCTURA_REGISTRADA",
+                      "evidence":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024544_5b98a9",
+                      "native":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024544_5b98a9\\native.json",
+                      "hash":  "7B9EB08902CB72ED5C60BA75B9CE9C9F1E5ABAF96B0FD65C166D0E3457F185B9",
+                      "functionality":  "NO_PROBADA",
+                      "origin":  "HISTORICO_NO_CAPTURADO_EN_ESTE_RECORRIDO"
+                  },
+                  {
+                      "screen":  "F3_PRODUCTOS",
+                      "timestamp":  "2026-11-11T02:46:02.6188800-03:00",
+                      "targetPid":  20648,
+                      "handle":  1378186,
+                      "status":  "TECNICO_OK",
+                      "structure":  "ESTRUCTURA_REGISTRADA",
+                      "evidence":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024602_0c9c38",
+                      "native":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024602_0c9c38\\native.json",
+                      "hash":  "8291426A64ABBC8A2364F2622C740AF16EA3E644B57DD0FED36D056C800F2618",
+                      "functionality":  "NO_PROBADA",
+                      "origin":  "HISTORICO_NO_CAPTURADO_EN_ESTE_RECORRIDO"
+                  },
+                  {
+                      "screen":  "F4_INVENTARIO",
+                      "timestamp":  "2026-11-11T03:01:47.0136077-03:00",
+                      "targetPid":  20648,
+                      "handle":  1378186,
+                      "status":  "TECNICO_OK",
+                      "structure":  "ESTRUCTURA_REGISTRADA",
+                      "evidence":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_030146_973966",
+                      "native":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_030146_973966\\native.json",
+                      "hash":  "2F04E3EFB87E14C1466A7256843367B7F4461BA173A0F5FD0B41D8F1EF14A2CA",
+                      "functionality":  "NO_PROBADA",
+                      "origin":  "HISTORICO_NO_CAPTURADO_EN_ESTE_RECORRIDO"
+                  },
+                  {
+                      "screen":  "REPORTES",
+                      "timestamp":  null,
+                      "targetPid":  null,
+                      "handle":  null,
+                      "status":  "NO_EJECUTADO",
+                      "structure":  "NO_VERIFICADO",
+                      "evidence":  null,
+                      "native":  null,
+                      "functionality":  "NO_PROBADA"
+                  },
+                  {
+                      "screen":  "CORTE",
+                      "timestamp":  null,
+                      "targetPid":  null,
+                      "handle":  null,
+                      "status":  "NO_EJECUTADO",
+                      "structure":  "NO_VERIFICADO",
+                      "evidence":  null,
+                      "native":  null,
+                      "functionality":  "NO_PROBADA"
+                  },
+                  {
+                      "screen":  "F2_CREDITOS",
+                      "timestamp":  null,
+                      "targetPid":  null,
+                      "handle":  null,
+                      "status":  "NO_EJECUTADO",
+                      "structure":  "NO_VERIFICADO",
+                      "evidence":  null,
+                      "native":  null,
+                      "functionality":  "NO_PROBADA"
+                  },
+                  {
+                      "screen":  "CLIENTES",
+                      "timestamp":  null,
+                      "targetPid":  null,
+                      "handle":  null,
+                      "status":  "NO_EJECUTADO",
+                      "structure":  "NO_VERIFICADO",
+                      "evidence":  null,
+                      "native":  null,
+                      "functionality":  "NO_PROBADA"
+                  },
+                  {
+                      "screen":  "COMPRAS",
+                      "timestamp":  null,
+                      "targetPid":  null,
+                      "handle":  null,
+                      "status":  "NO_EJECUTADO",
+                      "structure":  "NO_VERIFICADO",
+                      "evidence":  null,
+                      "native":  null,
+                      "functionality":  "NO_PROBADA"
+                  },
+                  {
+                      "screen":  "FACTURAS",
+                      "timestamp":  null,
+                      "targetPid":  null,
+                      "handle":  null,
+                      "status":  "NO_EJECUTADO",
+                      "structure":  "NO_VERIFICADO",
+                      "evidence":  null,
+                      "native":  null,
+                      "functionality":  "NO_PROBADA"
+                  },
+                  {
+                      "screen":  "CONFIGURACION",
+                      "timestamp":  null,
+                      "targetPid":  null,
+                      "handle":  null,
+                      "status":  "NO_EJECUTADO",
+                      "structure":  "NO_VERIFICADO",
+                      "evidence":  null,
+                      "native":  null,
+                      "functionality":  "NO_PROBADA"
+                  }
+              ],
+    "comparisons":  [
+                        {
+                            "before":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024544_5b98a9\\native.json",
+                            "after":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024602_0c9c38\\native.json",
+                            "status":  "COMPARADO",
+                            "evidence":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_cambio_20261111_031905_7daadd.json",
+                            "count":  82,
+                            "added":  0,
+                            "removed":  0,
+                            "shown":  47,
+                            "hidden":  33,
+                            "enabled":  2,
+                            "bounds":  0,
+                            "parent":  0,
+                            "class":  0
+                        },
+                        {
+                            "before":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_024602_0c9c38\\native.json",
+                            "after":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_030146_973966\\native.json",
+                            "status":  "COMPARADO",
+                            "evidence":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_cambio_20261111_031906_cb1114.json",
+                            "count":  73,
+                            "added":  21,
+                            "removed":  0,
+                            "shown":  0,
+                            "hidden":  47,
+                            "enabled":  2,
+                            "bounds":  3,
+                            "parent":  0,
+                            "class":  0
+                        }
+                    ],
+    "allowedScreen":  [
+                          "SIN_CONTEXTO",
+                          "F1_VENTAS",
+                          "F3_PRODUCTOS",
+                          "F2_CREDITOS",
+                          "CLIENTES",
+                          "F4_INVENTARIO",
+                          "COMPRAS",
+                          "CONFIGURACION",
+                          "FACTURAS",
+                          "CORTE",
+                          "REPORTES"
+                      ]
+}

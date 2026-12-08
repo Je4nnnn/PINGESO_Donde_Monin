@@ -1,0 +1,20 @@
+﻿{
+    "date":  "2026-11-11T02:09:17.4660449-03:00",
+    "actions":  [
+                    "Escritorio real y fuente A leida completa en UTF8",
+                    "Documentos B y fuentes C revisados; inventario recursivo sin extraer ZIP",
+                    "Pruebas en copia propia: dominio=0, GUI=0",
+                    "Registro/metadatos y proceso Eleventa consultados sin iniciar/detener",
+                    "Consulta nativa y UIA al PID/ruta/ventana verificados, sin acciones",
+                    "Inspector copiado fielmente a ruta solicitada y probado rechazo seguro",
+                    "Documentos nuevos; sin cambios a POS ni AGENTS ni informes históricos",
+                    "Validacion de entregables y hashes; cero diferencias previas"
+                ],
+    "commercialWrites":  0,
+    "installations":  0,
+    "privateUploads":  0,
+    "previousEntries":  171,
+    "previousDifferences":  0,
+    "requiredDocumentsPresent":  18,
+    "newFilesOutsideVerification":  43
+}

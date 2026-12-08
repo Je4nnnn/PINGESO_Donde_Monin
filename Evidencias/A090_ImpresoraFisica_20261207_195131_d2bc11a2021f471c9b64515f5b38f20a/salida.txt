@@ -1,0 +1,34 @@
+﻿SAVED_REV=2 ENABLED=True MODE=ESC_POS_RAW PRINTER=XP-80 (copy 2)
+PRINT_SUCCESS=True
+PRINT_TARGET=XP-80 (copy 2)
+PRINT_BYTES=1213
+PRINT_MSG=Comprobante enviado (ESC/POS RAW) a XP-80 (copy 2).
+--- TICKET PREVIEW ---
+                  DONDE MONIN
+       COMPROBANTE INTERNO - LABORATORIO
+           NO VALIDO COMO BOLETA SII
+        *** PRUEBA IMPRESORA XP-80U ***
+================================================
+Local:                                  Ficticio
+Fecha Chile:                 07-12-2026 19:51:31
+Comprobante:                           #92604E76
+Operador:                       Prueba Impresora
+------------------------------------------------
+DETALLE                                  IMPORTE
+------------------------------------------------
+1x Producto ficticio prueba 80mm         $ 1.190
+2x Combo ficticio con tildes y N         $ 3.380
+================================================
+TOTAL CLP                                $ 4.570
+================================================
+MEDIOS DE PAGO:
+  Efectivo aplicado                      $ 2.000
+  Tarjeta Debito                         $ 1.570
+  Tarjeta Credito                        $ 1.000
+  Efectivo recibido                      $ 5.000
+  Vuelto                                 $ 3.000
+------------------------------------------------
+ID: 92604e76-bb3a-45ac-857f-c645a86aa415
+             Gracias por su compra!
+       SOLO LABORATORIO - SIN VALIDEZ SII
+

@@ -1,0 +1,9 @@
+{
+    "exitCode":  0,
+    "timestamp":  "2026-11-11T03:15:59.5121250-03:00",
+    "script":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Diagnostico\\CompararCapturas.ps1",
+    "arguments":  {
+                      "Before":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031558_22e1b0de1ddf4ec4b436f15bc5883d76\\ruta_ficticia\\captura_REPORTES\\native.json",
+                      "After":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031558_22e1b0de1ddf4ec4b436f15bc5883d76\\ruta_ficticia\\captura_COMPRAS\\native.json"
+                  }
+}

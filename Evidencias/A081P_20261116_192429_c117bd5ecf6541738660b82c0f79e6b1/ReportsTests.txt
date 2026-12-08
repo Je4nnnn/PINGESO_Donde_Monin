@@ -1,0 +1,66 @@
+﻿PASS reporte sin ventas
+PASS rechaza rango invertido
+PASS rechaza fechas fuera del presupuesto
+PASS mes Chile excluye fronteras UTC del mes vecino
+PASS bruto afecto neto IVA separados
+PASS exento desconocido reserva y pagadero no se confunden
+PASS conteos mixtos explicitos
+PASS limites inclusivos dia Chile
+PASS antes de medianoche pertenece a mayo
+PASS despues medianoche pertenece a julio
+PASS totales por producto desde lineas historicas
+PASS consultas no alteran bytes de base confirmada
+PASS precio descripcion clasificacion y tasa historicos inmutables por consulta
+PASS reserva configurada se declara como escenario del periodo
+PASS reintento UUID no duplica reportes ni cambia snapshot
+PASS CSV exporta todas las lineas con tasa historica
+PASS CSV no sobrescribe evidencia
+PASS CSV protege codigos largos ceros formulas comillas y saltos
+PASS calculo decimal y AwayFromZero explicitos
+PASS rechaza tasa invalida
+PASS redondea por venta y tasa no cada linea
+PASS interrupcion antes commit visible
+PASS rollback atomico venta lineas y snapshot tributario
+PASS interrupcion despues commit visible
+PASS recupera commit con mismo UUID y snapshot unico
+PASS historico sin metadata queda desconocido
+PASS historico sin metadata no desaparece del reporte
+PASS zona Windows identifica salto chileno de medianoche
+PASS dia con medianoche inexistente consultable
+PASS hora repetida DST conserva ambas ventas y offsets sin duplicarlas
+PASS totales grandes CLP sin punto flotante ni overflow
+PASS CSV rechaza destinos fuera del proyecto
+PASS error consulta SQLite BUSY no se oculta
+PASS consulta recuperable despues de SQLite BUSY
+PASS consultas concurrentes con ventas atomicas
+PASS restauracion real conserva reportes y snapshots tributarios
+PASS conflicto de migracion se informa sin regenerar base
+PASS rollback migracion sin extension parcial ni perdida de ventas
+PASS migracion v2 preserva importes historicos sin inventar clasificacion
+PASS nuevo proceso recupera reporte y snapshots IVA
+PASS reapertura en proceso propio nuevo
+PASS Reportes e IVA misma fuente confirmada lectura 0
+PASS Reportes e IVA misma fuente confirmada lectura 1
+PASS Reportes e IVA misma fuente confirmada lectura 2
+PASS Reportes e IVA misma fuente confirmada lectura 3
+PASS Reportes e IVA misma fuente confirmada lectura 4
+PASS Reportes e IVA misma fuente confirmada lectura 5
+PASS Reportes e IVA misma fuente confirmada lectura 6
+PASS Reportes e IVA misma fuente confirmada lectura 7
+PASS Reportes e IVA misma fuente confirmada lectura 8
+PASS Reportes e IVA misma fuente confirmada lectura 9
+PASS Reportes e IVA misma fuente confirmada lectura 10
+PASS Reportes e IVA misma fuente confirmada lectura 11
+PASS Reportes e IVA misma fuente confirmada lectura 12
+PASS Reportes e IVA misma fuente confirmada lectura 13
+PASS Reportes e IVA misma fuente confirmada lectura 14
+PASS Reportes e IVA misma fuente confirmada lectura 15
+PASS Reportes e IVA misma fuente confirmada lectura 16
+PASS Reportes e IVA misma fuente confirmada lectura 17
+PASS Reportes e IVA misma fuente confirmada lectura 18
+PASS Reportes e IVA misma fuente confirmada lectura 19
+PASS consultar no cambia bytes SQLite ni ventas
+METRICA_40_CONSULTAS_MS=55
+PASS integrity_check y foreign_key_check finales
+PASS TOTAL 62
+

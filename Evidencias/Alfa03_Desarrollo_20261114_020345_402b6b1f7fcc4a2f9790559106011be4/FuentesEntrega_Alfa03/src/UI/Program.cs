@@ -1,0 +1,345 @@
+using System;
+using System.Collections.Generic;
+using System.Drawing;
+using System.Globalization;
+using System.IO;
+using System.Text.RegularExpressions;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+using DondeMonin.Alfa01.Application;
+using DondeMonin.Alfa01.Domain;
+using DondeMonin.Alfa01.Infrastructure;
+using DondeMonin.Alfa01.Persistence;
+using DondeMonin.Alfa01.Recovery;
+using DondeMonin.Alfa02.Application;
+using DondeMonin.Alfa03.Catalog;
+
+namespace DondeMonin.Alfa03.UI
+{
+    public interface IUserPrompts { bool Confirm(IWin32Window owner, string message); }
+    sealed class UserPrompts : IUserPrompts
+    {
+        public bool Confirm(IWin32Window owner, string message)
+        {
+            return MessageBox.Show(owner, message, "DONDE MONIN · Laboratorio", MessageBoxButtons.YesNo,
+                MessageBoxIcon.Question, MessageBoxDefaultButton.Button2) == DialogResult.Yes;
+        }
+    }
+
+    public class MainForm : Form
+    {
+        readonly ISaleStore store;
+        readonly Checkout checkout;
+        readonly IBackupService backupService;
+        readonly IErrorLog log;
+        readonly IUserPrompts prompts;
+        readonly string profile;
+        IList<Product> catalog;
+        readonly DraftTicket draft = new DraftTicket();
+        readonly TextBox code = new TextBox();
+        readonly NumericUpDown quantity = new NumericUpDown();
+        readonly NumericUpDown lineQuantity = new NumericUpDown();
+        readonly DataGridView ticket = new DataGridView();
+        readonly ListBox history = new ListBox();
+        readonly Label status = new Label();
+        readonly Label total = new Label();
+        readonly Button add = new Button();
+        readonly Button search = new Button();
+        readonly Button apply = new Button();
+        readonly Button remove = new Button();
+        readonly Button clear = new Button();
+        readonly Button confirm = new Button();
+        readonly Button refresh = new Button();
+        readonly Button backup = new Button();
+        readonly Button productsModule = new Button();
+        public ProductCatalog CatalogAdmin { get; set; }
+        public CatalogImporter CatalogImport { get; set; }
+        bool busy;
+        bool initialized;
+        bool rendering;
+        static readonly Color Ink = Color.FromArgb(24, 51, 56);
+        static readonly Color Teal = Color.FromArgb(12, 101, 99);
+
+        public MainForm(ISaleStore store, Checkout checkout, IBackupService backupService, string profile, IErrorLog log)
+            : this(store, checkout, backupService, profile, log, new UserPrompts()) { }
+
+        public MainForm(ISaleStore store, Checkout checkout, IBackupService backupService, string profile, IErrorLog log, IUserPrompts prompts)
+        {
+            this.store = store; this.checkout = checkout; this.backupService = backupService;
+            this.profile = profile; this.log = log; this.prompts = prompts;
+            // Catálogo fijo ficticio leído una vez; búsqueda posterior solo en memoria.
+            catalog = store.Catalog();
+            Text = "DONDE MONIN · ALFA 0.3 · SOLO PRUEBAS";
+            ClientSize = new Size(1100, 650); MinimumSize = new Size(780, 580);
+            StartPosition = FormStartPosition.CenterScreen; Font = new Font("Segoe UI", 10);
+            BackColor = Color.FromArgb(244, 247, 246); ForeColor = Ink;
+            AutoScaleMode = AutoScaleMode.Font;
+            var layout = new TableLayoutPanel { Name = "SalesLayout", Dock = DockStyle.Fill, Padding = new Padding(10), ColumnCount = 1, RowCount = 8 };
+            foreach(int height in new[]{42, 26, 58}) layout.RowStyles.Add(new RowStyle(SizeType.Absolute, height));
+            layout.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
+            foreach(int height in new[]{44, 64, 100, 44}) layout.RowStyles.Add(new RowStyle(SizeType.Absolute, height));
+            Controls.Add(layout);
+
+            var header = new TableLayoutPanel { Dock = DockStyle.Fill, BackColor = Ink, ColumnCount = 4, Margin = Padding.Empty };
+            header.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100)); header.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 120)); header.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 145)); header.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 185));
+            header.Controls.Add(new Label { Text = "DONDE MONIN  /  ALFA 0.3", Dock = DockStyle.Fill, ForeColor = Color.White, TextAlign = ContentAlignment.MiddleLeft, Padding = new Padding(10,0,0,0), Font = new Font(Font, FontStyle.Bold) });
+            var sales = new Button { Name = "SalesModule", Text = "VENTAS (F1)", Dock = DockStyle.Fill, BackColor = Teal, ForeColor = Color.White, FlatStyle = FlatStyle.Flat };
+            sales.Click += delegate { FocusCode(); }; header.Controls.Add(sales);
+            Configure(productsModule,"ProductsModule","PRODUCTOS (F6)",delegate {OpenProducts();});header.Controls.Add(productsModule);
+            header.Controls.Add(new Label { Text = "LOCAL · SIN CONEXIÓN", ForeColor = Color.White, Dock = DockStyle.Fill, TextAlign = ContentAlignment.MiddleCenter });
+            layout.Controls.Add(header);
+            layout.Controls.Add(new Label { Text = "LABORATORIO · Cobro SIMULADO · Catálogo histórico no indica disponibilidad ni stock actual", Dock = DockStyle.Fill, ForeColor = Color.FromArgb(140, 63, 13), TextAlign = ContentAlignment.MiddleLeft });
+
+            var entry = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 4, RowCount = 2, Margin = Padding.Empty };
+            entry.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100)); entry.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 90));
+            entry.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 140)); entry.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 160));
+            entry.RowStyles.Add(new RowStyle(SizeType.Absolute, 23)); entry.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
+            entry.Controls.Add(new Label { Text = "Código de producto (Enter)", Dock = DockStyle.Fill }, 0, 0);
+            entry.Controls.Add(new Label { Text = "Cantidad", Dock = DockStyle.Fill }, 1, 0);
+            code.Name = "ProductCode"; code.AccessibleName = "Codigo de producto"; code.MaxLength = 40; code.Dock = DockStyle.Fill; code.CharacterCasing = CharacterCasing.Upper;
+            quantity.Name = "AddQuantity"; quantity.AccessibleName = "Cantidad a agregar"; quantity.Minimum = 1; quantity.Maximum = 999; quantity.Value = 1; quantity.Dock = DockStyle.Fill;
+            Configure(add, "AddProduct", "Agregar (F2)", delegate { AddCode(); });
+            Configure(search, "SearchProduct", "Buscar (F3)", delegate { Search(); });
+            entry.Controls.Add(code, 0, 1); entry.Controls.Add(quantity, 1, 1); entry.Controls.Add(add, 2, 1); entry.Controls.Add(search, 3, 1); layout.Controls.Add(entry);
+
+            ticket.Name = "Ticket"; ticket.AccessibleName = "Ticket de venta ficticia";
+            ticket.Dock = DockStyle.Fill; ticket.ReadOnly = true; ticket.AllowUserToAddRows = ticket.AllowUserToDeleteRows = ticket.AllowUserToResizeRows = false;
+            ticket.MultiSelect = false; ticket.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            ticket.RowHeadersVisible = false; ticket.BackgroundColor = Color.White; ticket.BorderStyle = BorderStyle.None;
+            ticket.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill; ticket.EnableHeadersVisualStyles = false;
+            ticket.ColumnHeadersDefaultCellStyle.BackColor = Ink; ticket.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
+            ticket.ColumnHeadersHeight = 32; ticket.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
+            ticket.RowTemplate.Height = 30; ticket.AlternatingRowsDefaultCellStyle.BackColor = Color.FromArgb(239, 246, 244);
+            ticket.DefaultCellStyle.SelectionBackColor = Color.FromArgb(215, 235, 230); ticket.DefaultCellStyle.SelectionForeColor = Ink;
+            Column("Position", "#", 30, 30); Column("Code", "Código", 100, 85); Column("Description", "Descripción", 270, 160);
+            Column("Price", "Precio $", 100, 90); Column("Quantity", "Cantidad", 80, 70); Column("Amount", "Importe $", 120, 110);
+            foreach(string name in new[]{"Price", "Quantity", "Amount"}) ticket.Columns[name].DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleRight;
+            ticket.Columns["Price"].DefaultCellStyle.Format = ticket.Columns["Amount"].DefaultCellStyle.Format = "N0";
+            ticket.SelectionChanged += delegate { if(!rendering) { SyncQuantity(); UpdateControls(); } }; layout.Controls.Add(ticket);
+
+            var edit = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 5, Margin = Padding.Empty };
+            edit.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 145)); edit.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 80));
+            edit.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 145)); edit.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50)); edit.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50));
+            edit.Controls.Add(new Label { Text = "Cantidad línea (F4)", Dock = DockStyle.Fill, TextAlign = ContentAlignment.MiddleLeft });
+            lineQuantity.Name = "LineQuantity"; lineQuantity.AccessibleName = "Cantidad de linea seleccionada"; lineQuantity.Minimum = 1; lineQuantity.Maximum = 999; lineQuantity.Value = 1; lineQuantity.Dock = DockStyle.Fill;
+            edit.Controls.Add(lineQuantity);
+            Configure(apply, "ApplyQuantity", "Aplicar (Enter)", delegate { ChangeQuantity(); });
+            Configure(remove, "RemoveProduct", "Quitar (Supr)", delegate { RemoveLine(); });
+            Configure(clear, "ClearTicket", "Vaciar carrito", delegate { ClearTicket(); });
+            edit.Controls.Add(apply); edit.Controls.Add(remove); edit.Controls.Add(clear); layout.Controls.Add(edit);
+
+            var summary = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 2, BackColor = Color.White, Margin = new Padding(0, 3, 0, 3) };
+            summary.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100)); summary.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 240));
+            total.Name = "TicketTotal"; total.AccessibleName = "Total ficticio CLP"; total.Dock = DockStyle.Fill; total.Font = new Font("Segoe UI", 20, FontStyle.Bold); total.TextAlign = ContentAlignment.MiddleLeft;
+            Configure(confirm, "Checkout", "Cobrar prueba (F12)", delegate { ConfirmSale(); });
+            confirm.BackColor = Teal; confirm.ForeColor = Color.White; confirm.Font = new Font(Font, FontStyle.Bold);
+            summary.Controls.Add(total); summary.Controls.Add(confirm); layout.Controls.Add(summary);
+
+            var saved = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 2, RowCount = 2, Margin = Padding.Empty };
+            saved.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100)); saved.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 155));
+            saved.RowStyles.Add(new RowStyle(SizeType.Absolute, 23)); saved.RowStyles.Add(new RowStyle(SizeType.Percent, 100));
+            saved.Controls.Add(new Label { Text = "Últimas 20 ventas guardadas · Revise UUID antes de repetir una operación", Dock = DockStyle.Fill }, 0, 0);
+            history.Name = "StoredSales"; history.AccessibleName = "Ventas ficticias recuperadas"; history.Dock = DockStyle.Fill; history.HorizontalScrollbar = true;
+            saved.Controls.Add(history, 0, 1);
+            var utilities = new TableLayoutPanel { Dock = DockStyle.Fill, RowCount = 2, ColumnCount = 1, Margin = Padding.Empty };
+            utilities.RowStyles.Add(new RowStyle(SizeType.Percent, 50)); utilities.RowStyles.Add(new RowStyle(SizeType.Percent, 50));
+            Configure(refresh, "RefreshHistory", "Recuperadas", async delegate { await RefreshHistory(); });
+            Configure(backup, "Backup", "Respaldar", delegate { Backup(); });
+            utilities.Controls.Add(refresh); utilities.Controls.Add(backup); saved.Controls.Add(utilities, 1, 1); layout.Controls.Add(saved);
+            status.Name = "Status"; status.AccessibleName = "Estado de almacenamiento"; status.Dock = DockStyle.Fill;
+            status.TextAlign = ContentAlignment.MiddleLeft; layout.Controls.Add(status);
+            if(checkout.Pending != null) { draft.Load(checkout.Pending.Lines); status.Text = "Pendiente: " + checkout.Pending.Id + ". F12 reintenta la misma solicitud; no cree otra."; }
+            else status.Text = "Listo · F1 código · F3 buscar · F4 cantidad · F12 cobro simulado. El borrador no persiste antes del primer intento.";
+            FormClosing += OnClosing;
+            Shown += async delegate { initialized = true; await RefreshHistory(); FocusCode(); };
+            Render(-1);
+        }
+
+        void Configure(Button button, string name, string text, EventHandler click)
+        {
+            button.Name = name; button.AccessibleName = text; button.Text = text; button.Dock = DockStyle.Fill;
+            button.FlatStyle = FlatStyle.Flat; button.BackColor = Color.White; button.Click += click;
+        }
+        void Column(string name, string text, int weight, int minimum)
+        {
+            ticket.Columns.Add(new DataGridViewTextBoxColumn { Name = name, HeaderText = text, FillWeight = weight, MinimumWidth = minimum, SortMode = DataGridViewColumnSortMode.NotSortable });
+        }
+        int SelectedIndex { get { return ticket.CurrentRow == null ? -1 : ticket.CurrentRow.Index; } }
+        bool Editable { get { return initialized && !busy && checkout.Pending == null; } }
+        void FocusCode() { if(code.Enabled) { code.Focus(); code.SelectAll(); } }
+        void SyncQuantity() { if(SelectedIndex >= 0 && SelectedIndex < draft.Lines.Count) lineQuantity.Value = draft.Lines[SelectedIndex].Quantity; }
+        void UpdateControls()
+        {
+            code.Enabled = quantity.Enabled = add.Enabled = search.Enabled = Editable;
+            bool selected = Editable && SelectedIndex >= 0 && SelectedIndex < draft.Lines.Count;
+            lineQuantity.Enabled = apply.Enabled = remove.Enabled = selected;
+            clear.Enabled = Editable && draft.Lines.Count > 0;
+            confirm.Enabled = initialized && !busy && draft.Lines.Count > 0;
+            refresh.Enabled = backup.Enabled = initialized && !busy;
+            productsModule.Enabled = initialized && !busy && CatalogAdmin!=null;
+        }
+        void Render(int selected)
+        {
+            rendering = true;
+            try
+            {
+                ticket.Rows.Clear(); int position = 0;
+                foreach(SaleLine line in draft.Lines) ticket.Rows.Add(++position, line.Product.Code, line.Product.Name, line.Product.Price, line.Quantity, line.Total);
+                if(ticket.Rows.Count > 0) ticket.CurrentCell = ticket.Rows[Math.Max(0, Math.Min(selected, ticket.Rows.Count - 1))].Cells[1];
+                total.Text = "TOTAL $ " + draft.Total.ToString("N0") + " CLP";
+            }
+            finally { rendering = false; }
+            SyncQuantity(); UpdateControls();
+        }
+        void AddCode()
+        {
+            if(!Editable) return;
+            try {catalog=store.Catalog();}
+            catch(Exception e){Record("catalogo",e);status.Text="No se pudo consultar catálogo vigente. Ticket conservado.";return;}
+            Product found = null; string input = code.Text.Trim();
+            foreach(Product p in catalog) if(String.Equals(p.Code, input, StringComparison.OrdinalIgnoreCase)) { found = p; break; }
+            if(found == null) { status.Text = "Código no encontrado. F3 busca en el catálogo ficticio; el ticket no cambió."; FocusCode(); return; }
+            AddProduct(found);
+        }
+        void AddProduct(Product product)
+        {
+            if(!Editable) return;
+            try { draft.Add(product, (int)quantity.Value); Render(draft.Lines.Count - 1); code.Clear(); quantity.Value = 1; status.Text = "Producto agregado. Seleccione una línea y F4 para cambiar cantidad."; FocusCode(); }
+            catch(Exception e) { Record("borrador", e); status.Text = "Producto o total fuera de los límites de laboratorio. Se conservó el ticket anterior."; }
+        }
+        void Search()
+        {
+            if(!Editable) return;
+            try {catalog=store.Catalog();}
+            catch(Exception e){Record("catalogo",e);status.Text="No se pudo consultar catálogo vigente.";return;}
+            using(var dialog = new ProductSearchForm(catalog)) if(dialog.ShowDialog(this) == DialogResult.OK) AddProduct(dialog.SelectedProduct);
+            FocusCode();
+        }
+        void OpenProducts()
+        {
+            if(busy||!initialized||CatalogAdmin==null)return;
+            try {using(var dialog=new ProductsForm(CatalogAdmin,CatalogImport,log,prompts))dialog.ShowDialog(this);}
+            catch(Exception e){Record("productos",e);status.Text="Productos no disponible; conserve perfil y logs.";}
+            FocusCode();
+        }
+        void ChangeQuantity()
+        {
+            if(!Editable || SelectedIndex < 0) return;
+            int index = SelectedIndex;
+            try { draft.ChangeQuantity(index, (int)lineQuantity.Value); Render(index); status.Text = "Cantidad actualizada. Total validado con las reglas existentes."; ticket.Focus(); }
+            catch(Exception e) { Record("cantidad", e); SyncQuantity(); status.Text = "Cantidad o total fuera de límites. La línea anterior se conservó."; }
+        }
+        void RemoveLine()
+        {
+            if(!Editable || SelectedIndex < 0) return;
+            int index = SelectedIndex; draft.Remove(index); Render(index); status.Text = "Línea quitada del borrador."; FocusCode();
+        }
+        void ClearTicket()
+        {
+            if(!Editable || draft.Lines.Count == 0) return;
+            if(!prompts.Confirm(this, "¿Vaciar el carrito ficticio? Se quitarán las líneas sin registrar una venta.")) return;
+            draft.Clear(); Render(-1); status.Text = "Carrito vacío. No se registró una venta."; FocusCode();
+        }
+        protected override bool ProcessCmdKey(ref Message msg, Keys keyData)
+        {
+            if(keyData == Keys.F1 || keyData == (Keys.Control | Keys.L)) { FocusCode(); return true; }
+            if(keyData == Keys.F2) { AddCode(); return true; }
+            if(keyData == Keys.F3) { Search(); return true; }
+            if(keyData == Keys.F6) { OpenProducts(); return true; }
+            if(keyData == Keys.F4) { if(lineQuantity.Enabled) { lineQuantity.Focus(); lineQuantity.Select(0, lineQuantity.Text.Length); } return true; }
+            if(keyData == Keys.F12) { ConfirmSale(); return true; }
+            if(keyData == Keys.Enter && (code.ContainsFocus || quantity.ContainsFocus)) { AddCode(); return true; }
+            if(keyData == Keys.Enter && lineQuantity.ContainsFocus) { ChangeQuantity(); return true; }
+            if(keyData == Keys.Delete && ticket.ContainsFocus) { RemoveLine(); return true; }
+            return base.ProcessCmdKey(ref msg, keyData);
+        }
+        void OnClosing(object sender, FormClosingEventArgs e)
+        {
+            if(busy) { e.Cancel = true; status.Text = "Espere el resultado de almacenamiento antes de cerrar."; return; }
+            if(checkout.Pending == null && draft.Lines.Count > 0 && !prompts.Confirm(this, "Hay un borrador sin guardar. ¿Cerrar y descartarlo? No se registrará una venta.")) e.Cancel = true;
+        }
+        void FillHistory(IList<SaleRequest> sales)
+        {
+            history.Items.Clear();
+            foreach(SaleRequest sale in sales) history.Items.Add(sale.CreatedUtc.ToLocalTime().ToString("yyyy-MM-dd HH:mm:ss") + " | " + sale.Id + " | $" + sale.Total.ToString("N0") + " | " + sale.Lines.Count + " líneas");
+        }
+        async Task RefreshHistory()
+        {
+            if(busy) return;
+            busy = true; UpdateControls();
+            try { FillHistory(await Task.Factory.StartNew(delegate { return store.Recent(20); })); }
+            catch(Exception e) { Record("historial", e); status.Text = "No se pudo actualizar el historial. Conserve el perfil y revise logs. No repita ventas como nuevas."; }
+            finally { busy = false; UpdateControls(); }
+        }
+        async void ConfirmSale()
+        {
+            if(!initialized || busy || draft.Lines.Count == 0) return;
+            busy = true; UpdateControls(); status.Text = "Guardando venta ficticia... espere; no repita la operación.";
+            try
+            {
+                var snapshot = new List<SaleLine>(draft.Lines);
+                SaleReceipt receipt = await Task.Factory.StartNew(delegate { return checkout.Confirm(snapshot); });
+                draft.Clear(); Render(-1);
+                status.Text = (receipt.WasAlreadyStored ? "Venta recuperada sin duplicar: " : "Venta ficticia guardada: ") + receipt.Sale.Id + " | $" + receipt.Sale.Total.ToString("N0");
+                try { FillHistory(await Task.Factory.StartNew(delegate { return store.Recent(20); })); }
+                catch(Exception e) { Record("historial", e); status.Text += " · Historial no actualizado; la venta sí quedó guardada."; }
+            }
+            catch(Exception e)
+            {
+                Record("confirmar_ui", e);
+                if(checkout.Pending != null) draft.Load(checkout.Pending.Lines);
+                Render(0);
+                status.Text = "Sin confirmación: puede haberse guardado. F12 reintenta la MISMA solicitud; no cree otra. Conserve perfil y logs.";
+            }
+            finally { busy = false; UpdateControls(); FocusCode(); }
+        }
+        async void Backup()
+        {
+            if(busy) return; busy = true; UpdateControls(); status.Text = "Preparando respaldo ficticio...";
+            try
+            {
+                string saved = await Task.Factory.StartNew(delegate { return backupService.Create(Path.Combine(profile, "Respaldos")); });
+                status.Text = "Respaldo verificado: " + Path.GetFileName(saved) + ". Solo ventas confirmadas; copia local en el mismo disco.";
+            }
+            catch(Exception e) { Record("respaldo", e); status.Text = "Respaldo no confirmado. Conserve perfil y logs; la base activa no fue reemplazada."; }
+            finally { busy = false; UpdateControls(); }
+        }
+        void Record(string stage, Exception error) { try { log.Record(stage, error); } catch { } }
+    }
+
+    static class Program
+    {
+        [STAThread] static int Main(string[] args)
+        {
+            CultureInfo.DefaultThreadCurrentCulture = CultureInfo.GetCultureInfo("es-CL");
+            CultureInfo.DefaultThreadCurrentUICulture = CultureInfo.GetCultureInfo("es-CL");
+            ErrorLog log = null;
+            try
+            {
+                if(args.Length > 1) throw new ArgumentException("Solo nombre de perfil alfa03");
+                string name = args.Length == 0 ? "Ficticio" : args[0];
+                if(!Regex.IsMatch(name, "\\A[A-Za-z0-9_-]{1,40}\\z")) throw new ArgumentException("Perfil alfa03 invalido");
+                string profile = ProjectPaths.Inside(Path.Combine(ProjectPaths.FindRoot(), "Alfa03", "Perfiles", name));
+                log = new ErrorLog(Path.Combine(profile, "Logs"));
+                using(var lease = new ProfileLease(profile))
+                {
+                    var raw = ProfileData.Open(profile,name=="Ficticio");
+                    var store = new CatalogSalesStore(raw);
+                    var checkout = new Checkout(store, new IntentJournal(profile), log);
+                    System.Windows.Forms.Application.EnableVisualStyles();
+                    System.Windows.Forms.Application.SetCompatibleTextRenderingDefault(false);
+                    var form=new MainForm(store, checkout, new SqliteBackup(Path.Combine(profile, "alfa01.sqlite")), profile, log) {CatalogAdmin=new ProductCatalog(Path.Combine(profile,"alfa01.sqlite")),CatalogImport=new CatalogImporter(Path.Combine(profile,"alfa01.sqlite"))};
+                    form.Text+=" · Perfil "+name;
+                    System.Windows.Forms.Application.Run(form);
+                }
+                return 0;
+            }
+            catch(Exception e)
+            {
+                if(log != null) log.Record("inicio", e);
+                MessageBox.Show("ALFA 0.3 no disponible (" + e.GetType().Name + "). Conserve perfil y logs. No se crea una base alternativa ni se accede a ALFA 0.1.", "DONDE MONIN · Laboratorio");
+                return 1;
+            }
+        }
+    }
+}

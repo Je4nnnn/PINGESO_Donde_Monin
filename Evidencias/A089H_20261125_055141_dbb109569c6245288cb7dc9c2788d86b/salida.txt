@@ -1,0 +1,17 @@
+﻿PASS Sincronizacion inicial de 2 locales sin pendientes
+PASS Estado inicial consolidado antes de respaldo
+PASS Primeros 5 fallos de autenticacion devuelven 401
+PASS 6to intento bloqueado con HTTP 429 Too Many Requests y Retry-After
+PASS Bloqueo 429 queda registrado en tabla errors
+PASS Rate limit ADMIN no bloquea sincronizacion de dispositivos
+PASS Autenticacion valida recupera acceso tras expirar bloqueo
+PASS CLI backup-central crea respaldo consistente via SQLite Backup API
+PASS Respaldo y manifiesto SHA-256 generados con conteos exactos
+PASS CLI verify-backup valida integridad SHA-256, esquema y conteos
+PASS Verificacion rechaza respaldo alterado por discrepancia SHA-256
+PASS CLI restore-central restaura respaldo verificado en carpeta nueva
+PASS Restauracion rechaza sobrescribir una central existente
+PASS Central restaurada conserva exactamente locales, ventas, IVA y eventos
+PASS Cliente bloquea destino remoto no loopback incluso en HTTPS
+PASS TOTAL 15
+

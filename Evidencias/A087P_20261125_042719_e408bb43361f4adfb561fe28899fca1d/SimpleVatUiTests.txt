@@ -1,0 +1,21 @@
+﻿UI SimpleVatView SimpleVatSummary visible=True bounds={X=0,Y=0,Width=1156,Height=300}
+UI TabPage  visible=True bounds={X=4,Y=24,Width=1156,Height=300}
+UI TabControl  visible=True bounds={X=9,Y=79,Width=1164,Height=328} selected=0
+UI TableLayoutPanel  visible=True bounds={X=0,Y=0,Width=1182,Height=458}
+UI ReportsForm VatView visible=True bounds={X=0,Y=0,Width=1182,Height=458}
+UI Panel  visible=True bounds={X=9,Y=108,Width=1182,Height=458}
+UI TableLayoutPanel ClassicShell visible=True bounds={X=0,Y=0,Width=1200,Height=574}
+UI MainForm  visible=True bounds={X=352,Y=213,Width=1216,Height=613}
+PASS Primera pantalla IVA es resumen sencillo visible
+PASS 15000 sin clasificar no muestra IVA cero como definitivo
+PASS Hipotesis y advertencia legibles
+PASS Selectores visibles a 1366
+PASS Selectores visibles a 1024
+PASS Selectores visibles a 800
+PASS Volver a IVA consulta venta recien confirmada
+PASS Mes anterior vacio distinguible
+PASS Mes actual vuelve al periodo correcto
+PASS Reabrir vista consulta SQLite persistido
+PASS Sin accesos cruzados, NullReference u objetos desechados
+PASS TOTAL 11
+

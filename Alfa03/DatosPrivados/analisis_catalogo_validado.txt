@@ -1,0 +1,125 @@
+﻿INFORME LOCAL PRIVADO - NO DISTRIBUIR
+SHA256=222763B97F4EA6711324589BE7290A7F0AE602E511E517DD28EF4FAC849E1D3D
+HOJAS=1
+FILAS_VALIDAS=82
+ERRORES=0
+ADVERTENCIAS=101
+EXISTENCIA_CERO=19
+EXISTENCIA_NEGATIVA=0
+EXISTENCIA_DESCONOCIDA=6
+MAYOREO_CERO=82
+CODIGOS_LARGOS_NO_GTIN_VALIDO=1
+DEPARTAMENTO=Bebidas; CANTIDAD=48
+DEPARTAMENTO=Cabritas; CANTIDAD=2
+DEPARTAMENTO=empanadas; CANTIDAD=1
+DEPARTAMENTO=Helados; CANTIDAD=1
+DEPARTAMENTO=Insumos; CANTIDAD=24
+DEPARTAMENTO=Jugos Naturales; CANTIDAD=5
+DEPARTAMENTO=Mote con Huesillos; CANTIDAD=1
+TIPO=UNIDAD; CANTIDAD=82
+LONGITUD=2; CANTIDAD=10
+LONGITUD=3; CANTIDAD=24
+LONGITUD=11; CANTIDAD=1
+LONGITUD=12; CANTIDAD=6
+LONGITUD=13; CANTIDAD=41
+ADVERTENCIA=Hoja 1, fila 2: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 3: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 4: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 5: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 6: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 7: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 8: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 9: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 10: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 11: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 12: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 13: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 14: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 15: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 16: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 17: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 18: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 19: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 20: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 21: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 22: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 23: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 24: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 25: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 26: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 27: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 28: valor historico desconocido en columna 7
+ADVERTENCIA=Hoja 1, fila 28: valor historico desconocido en columna 8
+ADVERTENCIA=Hoja 1, fila 28: valor historico desconocido en columna 9
+ADVERTENCIA=Hoja 1, fila 28: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 29: valor historico desconocido en columna 7
+ADVERTENCIA=Hoja 1, fila 29: valor historico desconocido en columna 8
+ADVERTENCIA=Hoja 1, fila 29: valor historico desconocido en columna 9
+ADVERTENCIA=Hoja 1, fila 29: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 30: valor historico desconocido en columna 7
+ADVERTENCIA=Hoja 1, fila 30: valor historico desconocido en columna 8
+ADVERTENCIA=Hoja 1, fila 30: valor historico desconocido en columna 9
+ADVERTENCIA=Hoja 1, fila 30: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 31: valor historico desconocido en columna 7
+ADVERTENCIA=Hoja 1, fila 31: valor historico desconocido en columna 8
+ADVERTENCIA=Hoja 1, fila 31: valor historico desconocido en columna 9
+ADVERTENCIA=Hoja 1, fila 31: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 32: valor historico desconocido en columna 7
+ADVERTENCIA=Hoja 1, fila 32: valor historico desconocido en columna 8
+ADVERTENCIA=Hoja 1, fila 32: valor historico desconocido en columna 9
+ADVERTENCIA=Hoja 1, fila 32: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 33: valor historico desconocido en columna 7
+ADVERTENCIA=Hoja 1, fila 33: valor historico desconocido en columna 8
+ADVERTENCIA=Hoja 1, fila 33: valor historico desconocido en columna 9
+ADVERTENCIA=Hoja 1, fila 33: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 34: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 35: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 36: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 37: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 38: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 38: codigo numerico largo sin checksum GTIN valido; conservar como identificador, no corregir
+ADVERTENCIA=Hoja 1, fila 39: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 40: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 41: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 42: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 43: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 44: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 45: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 46: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 47: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 48: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 49: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 50: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 51: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 52: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 53: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 54: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 55: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 56: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 57: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 58: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 59: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 60: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 61: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 62: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 63: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 64: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 65: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 66: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 67: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 68: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 69: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 70: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 71: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 72: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 73: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 74: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 75: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 76: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 77: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 78: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 79: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 80: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 81: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 82: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA=Hoja 1, fila 83: mayoreo cero conservado como dato, no precio de venta

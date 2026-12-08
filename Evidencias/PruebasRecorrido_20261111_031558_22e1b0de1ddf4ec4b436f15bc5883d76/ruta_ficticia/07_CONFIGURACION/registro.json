@@ -1,0 +1,16 @@
+{
+    "screen":  "CONFIGURACION",
+    "timestamp":  "2026-11-11T03:15:59.1072810-03:00",
+    "targetPid":  123,
+    "handle":  456,
+    "status":  "ERROR",
+    "reason":  "FALLO_TECNICO",
+    "confirmed":  true,
+    "evidence":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031558_22e1b0de1ddf4ec4b436f15bc5883d76\\ruta_ficticia\\captura_CONFIGURACION",
+    "native":  null,
+    "hash":  null,
+    "exitCode":  1,
+    "structure":  "NO_VERIFICADO",
+    "functionality":  "NO_PROBADA",
+    "logFolder":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031558_22e1b0de1ddf4ec4b436f15bc5883d76\\ruta_ficticia\\07_CONFIGURACION"
+}

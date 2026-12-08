@@ -1,0 +1,58 @@
+﻿PASS migracion admin defaults locales sin cuenta ni clave predeterminada
+PASS configurar requiere primer administrador
+PASS clave corta rechazada
+METRICA_BOOTSTRAP_PBKDF2_MS=1216
+PASS bootstrap explicito y sesion admin
+PASS PBKDF2 SHA256 salt aleatoria y parametros guardados sin clave plana
+PASS bootstrap no reemplaza administrador existente
+PASS usuario invalido tambien cierra sesion anterior
+PASS no conserva privilegio tras intento de login invalido
+PASS misma clave usa sales diferentes
+PASS revision obsoleta no pisa configuracion
+PASS moneda incompatible rechazada
+PASS zona no soportada no cambia reglas historicas
+PASS plantillas de inventario persistentes sin modificar existencias
+PASS sin sesion no confirma venta por API directa
+PASS sin sesion no modifica catalogo por API
+PASS credenciales incorrectas no crean sesion
+PASS fallo de login deja sesion cerrada
+PASS login operador con rol desde base
+PASS operador confirma venta de laboratorio
+PASS operador no cambia configuracion
+PASS operador no crea administrador
+PASS operador no modifica inventario por API directa
+PASS operador no crea backup con credenciales
+PASS operador accede a caja segun permiso basico de laboratorio
+PASS preferencia de turno se exige en servicio aunque UI se omita
+PASS venta autorizada con turno y pago conserva cambio
+PASS regla nueva no invalida reintento historico ya confirmado
+PASS no degradar ultimo administrador activo
+PASS rollback preserva ultimo administrador
+PASS operador desactivado no inicia sesion
+PASS intento fallido registrado 0
+PASS intento fallido registrado 1
+PASS intento fallido registrado 2
+PASS intento fallido registrado 3
+PASS intento fallido registrado 4
+PASS enfriamiento tras cinco fallos evita reintento inmediato
+PASS API de destino seleccionado crea backup y manifiesto verificados
+PASS destino de red no autorizado rechazado
+PASS preferencia no dirige dialogo automaticamente a red
+PASS fallo de destino registra respaldo fallido sin sobrescribir
+PASS resultado fallido de respaldo auditado
+PASS restauracion aislada preserva ventas pagos y usuarios
+PASS restauracion no reemplaza perfil existente
+PASS perfil restaurado requiere identificarse de nuevo
+PASS backup alterado no se restaura como integro
+PASS diagnostico no afirma internet ni macOS nativo
+PASS auditoria administrativa inmutable
+PASS fecha y resultado de backup y restore registrados
+PASS base no contiene claves ficticias en texto plano
+PASS auditoria conserva actor autorizado aunque cierre sesion durante commit
+PASS migracion admin fallida no regenera base
+PASS rollback DDL administrativo conserva operaciones
+PASS migracion nueva conserva modo sin cuenta hasta alta explicita
+PASS proceso nuevo conserva preferencias y restricciones
+PASS integridad SQLite despues de permisos configuracion backup y restauracion
+PASS TOTAL 55
+

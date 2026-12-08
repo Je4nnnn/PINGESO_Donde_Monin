@@ -1,0 +1,30 @@
+﻿{
+    "files":  1,
+    "changed":  24,
+    "differences":  [
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Version.cs",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Application\\Checkout.cs",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Domain\\Sale.cs",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Infrastructure\\Profile.cs",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Persistence\\ProfileData.cs",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Persistence\\SaleStore.cs",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Persistence\\Sqlite.cs",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\Recovery\\SqliteBackup.cs",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\src\\UI\\Program.cs",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\tests\\Probe.cs",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\tests\\ReliabilityTests.cs",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Scripts\\Compilar.ps1",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Scripts\\Ejecutar.ps1",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Scripts\\MedirHardware.ps1",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Scripts\\Probar.ps1",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Scripts\\Restaurar.ps1",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Scripts\\VerificarEntorno.ps1",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Perfiles\\Laboratorio\\alfa01.sqlite",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Perfiles\\Laboratorio\\confirmada-4c73865534194944ad261cbbdcc91a3b-40b47283bc724d5da12e3af03ce95a45.json",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Perfiles\\Laboratorio\\confirmada-5e23d5bd7d2e447a86039a7bda67f0d3-aa792ec5fbb640c48ecf8f86505bf4f8.json",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Perfiles\\Laboratorio\\instancia.lock",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Perfiles\\Laboratorio\\perfil-inicializado.txt",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Perfiles\\Laboratorio\\Respaldos\\backup-20261113205959-19b8df64cb9b4478946e5f0cf5afdd5e.sqlite",
+                        "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Alfa01\\Perfiles\\Laboratorio\\Respaldos\\backup-20261113205959-19b8df64cb9b4478946e5f0cf5afdd5e.sqlite.manifest.txt"
+                    ]
+}

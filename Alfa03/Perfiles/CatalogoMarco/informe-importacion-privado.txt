@@ -1,0 +1,185 @@
+﻿INFORME PRIVADO LOCAL - NO DISTRIBUIR
+Politica: INSERTAR NUEVOS, NO SOBRESCRIBIR EXISTENTES
+IMPORTADO	101	Vaso Chico 300ml	Insumos
+IMPORTADO	102	Vaso Mediano	Insumos
+IMPORTADO	103	Vaso Grande 1000ml	Insumos
+IMPORTADO	104	Cuchara Plastica	Insumos
+IMPORTADO	105	Bombilla	Insumos
+IMPORTADO	106	Guantes Nitrilo/Latex	Insumos
+IMPORTADO	107	Tapa Para Vaso Mediano	Insumos
+IMPORTADO	108	Porta Vasos	Insumos
+IMPORTADO	109	Servilletas	Insumos
+IMPORTADO	110	Toalla Nova	Insumos
+IMPORTADO	111	Bidon De 3L	Insumos
+IMPORTADO	112	Bidon 5L	Insumos
+IMPORTADO	113	Bidon 10L	Insumos
+IMPORTADO	114	Balde Cabritas Chico 46oz	Insumos
+IMPORTADO	115	Balde Cabritas Mediano 85oz	Insumos
+IMPORTADO	116	Balde Cabritas Grande 170oz	Insumos
+IMPORTADO	117	Azucar	Insumos
+IMPORTADO	118	Aceite	Insumos
+IMPORTADO	119	Cono Artesanal	Insumos
+IMPORTADO	120	Cono Artesanal Super	Insumos
+IMPORTADO	121	Cono Artesanal Maxi Super	Insumos
+IMPORTADO	122	Bola Helados 100 Gramos	Insumos
+IMPORTADO	123	Cuchara Helado Colores	Insumos
+IMPORTADO	124	Vaso Helado 10oz	Insumos
+IMPORTADO	14	Helado Doble	Helados
+IMPORTADO	16	Bolsa Cabrita	Cabritas
+IMPORTADO	17	Cabritas - Bolsa	Cabritas
+IMPORTADO	30	Jugos Naturales	Jugos Naturales
+IMPORTADO	31	Batidos	Jugos Naturales
+IMPORTADO	32	Cafe Helado	Jugos Naturales
+IMPORTADO	33	Milkshake	Jugos Naturales
+IMPORTADO	34	Frutilla Con Crema	Jugos Naturales
+IMPORTADO	35	Charqui	Mote con Huesillos
+IMPORTADO	50	Empanadas	empanadas
+IMPORTADO	6971549920088	Aloe Sabor Coco 500ml	Bebidas
+IMPORTADO	6971549920163	Aloe Sabor Arandano	Bebidas
+IMPORTADO	70847009511	Monster Energy 473ml	Bebidas
+IMPORTADO	764451150959	Ripper Granada Guinda 550cc	Bebidas
+IMPORTADO	7801610000571	Coca Cola 591ml	Bebidas
+IMPORTADO	7801610000601	COCA COLA ZERO 591ML	Bebidas
+IMPORTADO	7801610001196	Coca Cola Lata 350ml	Bebidas
+IMPORTADO	7801610001622	Coca Cola 1.5 Lt	Bebidas
+IMPORTADO	7801610002193	FANTA LATA 350ml	Bebidas
+IMPORTADO	7801610002926	FANTA 591ML	Bebidas
+IMPORTADO	7801610003046	Fanta 1.5l Desechable	Bebidas
+IMPORTADO	7801610005194	Sprite Lata 350ml	Bebidas
+IMPORTADO	7801610005262	Sprite 1.5 L Desechable	Bebidas
+IMPORTADO	7801610350355	Coca Cola Sin Azucar 350ml	Bebidas
+IMPORTADO	7801610591994	Sprite 591ml	Bebidas
+IMPORTADO	7801620001841	Jugo Watts Tuttifrutilla 1.5 Lt	Bebidas
+IMPORTADO	7801620006846	Pepsi Zero Azucar 350ml	Bebidas
+IMPORTADO	7801620009342	Pepsi Zero Azucar 600ml	Bebidas
+IMPORTADO	7801620009373	PEPSI 600ML	Bebidas
+IMPORTADO	7801620009380	Pap 600ml	Bebidas
+IMPORTADO	7801620009403	Limon Soda 600ml	Bebidas
+IMPORTADO	7801620009441	KEM 600ML	Bebidas
+IMPORTADO	7801620009489	Orange 600ml	Bebidas
+IMPORTADO	7801620009502	Bilz 600ml	Bebidas
+IMPORTADO	7801620009694	Agua Con Gas	Bebidas
+IMPORTADO	7801620009717	Agua Sin Gas	Bebidas
+IMPORTADO	7801620011635	Jugo Watts Pina 1.5 Lt	Bebidas
+IMPORTADO	7801620290184	Bilz Lata 350ml	Bebidas
+IMPORTADO	7801620300203	Pap Lata 350ml	Bebidas
+IMPORTADO	7801620300210	Pap 2 Lt	Bebidas
+IMPORTADO	7801620330132	Orange Crush Lata 350ml	Bebidas
+IMPORTADO	7801620330248	Orange Crush 2 Lt.	Bebidas
+IMPORTADO	7801620340155	Limon Soda Lata 350ml	Bebidas
+IMPORTADO	7801620852580	Kem Piña Lata 350ml	Bebidas
+IMPORTADO	7801620852689	Pepsi Lata 350ml	Bebidas
+IMPORTADO	7802408000391	Fruna Sabor Cola 500ml	Bebidas
+IMPORTADO	7802408000407	Fruna Sabor Pap 500ml	Bebidas
+IMPORTADO	7802408000414	Fruna Sabor Frutal 500ml	Bebidas
+IMPORTADO	7802408000445	Fruna Sabor Piña 500ml	Bebidas
+IMPORTADO	7802820678048	Power Ade Frozen Blast 1.1L	Bebidas
+IMPORTADO	7802820678147	Power Ade 850ml Frozen Blast	Bebidas
+IMPORTADO	7802820678154	Power Ade Roja 850ml	Bebidas
+IMPORTADO	788115350288	Ripper Limonada Jengibre 550cc	Bebidas
+IMPORTADO	788115350363	Ripper Maracuya 550cc	Bebidas
+IMPORTADO	788115350370	Ripper Mango Durazno 550cc	Bebidas
+IMPORTADO	798190243177	Score Energy Drink Original 500ml	Bebidas
+IMPORTADO	798190253701	Score Energy Drink Gorilla 500ml	Bebidas
+IMPORTADO	9002490100070	Red Bull 250ml	Bebidas
+ADVERTENCIA	Hoja 1, fila 2: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 3: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 4: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 5: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 6: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 7: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 8: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 9: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 10: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 11: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 12: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 13: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 14: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 15: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 16: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 17: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 18: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 19: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 20: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 21: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 22: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 23: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 24: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 25: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 26: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 27: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 28: valor historico desconocido en columna 7
+ADVERTENCIA	Hoja 1, fila 28: valor historico desconocido en columna 8
+ADVERTENCIA	Hoja 1, fila 28: valor historico desconocido en columna 9
+ADVERTENCIA	Hoja 1, fila 28: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 29: valor historico desconocido en columna 7
+ADVERTENCIA	Hoja 1, fila 29: valor historico desconocido en columna 8
+ADVERTENCIA	Hoja 1, fila 29: valor historico desconocido en columna 9
+ADVERTENCIA	Hoja 1, fila 29: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 30: valor historico desconocido en columna 7
+ADVERTENCIA	Hoja 1, fila 30: valor historico desconocido en columna 8
+ADVERTENCIA	Hoja 1, fila 30: valor historico desconocido en columna 9
+ADVERTENCIA	Hoja 1, fila 30: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 31: valor historico desconocido en columna 7
+ADVERTENCIA	Hoja 1, fila 31: valor historico desconocido en columna 8
+ADVERTENCIA	Hoja 1, fila 31: valor historico desconocido en columna 9
+ADVERTENCIA	Hoja 1, fila 31: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 32: valor historico desconocido en columna 7
+ADVERTENCIA	Hoja 1, fila 32: valor historico desconocido en columna 8
+ADVERTENCIA	Hoja 1, fila 32: valor historico desconocido en columna 9
+ADVERTENCIA	Hoja 1, fila 32: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 33: valor historico desconocido en columna 7
+ADVERTENCIA	Hoja 1, fila 33: valor historico desconocido en columna 8
+ADVERTENCIA	Hoja 1, fila 33: valor historico desconocido en columna 9
+ADVERTENCIA	Hoja 1, fila 33: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 34: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 35: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 36: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 37: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 38: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 38: codigo numerico largo sin checksum GTIN valido; conservar como identificador, no corregir
+ADVERTENCIA	Hoja 1, fila 39: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 40: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 41: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 42: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 43: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 44: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 45: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 46: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 47: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 48: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 49: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 50: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 51: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 52: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 53: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 54: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 55: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 56: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 57: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 58: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 59: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 60: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 61: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 62: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 63: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 64: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 65: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 66: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 67: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 68: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 69: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 70: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 71: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 72: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 73: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 74: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 75: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 76: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 77: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 78: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 79: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 80: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 81: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 82: mayoreo cero conservado como dato, no precio de venta
+ADVERTENCIA	Hoja 1, fila 83: mayoreo cero conservado como dato, no precio de venta

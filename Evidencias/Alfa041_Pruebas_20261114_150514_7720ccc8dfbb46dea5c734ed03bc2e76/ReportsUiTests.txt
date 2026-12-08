@@ -1,0 +1,3 @@
+﻿PASS navegacion Reportes IVA integrada sin reemplazar Ventas Productos
+PASS Reportes modeless mantiene Ventas disponible ciclo 0
+

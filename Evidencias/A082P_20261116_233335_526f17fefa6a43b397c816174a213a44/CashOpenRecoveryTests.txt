@@ -1,0 +1,17 @@
+﻿PASS Preflight rechaza origen incompatible antes de crear journal
+PASS Preflight no persiste una solicitud imposible
+PASS Backend mantiene proteccion de origen
+PASS Ausencia de efecto comprobable para apertura rechazada
+PASS Interrupcion antes de archivar no deja registro parcial
+PASS Interrupcion despues del commit conserva solicitud y decision durable
+PASS Reintento de archivo idempotente sin duplicar auditoria
+PASS Evidencia archivada, no borrada
+PASS UUID rechazado archivado no ejecutable
+PASS No reutilizar UUID cambiando origen
+PASS Apertura aplicada no se puede archivar como no aplicada
+PASS Servicio impide archivar una apertura confirmada
+PASS Un solo turno activo por perfil
+PASS Reintentos conservan un turno y un evento
+PASS Persistencia de apertura tras reinicio de servicios
+PASS TOTAL 15
+

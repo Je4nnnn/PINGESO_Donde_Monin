@@ -1,0 +1,5 @@
+﻿{
+    "state":  "NO_VERIFICADO",
+    "query":  "*[System[(EventID=1026) and (Execution[@ProcessID=\u002719828\u0027] or Execution[@ProcessID=\u00278804\u0027] or Execution[@ProcessID=\u002718824\u0027] or Execution[@ProcessID=\u002721856\u0027] or Execution[@ProcessID=\u00278640\u0027] or Execution[@ProcessID=\u002722824\u0027])]]",
+    "reason":  "No se encontraron eventos que coincidan con los criterios de selección especificados."
+}

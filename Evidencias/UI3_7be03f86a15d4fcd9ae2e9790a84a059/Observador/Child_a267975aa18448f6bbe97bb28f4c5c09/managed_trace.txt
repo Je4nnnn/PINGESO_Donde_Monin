@@ -1,0 +1,3 @@
+2026-11-14T07:00:31.0425067Z pid=21640 tid=1 owner=1 loop=False ctx=null ENTRY mode=corrected exe=C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa03\Builds\20261114_022628_0026b3f815164e67ba2ee1f1facdb130\SalesUiTests.exe
+2026-11-14T07:00:31.1049619Z pid=21640 tid=1 owner=1 loop=True ctx=System.Windows.Forms.WindowsFormsSynchronizationContext IDLE
+2026-11-14T07:00:31.7454351Z pid=21640 tid=1 owner=1 loop=False ctx=System.Threading.SynchronizationContext ENTRY_RETURN 0

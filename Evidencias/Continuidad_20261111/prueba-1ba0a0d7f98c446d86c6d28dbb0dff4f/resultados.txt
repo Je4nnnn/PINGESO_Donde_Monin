@@ -1,0 +1,5 @@
+﻿PASS rechazo sobrescritura
+PASS conserva hash de evidencia existente
+PASS rechazo destino
+PASS no crea archivo fuera de Evidencias
+PASS rechazo ventana-ajena

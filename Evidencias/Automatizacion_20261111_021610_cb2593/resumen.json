@@ -1,0 +1,15 @@
+﻿{
+    "timestamp":  "2026-11-11T02:16:11.1352049-03:00",
+    "screenDeclaredByOperator":  "SIN_CONTEXTO",
+    "targetPid":  20648,
+    "selectedHandle":  1378186,
+    "results":  [
+                    {
+                        "mode":  "msaa",
+                        "exitCode":  0,
+                        "timeout":  false,
+                        "elapsedMs":  186,
+                        "jsonPresent":  true
+                    }
+                ]
+}

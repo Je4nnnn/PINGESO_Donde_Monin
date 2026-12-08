@@ -1,0 +1,68 @@
+﻿{
+    "timestamp":  "2026-11-11T00:21:56.1228063-03:00",
+    "powershell":  "5.1.19041.5965",
+    "os64":  true,
+    "logicalProcessors":  2,
+    "os":  {
+               "ProductName":  "Windows 10 Home",
+               "DisplayVersion":  "22H2",
+               "CurrentBuild":  "19045",
+               "UBR":  5965
+           },
+    "cpu":  {
+                "ProcessorNameString":  "AMD E-450 APU with Radeon(tm) HD Graphics"
+            },
+    "framework":  {
+                      "Release":  533325,
+                      "Version":  "4.8.09037"
+                  },
+    "drives":  [
+                   {
+                       "Name":  "C:\\",
+                       "DriveType":  3,
+                       "TotalSize":  239431323648,
+                       "AvailableFreeSpace":  193382817792
+                   }
+               ],
+    "commands":  [
+                     {
+                         "Name":  "codex.exe",
+                         "Source":  "C:\\Users\\Punto\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin\\codex.exe"
+                     }
+                 ],
+    "compilers":  [
+                      {
+                          "FullName":  "C:\\Windows\\Microsoft.NET\\Framework\\v4.0.30319\\csc.exe"
+                      },
+                      {
+                          "FullName":  "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\csc.exe"
+                      }
+                  ],
+    "eleventa":  {
+                     "DisplayName":  "eleventa® Punto de Venta MonoCaja 5.00.29.1881",
+                     "DisplayVersion":  "5.00.29.1881",
+                     "InstallLocation":  "C:\\Program Files (x86)\\AbarrotesPDV\\"
+                 },
+    "eleventaBinary":  {
+                           "Name":  "Abarrotes.exe",
+                           "Length":  45732880,
+                           "FileVersion":  "5.0.29.18",
+                           "ProductName":  "eleventa® punto de venta MonoCaja"
+                       },
+    "eleventaProcesses":  [
+                              {
+                                  "Id":  7756,
+                                  "ProcessName":  "Abarrotes",
+                                  "WorkingSet64":  46657536,
+                                  "CPU":  49.765625,
+                                  "MainWindowHandle":  0
+                              }
+                          ],
+    "services":  [
+
+                 ],
+    "extensions":  [
+
+                   ],
+    "cim":  "Consultas de la sesion inicial denegadas HRESULT 0x80041003; no se elevo"
+}

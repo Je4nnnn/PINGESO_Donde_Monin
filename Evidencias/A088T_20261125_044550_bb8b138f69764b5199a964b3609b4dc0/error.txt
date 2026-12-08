@@ -1,0 +1,24 @@
+﻿Traceback (most recent call last):
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa088\Integracion\test_transversal.py", line 163, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa088\Integracion\test_transversal.py", line 86, in main
+    oct_rep = lab.request(base, '/api/report?start=2025-10-01&end=2025-10-31', keys['admin'])['vat_summary']
+              ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yvn\Desktop\DondeMonin_Analisis\Alfa088\Integracion\lab.py", line 686, in request
+    with build_opener(*handlers).open(req, timeout=3) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 493, in open
+    response = meth(req, response)
+  File "C:\Python314\Lib\urllib\request.py", line 602, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Python314\Lib\urllib\request.py", line 531, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Python314\Lib\urllib\request.py", line 464, in _call_chain
+    result = func(*args)
+  File "C:\Python314\Lib\urllib\request.py", line 611, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+

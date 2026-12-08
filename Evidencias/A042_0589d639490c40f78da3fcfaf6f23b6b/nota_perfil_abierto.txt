@@ -1,0 +1,1 @@
+instancia.lock de Alfa041 Ficticio ocupado por la sesion del operador. No se cerro ni manipulo la aplicacion. No se copian perfiles activos como backups consistentes. Se preservan fuentes y ejecutables; no se sobrescribe ninguna base previa.

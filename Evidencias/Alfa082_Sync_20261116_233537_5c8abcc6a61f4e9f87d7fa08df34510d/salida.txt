@@ -1,0 +1,93 @@
+﻿PASS Driver C#: 54 comprobaciones atomicidad, POS reiniciado y cinco entidades
+PASS Seis ventas offline con reinicios FoodTruck01
+PASS 29 eventos at�micos persistentes FoodTruck01
+PASS Seis ventas offline con reinicios FoodTruck02
+PASS 29 eventos at�micos persistentes FoodTruck02
+PASS Seis ventas offline con reinicios FoodTruck03
+PASS 29 eventos at�micos persistentes FoodTruck03
+PASS Desconexion conserva todas las entidades FoodTruck01
+PASS Backoff por evento no reintenta antes de plazo FoodTruck01
+PASS Desconexion conserva todas las entidades FoodTruck02
+PASS Backoff por evento no reintenta antes de plazo FoodTruck02
+PASS Desconexion conserva todas las entidades FoodTruck03
+PASS Backoff por evento no reintenta antes de plazo FoodTruck03
+PASS Commit central confirmado antes de corte de socket
+PASS ACK perdido permanece pendiente
+PASS Lote parcial y reenvio deduplicado
+PASS Panel conoce secuencias faltantes, no declara completo
+PASS Reinicio central conserva siete recibos
+PASS Acepta desorden sin duplicar FoodTruck01
+PASS Reintento obtiene ACK persistente FoodTruck01
+PASS Acepta desorden sin duplicar FoodTruck02
+PASS Reintento obtiene ACK persistente FoodTruck02
+PASS Acepta desorden sin duplicar FoodTruck03
+PASS Reintento obtiene ACK persistente FoodTruck03
+PASS 87 eventos exactos sin perdida ni duplicacion
+PASS Fallo tardio de worker no degrada ACK persistente
+PASS ACK con recibo nulo no se confirma
+PASS Recuperacion de ACK invalido reutiliza recibo central
+PASS Duplicado devuelve mismo recibo
+PASS Misma secuencia con UUID distinto rechazada
+PASS Misma venta con nuevo UUID y secuencia rechazada
+PASS Mismo UUID con metadata alterada rechazado
+PASS Campos no permitidos sin mutacion central
+PASS Payload lista sin mutacion central
+PASS Payload null sin mutacion central
+PASS Pago inconsistente rechazado
+PASS Suplantacion de origen rechazada
+PASS DEVICE no consulta administracion
+PASS ADMIN no ingresa operaciones
+PASS Autenticacion administrativa requerida
+PASS 32 consultas y duplicados concurrentes consistentes
+PASS Consolidado de 18 ventas concilia origen
+PASS IVA coincide con Reportes C# por venta y tasa
+PASS Clasificacion completa sin inventar IVA desconocido
+PASS Diario y mensual concilian
+PASS Conciliacion ventas FoodTruck01
+PASS Stream completo conocido FoodTruck01
+PASS Medios de pago FoodTruck01
+PASS Saldos independientes con kardex validado FoodTruck01
+PASS Corte y turno conciliado FoodTruck01
+PASS Catalogo observado usa secuencia origen, no llegada FoodTruck01
+PASS Historicos sin modificar FoodTruck01
+PASS Integridad SQLite FoodTruck01
+PASS Conciliacion ventas FoodTruck02
+PASS Stream completo conocido FoodTruck02
+PASS Medios de pago FoodTruck02
+PASS Saldos independientes con kardex validado FoodTruck02
+PASS Corte y turno conciliado FoodTruck02
+PASS Catalogo observado usa secuencia origen, no llegada FoodTruck02
+PASS Historicos sin modificar FoodTruck02
+PASS Integridad SQLite FoodTruck02
+PASS Conciliacion ventas FoodTruck03
+PASS Stream completo conocido FoodTruck03
+PASS Medios de pago FoodTruck03
+PASS Saldos independientes con kardex validado FoodTruck03
+PASS Corte y turno conciliado FoodTruck03
+PASS Catalogo observado usa secuencia origen, no llegada FoodTruck03
+PASS Historicos sin modificar FoodTruck03
+PASS Integridad SQLite FoodTruck03
+PASS Medios de pago consolidados concilian
+PASS Contrato de corte admite acumulados Int64 mayores al limite por venta
+PASS Contrato de corte rechaza desbordamiento Int64
+PASS Panel nunca promete tiempo real
+PASS Informe anterior al ultimo evento no certifica stock completo
+PASS Nuevo estado coherente habilita saldos conciliados
+PASS Antiguedad visible aunque pendientes conocidos sean cero
+PASS Revocacion deja transporte en AUTH_REQUIRED sin perder venta
+PASS Credencial revocada rechazada
+PASS Panel informa revocacion conocida
+PASS Token previo no revive al rotar
+PASS Rotacion y revision reenvian sin duplicar
+PASS Conflicto no se reintenta ni oculta en panel
+PASS Rollback de secuencia informado requiere revision
+PASS Credencial administrativa expirada rechazada
+PASS Integridad central tras conflictos y concurrencia
+PASS Sin tokens planos persistidos
+PASS Nuevo proceso conserva todas las entidades y ventas
+PASS Nuevo proceso conserva confirmacion durable
+PASS Sesion foreground autentica sin secreto persistente
+PASS Nueva sesion conserva revocacion de instalacion
+PASS Sesion nueva invalida ADMIN anterior
+PASS Segunda sesion no rota credenciales si puerto ocupado
+

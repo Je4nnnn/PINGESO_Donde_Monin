@@ -1,0 +1,51 @@
+﻿2026-11-14T07:54:22.6403864Z START pid=18640 mode=observed executable=C:\Users\Yvn\Desktop\DondeMonin_Analisis\Evidencias\UI4_53b5024a24f84377b8573ce1cba30c1f\Caso\..\ManagedObservation_r3.exe profile=DiagUi_b0d2e86496674ead849e5994e55584e5
+2026-11-14T07:54:25.7831735Z PASS 1 principal responde despues de busqueda modal 0/0
+2026-11-14T07:54:28.0129658Z PASS 2 principal responde despues de busqueda modal 0/1
+2026-11-14T07:54:30.2820209Z PASS 3 principal responde despues de busqueda modal 0/2
+2026-11-14T07:54:30.6777294Z PASS 4 cantidad actualiza filas y total 4760
+2026-11-14T07:54:33.2570103Z PASS 5 cierre Productos durante escritura cancelado
+2026-11-14T07:54:34.9956425Z PASS 6 SQLite ocupado no anuncia edicion exitosa
+2026-11-14T07:54:35.6480632Z PASS 7 lock ficticio liberado
+2026-11-14T07:54:35.8749862Z PASS 8 precio guardado desde Productos 2500
+2026-11-14T07:54:38.2253631Z PASS 9 precio vigente y total 7260
+2026-11-14T07:54:38.6602986Z PASS 10 venta confirmada en pantalla tras commit 0
+2026-11-14T07:54:38.9919362Z PASS 11 reporte real total 7260 Ventas disponible vat=False
+2026-11-14T07:54:39.1871097Z PASS 12 mes real coincide con ventas ficticias
+2026-11-14T07:54:39.5150826Z PASS 13 reporte real total 7260 Ventas disponible vat=True
+2026-11-14T07:54:39.5150826Z PASS 14 IVA real no inventa clasificacion ni impuesto pagadero
+2026-11-14T07:54:39.6714611Z PASS 15 mes real coincide con ventas ficticias
+2026-11-14T07:54:41.9617680Z PASS 16 principal responde despues de busqueda modal 1/0
+2026-11-14T07:54:44.2838520Z PASS 17 principal responde despues de busqueda modal 1/1
+2026-11-14T07:54:46.7475256Z PASS 18 principal responde despues de busqueda modal 1/2
+2026-11-14T07:54:47.1387440Z PASS 19 cantidad actualiza filas y total 4760
+2026-11-14T07:54:49.6308092Z PASS 20 precio guardado desde Productos 2600
+2026-11-14T07:54:51.9441177Z PASS 21 precio vigente y total 7360
+2026-11-14T07:54:52.3650188Z PASS 22 cierre Ventas durante transaccion cancelado
+2026-11-14T07:54:54.0773664Z PASS 23 fallo SQLite conserva incertidumbre y pendiente
+2026-11-14T07:54:54.5962435Z PASS 24 lock ficticio liberado
+2026-11-14T07:54:54.6770276Z PENDING_UUID ef5b2faf-10d5-4bc2-9cb9-00cf2a72b855
+2026-11-14T07:54:55.1320067Z PASS 25 venta confirmada en pantalla tras commit 1
+2026-11-14T07:54:55.2546785Z PASS 26 reintento principal conserva UUID de pendiente
+2026-11-14T07:54:55.5649739Z PASS 27 reporte real total 14620 Ventas disponible vat=False
+2026-11-14T07:54:55.7395083Z PASS 28 mes real coincide con ventas ficticias
+2026-11-14T07:54:56.1158589Z PASS 29 reporte real total 14620 Ventas disponible vat=True
+2026-11-14T07:54:56.1158589Z PASS 30 IVA real no inventa clasificacion ni impuesto pagadero
+2026-11-14T07:54:56.2954619Z PASS 31 mes real coincide con ventas ficticias
+2026-11-14T07:54:58.5849872Z PASS 32 principal responde despues de busqueda modal 2/0
+2026-11-14T07:55:00.8421369Z PASS 33 principal responde despues de busqueda modal 2/1
+2026-11-14T07:55:03.1437578Z PASS 34 principal responde despues de busqueda modal 2/2
+2026-11-14T07:55:03.5325956Z PASS 35 cantidad actualiza filas y total 4760
+2026-11-14T07:55:06.0190069Z PASS 36 precio guardado desde Productos 2700
+2026-11-14T07:55:08.3332009Z PASS 37 precio vigente y total 7460
+2026-11-14T07:55:08.7701881Z PASS 38 venta confirmada en pantalla tras commit 2
+2026-11-14T07:55:09.1026168Z PASS 39 reporte real total 22080 Ventas disponible vat=False
+2026-11-14T07:55:09.2706586Z PASS 40 mes real coincide con ventas ficticias
+2026-11-14T07:55:09.6213279Z PASS 41 reporte real total 22080 Ventas disponible vat=True
+2026-11-14T07:55:09.6213279Z PASS 42 IVA real no inventa clasificacion ni impuesto pagadero
+2026-11-14T07:55:09.7876621Z PASS 43 mes real coincide con ventas ficticias
+2026-11-14T07:55:09.8674050Z PASS 44 proceso principal cierra normalmente
+2026-11-14T07:55:09.9543684Z START pid=16788 mode=observed executable=C:\Users\Yvn\Desktop\DondeMonin_Analisis\Evidencias\UI4_53b5024a24f84377b8573ce1cba30c1f\Caso\..\ManagedObservation_r3.exe profile=DiagUi_b0d2e86496674ead849e5994e55584e5
+2026-11-14T07:55:10.8085751Z PASS 45 historial principal recupera tres ventas al abrir proceso nuevo
+2026-11-14T07:55:10.8594973Z PASS 46 proceso reabierto cierra normalmente
+2026-11-14T07:55:10.9243252Z PASS TOTAL 46
+

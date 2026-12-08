@@ -1,0 +1,22 @@
+﻿Campo;Valor
+GeneradoUTC;2026-11-25T05:10:23.3194955Z
+Desde;2026-11-25
+Hasta;2026-11-25
+Alcance;SQLite local - operaciones confirmadas y compras locales, no consolidado
+VentasCLP;60006
+VentasAnuladasCantidad;0
+VentasAnuladasBrutoCLP;0
+AfectasCLP;15000
+ExentasCLP;15000
+NoAfectasCLP;15000
+SinClasificarCLP;15006
+IVAConocidoParcialCLP;2395
+HipoteticoSoloSinClasificar19CLP;2395
+ComprasActivasCantidad;0
+ComprasValidadasRespaldoLabCantidad;0
+ComprasPendientesRevisionCantidad;0
+IVAComprasRespaldoLabCLP;0
+IVAComprasPendienteRevisionCLP;0
+CreditoComprasSII;NO DETERMINADO
+IVAAproximadoAPagar;NO DETERMINADO
+Advertencia;Estimación incompleta. Faltan ventas por clasificar. Crédito de compras no informado. IVA a pagar NO DETERMINADO. Esta reserva es orientativa, no el monto definitivo del SII.

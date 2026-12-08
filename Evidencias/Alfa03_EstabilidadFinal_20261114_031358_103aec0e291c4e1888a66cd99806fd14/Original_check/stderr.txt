@@ -1,0 +1,20 @@
+﻿
+Excepci�n no controlada: System.InvalidOperationException: Operaci�n no v�lida a trav�s de subprocesos: Se tuvo acceso al control 'SearchProduct' desde un subproceso distinto a aquel en que lo cre�.
+   en System.Windows.Forms.Control.get_Handle()
+   en System.Windows.Forms.Control.OnEnabledChanged(EventArgs e)
+   en System.Windows.Forms.ButtonBase.OnEnabledChanged(EventArgs e)
+   en System.Windows.Forms.Control.set_Enabled(Boolean value)
+   en DondeMonin.Alfa02.UI.MainForm.UpdateControls()
+   en DondeMonin.Alfa02.UI.MainForm.<ConfirmSale>d__36.MoveNext()
+--- Fin del seguimiento de la pila de la ubicaci�n anterior donde se produjo la excepci�n ---
+   en System.Runtime.CompilerServices.AsyncMethodBuilderCore.<>c.<ThrowAsync>b__6_0(Object state)
+   en System.Threading.QueueUserWorkItemCallback.WaitCallback_Context(Object state)
+   en System.Threading.ExecutionContext.RunInternal(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   en System.Threading.ExecutionContext.Run(ExecutionContext executionContext, ContextCallback callback, Object state, Boolean preserveSyncCtx)
+   en System.Threading.QueueUserWorkItemCallback.System.Threading.IThreadPoolWorkItem.ExecuteWorkItem()
+   en System.Threading.ThreadPoolWorkQueue.Dispatch()
+   en System.Threading._ThreadPoolWaitCallback.PerformWaitCallback()
+System.Exception: Timeout en UI propia
+   en SalesUiTests.Pump(Func`1 ready)
+   en SalesUiTests.Main(String[] args)
+

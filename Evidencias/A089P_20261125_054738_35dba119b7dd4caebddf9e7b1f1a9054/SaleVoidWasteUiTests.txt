@@ -1,0 +1,8 @@
+﻿PASS Boton Merma en Inventario registra WASTE y actualiza existencias (8 - 2 = 6)
+PASS Anular venta desde UI la mueve de Operaciones a Ventas anuladas
+PASS Anulacion desde UI restaura stock automaticamente (6 + 2 = 8)
+PASS Total vendido del periodo refleja exclusion de venta anulada
+PASS Reabrir Reportes conserva ventas anuladas desde SQLite
+PASS Sin accesos cruzados, NullReference u objetos desechados
+PASS TOTAL 6
+

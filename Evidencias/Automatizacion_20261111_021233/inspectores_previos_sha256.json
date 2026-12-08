@@ -1,0 +1,22 @@
+﻿[
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\README.md",
+        "sha256":  "8C8815B832AFF38F9FAAC88AF0514E497D876415AF72725865AE21C8A760193C"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Continuidad\\ConsultaWindows.cs",
+        "sha256":  "9D0FC2A123AC624E391D4624F7B06BEA71947D184E75FAEA524A4E1199E341D3"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Continuidad\\ConsultaWindows.exe",
+        "sha256":  "728A69637838644E8B2AA0D135B10770CC7866EAAC09B0B8254260BF16A33A76"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Continuidad\\EjecutarConsulta.ps1",
+        "sha256":  "64EFAAB4CCFA3C2BC4CBFCF7B5E46F987AE522C2BEA0F39C6BB2EAA6442ADC73"
+    },
+    {
+        "path":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Herramientas\\InspectorEleventa\\Continuidad\\ProbarConsulta.ps1",
+        "sha256":  "BA811092A2F3BCEC97035AF4A03945B52D9D96126DE43EC34DC314D2015E43E2"
+    }
+]

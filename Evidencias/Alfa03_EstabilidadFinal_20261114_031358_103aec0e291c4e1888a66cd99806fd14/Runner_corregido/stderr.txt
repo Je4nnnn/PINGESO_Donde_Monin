@@ -1,0 +1,4 @@
+﻿System.Exception: Timeout hijo propio de apertura/cierre
+   en SalesUiTests.NewProcess(String profile, String root, Int32 number, Boolean resume)
+   en SalesUiTests.Main(String[] args)
+

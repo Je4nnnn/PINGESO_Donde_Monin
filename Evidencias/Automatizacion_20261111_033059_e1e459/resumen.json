@@ -1,0 +1,15 @@
+﻿{
+    "timestamp":  "2026-11-11T03:30:59.6715273-03:00",
+    "screenDeclaredByOperator":  "CORTE",
+    "targetPid":  20648,
+    "selectedHandle":  1378186,
+    "results":  [
+                    {
+                        "mode":  "native",
+                        "exitCode":  0,
+                        "timeout":  false,
+                        "elapsedMs":  154,
+                        "jsonPresent":  true
+                    }
+                ]
+}

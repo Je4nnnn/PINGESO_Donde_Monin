@@ -1,0 +1,6 @@
+﻿Exit code pruebas revision 2: 0
+Cuerpo posterior a param identico: PASS
+Hashes de ambas fuentes C# intactos: PASS
+Screen solo se consume en resumen.json; sin validaciones adicionales.
+No se ejecuto inspeccion ni se consulto Eleventa.
+Primera prueba fallo por tipo de excepcion no publico en Windows PowerShell; corregida captura mediante ParameterBindingException y FullyQualifiedErrorId. Log anterior conservado.

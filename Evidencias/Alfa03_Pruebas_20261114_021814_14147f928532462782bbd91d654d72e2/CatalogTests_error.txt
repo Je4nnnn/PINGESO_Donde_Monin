@@ -1,0 +1,8 @@
+﻿System.Xml.XmlException: Un nombre no puede empezar con el car�cter '/', valor hexadecimal 0x2F.
+   en System.Xml.XmlConvert.VerifyNCName(String name, ExceptionType exceptionType)
+   en System.Xml.Linq.XName..ctor(XNamespace ns, String localName)
+   en System.Xml.Linq.XNamespace.GetName(String localName)
+   en System.Xml.Linq.XNamespace.op_Addition(XNamespace ns, String localName)
+   en CatalogTests.Fixture(String file, List`1 rows, Boolean numericCode, Boolean formula, Boolean badHeader, Boolean twoSheets)
+   en CatalogTests.Main(String[] args)
+

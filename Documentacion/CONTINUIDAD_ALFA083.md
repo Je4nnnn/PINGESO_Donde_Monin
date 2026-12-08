@@ -1,0 +1,15 @@
+# Continuidad ALFA 0.8.3
+
+17/11/2026. Objetivo acotado: mejorar comprensión administrativa/IVA mensual conservando cobro e integridad validados de 0.8.2. Carpeta independiente `Alfa083`; previas intactas. Leer AGENTS, contexto, README, auditoría, entrega/pruebas, arquitectura/seguridad y criterios IVA antes de continuar.
+
+Build final `20261117_005302_975dc1f44d564c699a2d8d39d568857f`; entrega `Alfa083/Entrega/0.8.3-laboratorio`. 853 comprobaciones C#/WinForms PASS (821 previas +21 dominio nuevo +11 UI), 95 integración PASS, 18 IVA mensual HTTP PASS, 9 JS/DOM simulado PASS y recorrido de caja real automatizado 20 UI/17 central PASS. Evidencia exacta en informe de entrega. No declarar prueba humana/Brave/macOS aprobada. No repetir suites solo por rutina si no cambió código o surgieron dudas nuevas.
+
+Cambios principales: SimpleVat.cs y SimpleVatView.cs; ReportsForm/Program recargan al entrar; resumen primero, detalle conserva controles anteriores. TaxAdministration solo futuro/ADMIN/auditoría y tax_context descriptivo. NO_AFECTA en bases NUEVAS y contrato del stack083; no migrar versiones previas. SalesReports conserva algoritmo por venta/tasa; añade separado no afecta. No tocar sale_tax histórico. Ejemplo desconocido15000: conocido sin determinar, hipótesis2395 fuera del cálculo confirmado.
+
+API lab.py incorpora monthly_vat.py para consultas por fecha comercial Chile/local y CSV autenticado. Zona Windows se precarga/cachea, día se calcula cada vez. No hacer enumeración de zonas dentro de transacciones por solicitud. Panel conserva token solo memoria, polling30s visible/autorizado, filtro, fechas, pagos no informados, estado conocido y datos históricos de caja/inventario; toda cifra es recibida, no tiempo real. Mantener loopback/CSP/roles/credenciales efímeras. No afirmar DPAPI resuelto: Win32=2 histórico, causa pendiente.
+
+Compras persistentes se difieren por autorización explícita de separar incremento de riesgo. PurchaseDraft es contrato NO persistente, crédito reconocido siempre cero; resumen crédito desconocido, nunca definitivo cero. Diseño documental en ALFA083_IVA_Y_COMPRAS. Régimen declarado no habilita estimación aplicable a contribuyente real. No implementar facturación o conexión SII sin nuevo alcance. Validar antecedentes de Don Marco antes de cualquier cálculo real.
+
+Manual para Don Marco incluye recorrido humano pendiente y pruebas de pantalla/Brave/Mac. El laboratorio mensual limpio reutilizable para revisión manual es `M_5a685add8d5e4c8097390b36b0595033`; iniciar sesión nueva en consola normal con contraseña propia ficticia (20–128 caracteres), nunca documentarla. No subir laboratorios/perfiles/evidencias. Para otra prueba, generar laboratorio nuevo con ProbarIVAMensual o ProbarSincronizacion, no regenerar sobre este.
+
+Git local nuevo: lista cerrada de fuentes/documentos, sin remotos, datos ni ejecutables. GuardarVersionLocal incluye .js. Snapshot/ID y manifiestos en auditoría final. 560 archivos previos082 sin cambios; Git082 conserva 44ae081e72304e52f51e309968e71e8bfeed69c6. No push ni despliegue.

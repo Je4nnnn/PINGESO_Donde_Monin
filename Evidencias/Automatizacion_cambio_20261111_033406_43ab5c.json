@@ -1,0 +1,381 @@
+﻿{
+    "timestamp":  "2026-11-11T03:34:06.9886043-03:00",
+    "before":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033338_3c396b\\native.json",
+    "after":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\Automatizacion_20261111_033403_941eed\\native.json",
+    "selectedStateBefore":  {
+                                "handle":  1378186,
+                                "parent":  2230040,
+                                "visible":  true,
+                                "enabled":  true,
+                                "minimized":  false,
+                                "maximized":  true,
+                                "class":  "TfrmPrin",
+                                "bounds":  [
+                                               0,
+                                               0,
+                                               1920,
+                                               1080
+                                           ],
+                                "title":  "[omitido: puede contener informacion privada]"
+                            },
+    "selectedStateAfter":  {
+                               "handle":  1378186,
+                               "parent":  2230040,
+                               "visible":  true,
+                               "enabled":  true,
+                               "minimized":  false,
+                               "maximized":  true,
+                               "class":  "TfrmPrin",
+                               "bounds":  [
+                                              0,
+                                              0,
+                                              1920,
+                                              1080
+                                          ],
+                               "title":  "[omitido: puede contener informacion privada]"
+                           },
+    "changes":  [
+                    {
+                        "handle":  "2558390",
+                        "change":  "removed",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "1575626",
+                        "change":  "removed",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "920098",
+                        "change":  "removed",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "394076",
+                        "change":  "removed",
+                        "class":  "TComboBox"
+                    },
+                    {
+                        "handle":  "525570",
+                        "change":  "removed",
+                        "class":  "TRzCheckList"
+                    },
+                    {
+                        "handle":  "590694",
+                        "change":  "removed",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "1837564",
+                        "change":  "removed",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "2034372",
+                        "change":  "removed",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "1313258",
+                        "change":  "removed",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "854444",
+                        "change":  "removed",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "526886",
+                        "change":  "removed",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "2034410",
+                        "change":  "removed",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "460962",
+                        "change":  "changed",
+                        "class":  "TdxButton",
+                        "fields":  [
+                                       "enabled"
+                                   ]
+                    },
+                    {
+                        "handle":  "723366",
+                        "change":  "removed",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "592264",
+                        "change":  "removed",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "657828",
+                        "change":  "removed",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "2426776",
+                        "change":  "removed",
+                        "class":  "TPanel"
+                    },
+                    {
+                        "handle":  "3475162",
+                        "change":  "removed",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "1771306",
+                        "change":  "removed",
+                        "class":  "TfrxPreviewWorkspace"
+                    },
+                    {
+                        "handle":  "854456",
+                        "change":  "removed",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "2032228",
+                        "change":  "removed",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "3736996",
+                        "change":  "removed",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "459476",
+                        "change":  "removed",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "789256",
+                        "change":  "removed",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "1509750",
+                        "change":  "removed",
+                        "class":  "TfrmFacturacion"
+                    },
+                    {
+                        "handle":  "1312548",
+                        "change":  "removed",
+                        "class":  "TComboBox"
+                    },
+                    {
+                        "handle":  "526462",
+                        "change":  "changed",
+                        "class":  "TdxButton",
+                        "fields":  [
+                                       "enabled"
+                                   ]
+                    },
+                    {
+                        "handle":  "1245272",
+                        "change":  "removed",
+                        "class":  "TFourthHintPanel"
+                    },
+                    {
+                        "handle":  "985318",
+                        "change":  "removed",
+                        "class":  "TfrxPreview"
+                    },
+                    {
+                        "handle":  "1509546",
+                        "change":  "removed",
+                        "class":  "TComboBox"
+                    },
+                    {
+                        "handle":  "723358",
+                        "change":  "removed",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "3605630",
+                        "change":  "removed",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "526868",
+                        "change":  "removed",
+                        "class":  "TVirtualStringTree"
+                    },
+                    {
+                        "handle":  "1967152",
+                        "change":  "removed",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "1510270",
+                        "change":  "removed",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "1313090",
+                        "change":  "removed",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "919976",
+                        "change":  "removed",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "5571168",
+                        "change":  "removed",
+                        "class":  "TPageControl"
+                    },
+                    {
+                        "handle":  "1313298",
+                        "change":  "removed",
+                        "class":  "TTabSheet"
+                    },
+                    {
+                        "handle":  "2163822",
+                        "change":  "removed",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "2033472",
+                        "change":  "removed",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "1968838",
+                        "change":  "removed",
+                        "class":  "TTabSheet"
+                    },
+                    {
+                        "handle":  "1575364",
+                        "change":  "removed",
+                        "class":  "TComboBox"
+                    },
+                    {
+                        "handle":  "592268",
+                        "change":  "removed",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "592386",
+                        "change":  "removed",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "5242954",
+                        "change":  "removed",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "592290",
+                        "change":  "removed",
+                        "class":  "TPanel"
+                    },
+                    {
+                        "handle":  "1704804",
+                        "change":  "removed",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "1116172",
+                        "change":  "removed",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "527168",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "1705976",
+                        "change":  "added",
+                        "class":  "TPageControl"
+                    },
+                    {
+                        "handle":  "1312842",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "2034030",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "985636",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "527180",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "1245714",
+                        "change":  "added",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "527200",
+                        "change":  "added",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "1509072",
+                        "change":  "added",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "330548",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "1444218",
+                        "change":  "added",
+                        "class":  "TFlatPanel"
+                    },
+                    {
+                        "handle":  "1116282",
+                        "change":  "added",
+                        "class":  "TdlgConfig"
+                    },
+                    {
+                        "handle":  "461714",
+                        "change":  "added",
+                        "class":  "TTabSheet"
+                    },
+                    {
+                        "handle":  "526048",
+                        "change":  "added",
+                        "class":  "TFourthHintPanel"
+                    },
+                    {
+                        "handle":  "3475358",
+                        "change":  "added",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "1049682",
+                        "change":  "added",
+                        "class":  "TGPanel"
+                    },
+                    {
+                        "handle":  "592714",
+                        "change":  "added",
+                        "class":  "TdxButton"
+                    },
+                    {
+                        "handle":  "1312130",
+                        "change":  "added",
+                        "class":  "TTabSheet"
+                    }
+                ],
+    "scope":  "Geometria y estructura; no detecta texto/pixeles. Handles reutilizables; comparar sesiones continuas."
+}

@@ -1,0 +1,8 @@
+﻿System.Exception: FAIL Primera pantalla IVA es resumen sencillo visible
+   en SimpleVatUiTests.Check(Boolean ok, String name)
+   en SimpleVatUiTests.<Run>d__13.MoveNext()
+--- Fin del seguimiento de la pila de la ubicaci�n anterior donde se produjo la excepci�n ---
+   en System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(Task task)
+   en System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(Task task)
+   en SimpleVatUiTests.<>c__DisplayClass1f.<<Main>b__1d>d__21.MoveNext()
+

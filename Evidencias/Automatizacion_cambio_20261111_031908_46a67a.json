@@ -1,0 +1,44 @@
+﻿{
+    "timestamp":  "2026-11-11T03:19:08.2581080-03:00",
+    "before":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031907_c5577f059084480db41d9c3fb6d5f0ba\\ruta_ficticia\\captura_REPORTES\\native.json",
+    "after":  "C:\\Users\\Yvn\\Desktop\\DondeMonin_Analisis\\Evidencias\\PruebasRecorrido_20261111_031907_c5577f059084480db41d9c3fb6d5f0ba\\ruta_ficticia\\captura_COMPRAS\\native.json",
+    "selectedStateBefore":  {
+                                "handle":  456,
+                                "parent":  0,
+                                "class":  "TfrmFicticio",
+                                "visible":  true,
+                                "enabled":  true,
+                                "minimized":  false,
+                                "bounds":  [
+                                               0,
+                                               0,
+                                               800,
+                                               600
+                                           ]
+                            },
+    "selectedStateAfter":  {
+                               "handle":  456,
+                               "parent":  0,
+                               "class":  "TfrmFicticio",
+                               "visible":  true,
+                               "enabled":  true,
+                               "minimized":  false,
+                               "bounds":  [
+                                              0,
+                                              0,
+                                              800,
+                                              600
+                                          ]
+                           },
+    "changes":  [
+                    {
+                        "handle":  "789",
+                        "change":  "changed",
+                        "class":  "TdxButton",
+                        "fields":  [
+                                       "visible"
+                                   ]
+                    }
+                ],
+    "scope":  "Geometria y estructura; no detecta texto/pixeles. Handles reutilizables; comparar sesiones continuas."
+}

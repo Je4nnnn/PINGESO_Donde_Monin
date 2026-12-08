@@ -1,0 +1,32 @@
+﻿PASS LOC-M1: Registro inicial contiene exactamente 2 locales activos
+PASS LOC-M1: Local no registrado rechazado (no existen tres fijos)
+PASS LOC-M2: Sincronizacion de CarroNorte sin pendientes
+PASS LOC-M2: Local sin primera recepcion sigue ACTIVO y muestra SIN_PRIMERA_RECEPCION
+PASS LOC-M2: Consolidado de 2 locales queda incompleto si uno aun no envia
+PASS LOC-M1: Sincronizacion de CarroSur sin pendientes
+PASS LOC-M1: Con 2 locales registrados y sincronizados sync_complete=True y totales concilian sin exigir un tercero
+PASS Seguridad: DEVICE no puede registrar locales
+PASS Seguridad: DEVICE no puede inactivar locales
+PASS LOC-M3: Inactivacion administrativa auditable incrementa revision
+PASS LOC-M3: Inactivar local conserva historia y mantiene separada la credencial
+PASS LOC-M3: Con include_inactive=1 incluye historia de inactivo con advertencia explicita
+PASS LOC-M3: Con include_inactive=0 excluye inactivo del total y lo informa en alcance
+PASS LOC-M3: Historia de local inactivo sigue consultable individualmente
+PASS LOC-M3: Recepcion tardia de local inactivo se acepta sin perdida
+PASS LOC-M3: Historia de local inactivo refleja operacion tardia sin duplicar
+PASS LOC-M3: Revocar credencial mantiene establecimiento ACTIVO y marca estado de seguridad aparte
+PASS LOC-M3: Rotacion restablece transporte de CarroNorte
+PASS LOC-M3: Reactivacion auditable de local
+PASS LOC-M4: Alta dinamica de 3er local por API ADMIN sin recompilar POS
+PASS LOC-M4: Reintento de alta con misma identidad es idempotente
+PASS LOC-M4: Rechaza intento de registrar identidad clonada
+PASS LOC-M4: 3er local aparece pendiente de primera recepcion sin alterar ventas previas
+PASS LOC-M4: 3er local sincroniza con credencial propia
+PASS LOC-M4: Alta dinamica de 4to local via CLI register-local
+PASS LOC-M4: Enrolamiento CLI exige nueva sesion antes de transmitir
+PASS LOC-M4: 4to local sincroniza tras autorizar sesion
+PASS LOC-M4: Consolidado de 4 locales concilia exactamente sin duplicacion ni perdida
+PASS CSV refleja 4 locales registrados y mantiene impuesto/credito NO DETERMINADO
+PASS Reinicio central conserva 4 locales registrados, totales y auditoria administrativa
+PASS TOTAL 30
+
