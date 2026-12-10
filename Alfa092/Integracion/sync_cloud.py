@@ -269,7 +269,7 @@ def sync_once(profile_dir, limit=50, cafile=None):
             review = is_http and err.code in (400, 401, 403, 409)
             state = 'AUTH_REQUIRED' if (is_http and err.code in (401, 403)) else ('FAILED_REVIEW' if review else 'PENDING')
             code = 'REVIEW_REQUIRED' if review else 'TRANSPORT_OR_ACK'
-            delay = min(300, 2 ** min(row['attempts'] + 1, 9)) + secrets.randbelow(1000) / 1000
+            delay = min(30, 2 ** min(row['attempts'] + 1, 5)) + secrets.randbelow(1000) / 1000
             with open_pos_db(profile_dir) as db:
                 db.execute(
                     "UPDATE sync_outbox SET state=?, attempts=attempts+1, next_attempt_utc=?, last_error_code=? WHERE event_id=? AND state='PENDING'",
@@ -309,6 +309,46 @@ def sync_once(profile_dir, limit=50, cafile=None):
         'status_reported': status_ok,
         'utc': utc_now()
     }
+
+
+def _safe_print(text):
+    if sys.stdout is not None:
+        try:
+            print(text, flush=True)
+        except Exception:
+            pass
+
+
+def _append_watch_log(profile_dir, entry):
+    try:
+        log_dir = inside(Path(profile_dir) / 'Logs')
+        log_dir.mkdir(parents=True, exist_ok=True)
+        log_file = inside(log_dir / 'cloud_sync.log')
+        if log_file.is_file() and log_file.stat().st_size > 262144:
+            backup = inside(log_dir / 'cloud_sync.prev.log')
+            if backup.is_file():
+                backup.unlink()
+            log_file.replace(backup)
+        with log_file.open('a', encoding='utf-8') as fh:
+            fh.write(json.dumps(entry, ensure_ascii=False) + '\n')
+    except Exception:
+        pass
+
+
+def _acquire_watch_mutex(profile_dir):
+    # Evita duplicar vigilantes sobre el mismo perfil cuando corre la tarea al inicio y al abrir el POS.
+    digest = hashlib.sha256(str(Path(profile_dir).resolve()).lower().encode('utf-8')).hexdigest()[:24]
+    kernel = ctypes.WinDLL('kernel32', use_last_error=True)
+    kernel.CreateMutexW.argtypes = [wintypes.LPVOID, wintypes.BOOL, wintypes.LPCWSTR]
+    kernel.CreateMutexW.restype = wintypes.HANDLE
+    handle = kernel.CreateMutexW(None, False, f'Local\\DondeMoninWatch_{digest}')
+    err = ctypes.get_last_error()
+    if not handle:
+        return None
+    if err == 183:  # ERROR_ALREADY_EXISTS
+        kernel.CloseHandle(handle)
+        return None
+    return handle
 
 
 def main():
@@ -353,14 +393,27 @@ def main():
         print(json.dumps(res, ensure_ascii=False))
         return 0 if res['ok'] else 2
     elif args.cmd == 'vigilar':
+        mutex = _acquire_watch_mutex(args.profile)
+        if not mutex:
+            _safe_print(json.dumps({'ok': True, 'already_running': True, 'utc': utc_now()}, ensure_ascii=False))
+            return 0
         interval = max(5, min(300, args.interval))
-        print(f'Vigilando outbox local cada {interval}s (Ctrl+C para detener; POS opera 100% offline si no hay red)...', flush=True)
+        _safe_print(f'Vigilando outbox local cada {interval}s (Ctrl+C para detener; POS opera 100% offline si no hay red)...')
+        _append_watch_log(args.profile, {'event': 'WATCH_START', 'interval': interval, 'utc': utc_now()})
+        last_ok = None
         while True:
             try:
                 res = sync_once(args.profile, cafile=args.cafile)
-                print(json.dumps(res, ensure_ascii=False), flush=True)
+                _safe_print(json.dumps(res, ensure_ascii=False))
+                if res.get('sent', 0) > 0 or res.get('ok') != last_ok:
+                    _append_watch_log(args.profile, res)
+                    last_ok = res.get('ok')
             except Exception as err:
-                print(json.dumps({'ok': False, 'error': type(err).__name__, 'utc': utc_now()}), flush=True)
+                err_obj = {'ok': False, 'error': type(err).__name__, 'utc': utc_now()}
+                _safe_print(json.dumps(err_obj))
+                if last_ok is not False:
+                    _append_watch_log(args.profile, err_obj)
+                    last_ok = False
             time.sleep(interval)
     return 0
 
