@@ -89,14 +89,14 @@ git clone -c core.longpaths=true https://github.com/Je4nnnn/PINGESO_Donde_Monin.
 ### Paso 2: Ejecutar el instalador automático (1 sola vez por computador)
 Ten a mano la **clave ADMIN del panel web** (20–128 caracteres creada en el `bootstrap` de `dondemonin10`).
 
-- **En el Computador 1 (Carro Norte):**
+- **En el Computador 1 (CARRO PRINCIPAL):**
   ```powershell
-  powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\DM\Alfa092\Scripts\InstalarPC_DonMarco.ps1 -Local CarroNorte -NombreVisible "Food Truck Norte"
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\DM\Alfa092\Scripts\InstalarPC_DonMarco.ps1 -Local CarroPrincipal -NombreVisible "CARRO PRINCIPAL"
   ```
 
-- **En el Computador 2 (Carro Sur):**
+- **En el Computador 2 (CARRO SECUNDARIO):**
   ```powershell
-  powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\DM\Alfa092\Scripts\InstalarPC_DonMarco.ps1 -Local CarroSur -NombreVisible "Food Truck Sur"
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\DM\Alfa092\Scripts\InstalarPC_DonMarco.ps1 -Local CarroSecundario -NombreVisible "CARRO SECUNDARIO"
   ```
 
 *(Si hubiera un tercer punto de venta en el futuro, usar `-Local Carro3 -NombreVisible "Food Truck 3"`).*
