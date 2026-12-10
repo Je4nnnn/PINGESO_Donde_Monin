@@ -1,4 +1,4 @@
-name = "donde-monin-panel"
+﻿name = "donde-monin-panel"
 main = "src/worker.js"
 compatibility_date = "2026-11-01"
 workers_dev = true
@@ -8,7 +8,7 @@ workers_dev = true
 [[d1_databases]]
 binding = "DB"
 database_name = "donde-monin-d1"
-database_id = "REEMPLAZAR_CON_ID_D1"
+database_id = "39302ce9-440b-456d-9275-e83f738a8096"
 
 # Secretos: NUNCA escribir secretos en este archivo.
 # Configurar una vez con:

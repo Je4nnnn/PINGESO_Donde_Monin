@@ -136,7 +136,7 @@ def fetch_admin_salt(base_url, cafile=None, timeout=12):
 
 
 def derive_admin_token(password, salt_hex):
-    return hashlib.pbkdf2_hmac('sha256', password.encode('utf-8'), bytes.fromhex(salt_hex), 200000).hex()
+    return hashlib.pbkdf2_hmac('sha256', password.encode('utf-8'), bytes.fromhex(salt_hex), 100000).hex()
 
 
 @contextmanager
