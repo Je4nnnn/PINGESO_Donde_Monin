@@ -1,7 +1,7 @@
 param(
     [Parameter(Mandatory = $true)][ValidatePattern('^[A-Za-z0-9][A-Za-z0-9_-]{0,39}$')][string]$Local,
     [string]$NombreVisible = '',
-    [string]$Url = 'https://donde-monin-panel.donde-monin-lab.workers.dev',
+    [string]$Url = 'https://donde-monin-panel.dondemonin10.workers.dev',
     [string]$Laboratorio = 'Operacion',
     [int]$IntervaloSeg = 15,
     [switch]$SinTareaInicio

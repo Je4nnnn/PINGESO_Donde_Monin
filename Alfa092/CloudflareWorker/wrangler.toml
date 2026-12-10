@@ -8,7 +8,7 @@ workers_dev = true
 [[d1_databases]]
 binding = "DB"
 database_name = "donde-monin-d1"
-database_id = "39302ce9-440b-456d-9275-e83f738a8096"
+database_id = "f8b47f53-8cf8-49e2-bdde-f60e37836dd7"
 
 # Secretos: NUNCA escribir secretos en este archivo.
 # Configurar una vez con:
