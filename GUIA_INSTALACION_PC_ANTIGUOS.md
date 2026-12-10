@@ -99,7 +99,9 @@ Ten a mano la **clave ADMIN del panel web** (20–128 caracteres creada en el `b
   powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\DM\Alfa092\Scripts\InstalarPC_DonMarco.ps1 -Local CarroSecundario -NombreVisible "CARRO SECUNDARIO"
   ```
 
-*(Si hubiera un tercer punto de venta en el futuro, usar `-Local Carro3 -NombreVisible "Food Truck 3"`).*
+*(Si hubiera un tercer punto de venta en el futuro, usar `-Local Carro3 -NombreVisible "CARRO 3"`).*
+
+*(Opcional recomendado contra borrado accidental por operarios: ejecutar `attrib +h C:\DM` para ocultar la carpeta del sistema en el Explorador; los accesos directos del Escritorio y la sincronización siguen funcionando igual).*
 
 **Qué hace este script automáticamente:**
 1. Inicializa el SQLite local en `C:\DM\Alfa092\Laboratorios\Operacion\<Local>\alfa01.sqlite` con sincronización habilitada.
